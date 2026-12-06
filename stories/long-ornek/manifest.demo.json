@@ -1,0 +1,40 @@
+{
+  "schema_version": "2.0.0",
+  "validation_mode": "legacy",
+  "legacy": true,
+  "id": "long-ornek-demo",
+  "story_slug": "long-ornek",
+  "konu": "Uzun Video Altyapı Deneme (Yer Tutucu)",
+  "tarih": "2026-12-06",
+  "format": "long",
+  "duration_sec": 9.0,
+  "seed": 987654,
+  "music": {
+    "track_id": "trk_piyano_01",
+    "tempo_bpm": 96,
+    "tonalite": "C major",
+    "enstruman_ailesi": "piyano",
+    "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false },
+    "synth_params": { "scale_root_hz": 261.63, "scale_type": "major", "brightness": 0.58, "percussion": "soft" }
+  },
+  "sfx_set": [],
+  "location": { "id": "loc_mahalle_kafesi", "tanim": "Yer tutucu test ortamı" },
+  "characters": [{ "id": "char_zeynep_28", "yas": 28, "kiyafet": "test", "sac_yuz_ozelligi": "test", "renk": "#5d8c78" }],
+  "palette": ["#233868", "#f2b866", "#d96b64"],
+  "narrative_structure": "long_vaka_incelemesi",
+  "hook_text": "Deneme yer tutucu açılışı.",
+  "outro_text": "Deneme yer tutucu kapanışı.",
+  "sources": [],
+  "voiceover_source": "tts",
+  "human_voice_ratio": 0,
+  "intensity_curve": [
+    { "t": 0, "level": 0.65 },
+    { "t": 4.5, "level": 0.88 },
+    { "t": 9.0, "level": 0.70 }
+  ],
+  "pattern_interrupts": [
+    { "t": 1.1, "type": "infographic_card", "dur": 1.6 },
+    { "t": 4.0, "type": "side_by_side_compare", "dur": 1.7 },
+    { "t": 6.9, "type": "silence_beat", "dur": 1.2 }
+  ]
+}

@@ -85,17 +85,113 @@ function formatTimestamp(sec) {
   return `${m}:${rem}`;
 }
 
-function buildDefaultChapters(konu, durationSec) {
+function buildDefaultChapters(konu, durationSec, pools, rng) {
   const dur = Math.max(240, Math.round(Number(durationSec) || 300));
-  const titles = [
-    `${konu}: Giriş ve Temel Soru`,
-    'Gerçek Deney ve Arka Plan',
-    'Psikolojik Mekanizma',
-    'Günlük Hayatta Nasıl Fark Edilir ve Korunma',
+  const count = Math.max(6, Math.min(8, Math.round(dur / 55)));
+  const titleTemplates = [
+    `${konu}: Ana Soru`,
+    'İlk İpucu ve Gerçek Olay',
+    'Deneyin Perde Arkası',
+    'Zihindeki Gizli Mekanizma',
+    'Günlük Hayatta Tuzak Anları',
+    'Karşılaştırma: İki Farklı Tepki',
+    'Yaygın Yanılgının Çöküşü',
+    'Ana Sorunun Cevabı',
   ];
-  return titles.map((title, idx) => ({
-    title,
-    start_sec: idx === 0 ? 0 : Math.round((dur * idx) / titles.length),
+  const locs = pools.locations || [];
+  const pals = pools.palettes || [];
+  let prevLoc = null;
+  let prevPal = null;
+
+  const chapters = [];
+  let cursor = 0;
+  for (let i = 0; i < count; i++) {
+    const remaining = dur - cursor;
+    const leftCount = count - i;
+    const chDur = i === count - 1 ? remaining : Math.max(40, Math.min(70, Math.round(remaining / leftCount)));
+    const locCand = locs.filter((l) => l.id !== prevLoc);
+    const palCand = pals.filter((p) => p.id !== prevPal);
+    const pickedLoc = locCand.length ? pickOne(rng, locCand) : { id: `set_${i}` };
+    const pickedPal = palCand.length ? pickOne(rng, palCand) : { id: `pal_${i}` };
+    prevLoc = pickedLoc.id;
+    prevPal = pickedPal.id;
+    chapters.push({
+      id: `ch${String(i + 1).padStart(2, '0')}`,
+      title: titleTemplates[i] || `Bölüm ${i + 1}`,
+      start_sec: cursor,
+      start: cursor,
+      end: cursor + chDur,
+      set_id: pickedLoc.id,
+      palette_id: pickedPal.id,
+    });
+    cursor += chDur;
+  }
+  return chapters;
+}
+
+function buildDefaultPatternInterrupts(durationSec, pools, rng) {
+  const dur = Math.max(240, Math.round(Number(durationSec) || 300));
+  const piPool = (pools.patternInterrupts && pools.patternInterrupts.length > 0)
+    ? pools.patternInterrupts
+    : [
+        { id: 'infographic_card', default_dur_sec: 3.5 },
+        { id: 'overhead_wide', default_dur_sec: 3.2 },
+        { id: 'side_by_side_compare', default_dur_sec: 3.8 },
+        { id: 'mascot_direct_question', default_dur_sec: 3.2 },
+        { id: 'silence_beat', default_dur_sec: 1.4 },
+        { id: 'timeline_scale', default_dur_sec: 3.6 },
+        { id: 'mini_diagram', default_dur_sec: 3.8 },
+      ];
+  const out = [];
+  let t = 24;
+  let prevType = null;
+  // İlk 4 farklı türü garanti etmek için başlangıçta sırayı karıştır
+  const shuffled = [...piPool];
+  for (let i = shuffled.length - 1; i > 0; i--) {
+    const j = Math.floor(rng() * (i + 1));
+    [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+  }
+  let idx = 0;
+  while (t <= dur - 18) {
+    let chosen;
+    if (idx < shuffled.length && shuffled[idx].id !== prevType) {
+      chosen = shuffled[idx];
+    } else {
+      const cands = piPool.filter((p) => p.id !== prevType);
+      chosen = pickOne(rng, cands);
+    }
+    prevType = chosen.id;
+    out.push({
+      t: Math.round(t),
+      type: chosen.id,
+      dur: chosen.default_dur_sec || 3.2,
+    });
+    idx++;
+    t += 28 + Math.floor(rng() * 5); // 28..32 sn (<= 35 sn garanti)
+  }
+  if (out.length === 0 || dur - out[out.length - 1].t > 35) {
+    const cands = piPool.filter((p) => p.id !== prevType);
+    const chosen = pickOne(rng, cands);
+    out.push({
+      t: Math.max(20, dur - 22),
+      type: chosen.id,
+      dur: chosen.default_dur_sec || 3.2,
+    });
+  }
+  return out;
+}
+
+function buildDefaultIntensityCurve(chapters, durationSec) {
+  if (!Array.isArray(chapters) || chapters.length === 0) {
+    return [
+      { t: 0, level: 0.65 },
+      { t: Math.round(durationSec * 0.5), level: 0.90 },
+      { t: Math.round(durationSec), level: 0.72 },
+    ];
+  }
+  return chapters.map((c, i) => ({
+    t: Number(c.start_sec ?? c.start ?? 0),
+    level: Number((0.62 + 0.32 * Math.sin((Math.PI * (i + 0.5)) / chapters.length)).toFixed(2)),
   }));
 }
 
@@ -247,6 +343,12 @@ export function generateManifest(options = {}) {
     parentId = null,
     derivedFromSection = null,
     chapters = null,
+    patternInterrupts = null,
+    intensityCurve = null,
+    needsVoice = null,
+    sourceChapterId = null,
+    sourceChapterIndex = null,
+    trimSuggestion = null,
     realPersonImages = [],
     aiLikenessOfRealPerson = false,
     isCompilation = false,
@@ -589,7 +691,17 @@ export function generateManifest(options = {}) {
     : null;
 
   const finalChapters = isLong
-    ? (Array.isArray(chapters) && chapters.length > 0 ? chapters : buildDefaultChapters(konu, duration_sec))
+    ? (Array.isArray(chapters) && chapters.length > 0 ? chapters : buildDefaultChapters(konu, duration_sec, pools, rng))
+    : undefined;
+  const finalPatternInterrupts = isLong
+    ? (Array.isArray(patternInterrupts) && patternInterrupts.length > 0
+        ? patternInterrupts
+        : buildDefaultPatternInterrupts(duration_sec, pools, rng))
+    : undefined;
+  const finalIntensityCurve = isLong
+    ? (Array.isArray(intensityCurve) && intensityCurve.length > 0
+        ? intensityCurve
+        : buildDefaultIntensityCurve(finalChapters, duration_sec))
     : undefined;
 
   let finalDescription = description
@@ -689,9 +801,17 @@ export function generateManifest(options = {}) {
 
   if (parentId) manifest.parent_id = String(parentId);
   if (derivedFromSection) manifest.derived_from_section = String(derivedFromSection);
+  if (sourceChapterId) manifest.source_chapter_id = String(sourceChapterId);
+  if (sourceChapterIndex !== null && sourceChapterIndex !== undefined) {
+    manifest.source_chapter_index = Number(sourceChapterIndex);
+  }
+  if (Array.isArray(needsVoice) && needsVoice.length > 0) manifest.needs_voice = needsVoice;
+  if (trimSuggestion) manifest.trim_suggestion = trimSuggestion;
   if (isLong) {
     manifest.chapters = finalChapters;
-    manifest.scene_duration_target_sec = pickedRhythm.scene_duration_target_sec || { min: 12, max: 18 };
+    manifest.pattern_interrupts = finalPatternInterrupts;
+    manifest.intensity_curve = finalIntensityCurve;
+    manifest.scene_duration_target_sec = pickedRhythm.scene_duration_target_sec || { min: 8, max: 18 };
   }
   if (isCompilation) manifest.is_compilation = true;
   if (compilationNewAnalysis) manifest.compilation_new_analysis = compilationNewAnalysis;

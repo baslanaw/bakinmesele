@@ -293,10 +293,50 @@ YouTube'un "özgün olmayan / seri üretim" (inauthentic content) politikasına 
   - Son 5 videoda aynı `mascot_position + subtitle_preset` kombinasyonu yasak; ardışık aynı `shot_profile`, `hook_type` ve `skeleton_type` yasak; son 4 videoda aynı `term_reveal_point` en fazla 2 kez kullanılabilir.
   - Aynı CTA son 8 videoda tekrar etmez; en az her 4 videodan biri CTA'sız biter.
   - Ardışık aynı anlatım yapısı yasak; aynı konu (`topic_registry.json` dahil), hook, kapanış veya kopya açıklama yasak; yeni anlatım/sahne/analiz içermeyen derleme (compilation) yasak; tüm kaynaklar `dogrulandi` olmalıdır.
-- **Uzun Video Öncelikli Akış ve Türetme:** Uzun video (4–8 dk, zorunlu `chapters` + açıklama zaman damgaları, 10–20 sn sahne süresi) ana üründür. `pipeline/derive_shorts.mjs` ile 2–3 özgün hook/kapanışlı kısa video ve `pipeline/derive_carousel.mjs` ile 6–7 slayt carousel konuyu yeniden araştırmadan türetilir.
+- **Uzun Video Öncelikli Akış ve Türetme:** Uzun video (4–8 dk, zorunlu `chapters` + açıklama zaman damgaları, 8–20 sn sahne süresi; detaylar Bölüm 13'te) ana üründür. `pipeline/derive_shorts.mjs` ile 2–3 özgün hook/kapanışlı kısa video (`reel_ready=true` bölümlerden) ve `pipeline/derive_carousel.mjs` ile 6–7 slayt carousel konuyu yeniden araştırmadan türetilir.
 - **Gerçek Kişi Görseli Kuralı:** Varsayılan olarak gerçek kişi fotoğrafı yerine kaynak kartı/illüstrasyon kullanılır; yapay zekâyla gerçek kişiye benzetilmiş görsel üretilmez. Zorunluysa `real_person_images` alanında `kaynak_url`, `lisans` ve `izin_durumu` zorunludur.
 - **Hassas Konu Güvenliği (Kural 10):** Psikoloji/manipülasyon içeriklerinde teşhis/etiketleme yasaktır; bilgilendirme notu (`profesyonel destek yerine geçmez`) zorunludur.
 - **Ses ve Yapay İçerik Şeffaflığı (Kural 8, 9 & F):** `voiceover_source` (`tts|human|mixed`) ve `human_voice_ratio` zorunludur; TTS için SSML/etiket prosodisi şarttır, `mix.py` insan sesi bölümlerini ducking ve seviye dengesiyle karıştırır; `altered_or_synthetic_content` açıkça işaretlenir.
 - **Üretim Kaydı, Çeşitlilik Raporu & İnsan Kontrol Listesi (Kural 12, 14 & G):** `production_log/video_<id>/` içinde taslaklar, araştırma notları, manifest, proje referansları ve 6 maddelik `checklist.md` saklanır. `node pipeline/report_variety.mjs` ile öz-denetim yapılır; `node pipeline/checklist.mjs verify-publish <id>` ve `ONAY` olmadan yayın yapılmaz.
+
+---
+
+## 13. UZUN VİDEO (`format: long`)
+
+> **ÖNCELİK KURALI (`format: long`):** Bu bölüm, yalnızca `format: "long"` (1920×1080 yatay uzun video) üretimleri için §2, §3, §4.1, §5, §7.2 ve §8 ile çelişen tüm maddelerin **ÜZERİNDEDİR**. Kısa videolar (`format: "short"`) için §2–§8 kuralları aynen geçerlidir.
+
+### Çelişen Maddeler Tablosu (Kısa vs Uzun)
+
+| Çelişen Bölüm | Kısa Video (`short`) Kuralı | Uzun Video (`long`) Karşılığı |
+|---|---|---|
+| **§2 Süre & Tempo** | 30–55 sn süre; yüksek hızlı akış | **240–480 sn (4–8 dk)**; anlatım ≈ **2,4–2,8 kelime/sn**; hızlandırma yok (**`atempo ≤ ×1.1`**) |
+| **§2 / §4.1 Sahne Değişimi** | Her 3–4 sn'de mekân veya belirgin açı değişimi | Sahne süresi **8–20 sn**; aynı sahnede **2–3 kamera açısı/planı** değişir; kamera durmaz ama hız düşer |
+| **§3 Yapı & Hook** | Tek yapı: Hook (0–2 sn) → Yükselen Olay → Loop | **6–8 bölüm** (her biri **40–70 sn**); tüm videoda tek **ana soru**, bölümler arası merak köprüleri (**açık döngü**), cevap sonda; genel hook yalnız **1. bölüm** için geçerlidir |
+| **§3 / §7.1 Loop Kapanışı** | Son cümle yarım biter, ilk kareyle loop olur | Kopyala-yapıştır **loop kapanışı YOK**; kapanış ana sorunun net cevabıdır |
+| **§4.1 Whip Geçişi** | Sahne/mekân geçişlerinde sık whip pan | **Whip yalnızca bölüm geçişlerinde** kullanılır; bölüm içinde **glide + creep** |
+| **§5 Ses / Boşluk Kesme** | Cümle sonu 0.22 sn, hızlı tempo (×1.2–1.3) | `tools/bosluk_kes.py --long`: cümle sonu **0.5–0.8 sn**, bölüm geçişi **1.0–1.5 sn** duraklama korunur, `atempo ≤ ×1.1` |
+| **§7.2 Altyazı & Üst Etiket** | En fazla 2 kelime yan yana; dikey safe zone (%70) | **3–6 kelimelik kısa cümle blokları**; yatay güvenli alan (**alt üçte bir, kenarlardan %6**); bölüm başlığı etiketi bölüm girişinde **3–4 sn** |
+| **§8 Son Kontrol Listesi** | Kısa video teslim maddeleri | Aşağıdaki **Uzun Video Ek Kontrol Maddeleri** zorunludur |
+
+### Uzun Video Zorunlu Kuralları
+1. **Bölüm Mimarisi (`6–8` bölüm × `40–70 sn`):**
+   - `stories/<slug>/chapters.json` ve `chapters/ch01.js..chNN.js` ile bölünür; her bölüm kendi içinde mini hikâyedir (`≤9` kelimelik hook + ilk 2 sn hareketli görsel → gelişme → tek cümlelik bölüm sonucu).
+   - `reel_ready: true` işaretlenen bölümler tek başına dikey Reels (`format: short`) olarak kesilebilecek biçimde başı ve sonu görsel olarak temiz kurulur.
+   - Ardışık iki bölümde aynı `set_id` (mekân) veya aynı `palette_id` kullanılamaz.
+2. **Desen Kırıcılar (Zorunlu Ritim Motoru):**
+   - Her `format: long` videoda `pools/pattern_interrupts.json` içinden en az **4 farklı tür** seçilir (`infographic_card`, `overhead_wide`, `side_by_side_compare`, `mascot_direct_question`, `silence_beat`, `timeline_scale`, `mini_diagram`).
+   - İki desen kırıcı arasındaki süre **≤ 35 sn** olmalıdır; aynı tür arka arkaya gelemez.
+3. **Ses & Bölüm Geçişi:**
+   - `mix.py` bölüm bazlı enerji/müzik parametreleri ve bölüm geçişlerinde yumuşak müzik değişimi uygular; `silence_beat` anlarında müziği kısar (ducking).
+   - En az bir bölümde insan sesi kaydı (`mixed` / `human`) önerilir (salt TTS ise uyarı verilir).
+4. **Uzun Video Son Kontrol Listesi (§8 Eki):**
+   - [ ] Toplam süre **240–480 sn** aralığında; `atempo ≤ ×1.1` ve duraklamalar korundu
+   - [ ] Bölüm sayısı **6–8**, her bölüm **40–70 sn**; bölümler arası merak köprüsü kuruldu, cevap sonda
+   - [ ] Sahne süresi **8–20 sn**; bölüm içi yalnızca glide + creep, whip yalnızca bölüm geçişlerinde
+   - [ ] Ardışık bölümlerde mekân (`set_id`) ve renk paleti (`palette_id`) farklı
+   - [ ] Desen kırıcı aralığı **≤ 35 sn**, ardışık aynı tür yok ve **≥ 4 farklı tür** kullanıldı
+   - [ ] Yatay kadraj (`1920×1080`) güvenli alanda (alt üçte bir, %6 kenar boşluğu); altyazı 3–6 kelimelik bloklar halinde; bölüm başlığı 3–4 sn görünüyor
+   - [ ] `chapters_youtube.txt` / açıklama bölüm zaman damgaları (`00:00 ...`) hazır
+
 
 

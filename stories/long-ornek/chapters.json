@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ch01",
+    "title": "Birinci Yer Tutucu Bölüm",
+    "start": 0.0,
+    "end": 3.0,
+    "set_id": "loc_mahalle_kafesi",
+    "palette_id": "pal_kafe_krem",
+    "reel_ready": false,
+    "reel_hook": "",
+    "reel_outro": "",
+    "summary_line": "Deneme sahnesi 1: Ana soruyu açan giriş bölümü.",
+    "pattern_interrupt": {
+      "t": 1.1,
+      "type": "infographic_card",
+      "dur": 1.6,
+      "label": "ÖRNEK GÖSTERGE",
+      "value": 74
+    }
+  },
+  {
+    "id": "ch02",
+    "title": "İkinci Yer Tutucu Bölüm",
+    "start": 3.0,
+    "end": 6.0,
+    "set_id": "loc_universite_amfisi",
+    "palette_id": "pal_amfi_hardal",
+    "reel_ready": true,
+    "reel_hook": "Deneme sahnesinde ikinci kapı neden açıldı?",
+    "reel_outro": "Bu kısa yer tutucu kesit dikey kadraj testini doğrular.",
+    "summary_line": "Deneme sahnesi 2: Karşılaştırmalı orta bölüm.",
+    "pattern_interrupt": {
+      "t": 1.0,
+      "type": "side_by_side_compare",
+      "dur": 1.7,
+      "leftTitle": "DURUM A",
+      "rightTitle": "DURUM B"
+    }
+  },
+  {
+    "id": "ch03",
+    "title": "Üçüncü Yer Tutucu Bölüm",
+    "start": 6.0,
+    "end": 9.0,
+    "set_id": "loc_halk_kutuphanesi",
+    "palette_id": "pal_kutuphane_zumrut",
+    "reel_ready": false,
+    "reel_hook": "",
+    "reel_outro": "",
+    "summary_line": "Deneme sahnesi 3: Sessiz vurgu ve kapanış.",
+    "pattern_interrupt": {
+      "t": 0.9,
+      "type": "silence_beat",
+      "dur": 1.2,
+      "label": "SESSİZ VURGU"
+    }
+  }
+]

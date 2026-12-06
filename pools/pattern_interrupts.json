@@ -1,0 +1,69 @@
+{
+  "version": "1.0.0",
+  "description": "Uzun videolarda (format: long) ritmi canlı tutmak için en az 7 desen kırıcı türü. İki desen kırıcı arası <=35 sn olmalı, aynı tür arka arkaya gelmemelidir.",
+  "items": [
+    {
+      "id": "infographic_card",
+      "ad": "İnfografik / Gösterge Kartı",
+      "default_dur_sec": 3.5,
+      "audio_effect": "chime_ping",
+      "camera_effect": "subtle_push",
+      "render_helper": "renderInfographicCard",
+      "aciklama": "Yüzde/ölçek göstergeli bilgi kartı ile veriyi veya oranı ekranda görselleştirir."
+    },
+    {
+      "id": "overhead_wide",
+      "ad": "Yukarıdan Geniş Plan",
+      "default_dur_sec": 3.2,
+      "audio_effect": "soft_whoosh",
+      "camera_effect": "elevate_wide",
+      "render_helper": "renderOverheadBadge",
+      "aciklama": "Kamerayı sahnenin üst-geniş açısına alarak mekân ve karakter konum ilişkisini gösterir."
+    },
+    {
+      "id": "side_by_side_compare",
+      "ad": "Yan Yana Karşılaştırma",
+      "default_dur_sec": 3.8,
+      "audio_effect": "card_snap",
+      "camera_effect": "center_hold",
+      "render_helper": "renderSideBySideCompare",
+      "aciklama": "Ekranı iki sütuna bölerek iki yaklaşımı veya tepkiyi yan yana kıyaslar."
+    },
+    {
+      "id": "mascot_direct_question",
+      "ad": "Maskotun İzleyiciye Soru Sorması",
+      "default_dur_sec": 3.2,
+      "audio_effect": "spark_bell",
+      "camera_effect": "mascot_push_in",
+      "render_helper": "renderMascotQuestion",
+      "aciklama": "Maskot kameraya dönüp izleyiciye kısa bir düşünme sorusu yöneltir."
+    },
+    {
+      "id": "silence_beat",
+      "ad": "1–1.5 sn Sessizlik Vurgusu",
+      "default_dur_sec": 1.4,
+      "audio_effect": "music_duck_silence",
+      "camera_effect": "slow_pull",
+      "render_helper": "renderSilenceBeat",
+      "aciklama": "Müzik ve anlatımın kısa süre nefes aldığı, tek cümlenin ağırlığını artıran sessiz durak."
+    },
+    {
+      "id": "timeline_scale",
+      "ad": "Zaman Çizelgesi / Ölçek",
+      "default_dur_sec": 3.6,
+      "audio_effect": "clock_tick",
+      "camera_effect": "lateral_glide",
+      "render_helper": "renderTimelineScale",
+      "aciklama": "Olayın adımlarını veya tarih/süre ölçeğini soldan sağa akan çubukla gösterir."
+    },
+    {
+      "id": "mini_diagram",
+      "ad": "Mini Diyagram Animasyonu",
+      "default_dur_sec": 3.8,
+      "audio_effect": "pen_scratch",
+      "camera_effect": "center_hold",
+      "render_helper": "renderMiniDiagram",
+      "aciklama": "Neden-sonuç veya döngü adımlarını oklarla bağlayan sade 3 düğümlü diyagram çizer."
+    }
+  ]
+}

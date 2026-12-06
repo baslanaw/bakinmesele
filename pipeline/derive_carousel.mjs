@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
+  ROOT_DIR,
   PRODUCTION_LOG_DIR,
   TOPIC_REGISTRY_PATH,
   normalizeTr,
@@ -10,10 +11,12 @@ import {
 } from './config.mjs';
 
 /**
- * Uzun videonun özet ve bölümlerinden konuyu yeniden araştırmadan 6-7 slaytlık carousel planı çıkarır.
+ * Uzun videonun chapters.json (bölüm başlıkları ve bölüm sonuç cümleleri) veya manifestinden
+ * konuyu yeniden araştırmadan 6-7 slaytlık carousel planı çıkarır.
  */
 export function deriveCarouselFromLong({
   parentManifestPath,
+  chaptersPath = null,
   slideCount = 7,
   outDir = null,
   logDir = PRODUCTION_LOG_DIR,
@@ -25,9 +28,23 @@ export function deriveCarouselFromLong({
   }
   const parent = JSON.parse(fs.readFileSync(resolvedParent, 'utf-8'));
   const targetSlides = Math.max(6, Math.min(7, Number(slideCount) || 7));
-  const chapters = Array.isArray(parent.chapters) && parent.chapters.length > 0
-    ? parent.chapters
-    : [{ title: parent.konu, start_sec: 0 }];
+
+  let chapters = [];
+  const autoChaptersPath = chaptersPath
+    ? path.resolve(chaptersPath)
+    : parent.story_slug
+      ? path.join(ROOT_DIR, 'stories', parent.story_slug, 'chapters.json')
+      : null;
+
+  if (autoChaptersPath && fs.existsSync(autoChaptersPath)) {
+    const rawCh = JSON.parse(fs.readFileSync(autoChaptersPath, 'utf-8'));
+    chapters = Array.isArray(rawCh) ? rawCh : (rawCh.chapters || []);
+  } else if (Array.isArray(parent.chapters) && parent.chapters.length > 0) {
+    chapters = parent.chapters;
+  } else {
+    chapters = [{ title: parent.konu, start_sec: 0 }];
+  }
+
   const sourcesText = (parent.sources || [])
     .map((s) => `${s.arastirmaci || s['araştırmacı'] || ''} (${s.yil || s['yıl'] || ''})`)
     .filter(Boolean)
@@ -47,14 +64,15 @@ export function deriveCarouselFromLong({
   for (let i = 0; i < bodySlots; i++) {
     const chap = chapters[i % chapters.length];
     const isLastBody = i === bodySlots - 1;
+    const chOutcome = chap.summary_line || chap.reel_outro || chap.outcome_line;
     slides.push({
       slide_no: i + 2,
       tur: isLastBody ? 'pratik_cikarim' : 'bolum_ozeti',
       baslik: isLastBody ? 'Günlük Hayatta Ne İşine Yarar?' : chap.title,
       kisa_metin: isLastBody
-        ? (parent.outro_text || 'Bu örüntüyü fark ettiğinde ilk tepkini gözlemlemek kontrolü geri verir.')
-        : `${parent.konu} kapsamında "${chap.title}" adımının temel mekanizması ve somut örneği.`,
-      gorsel_notu: `${parent.location?.ad || 'Sahne'} arka planında kısa diyagram / iki yumurta-kafa karakter karşılaştırması.`,
+        ? (parent.outro_text || chOutcome || 'Bu örüntüyü fark ettiğinde ilk tepkini gözlemlemek kontrolü geri verir.')
+        : (chOutcome || `${parent.konu} kapsamında "${chap.title}" adımının temel mekanizması ve somut örneği.`),
+      gorsel_notu: `${chap.set_id || parent.location?.ad || 'Sahne'} arka planında kısa diyagram / iki yumurta-kafa karakter karşılaştırması.`,
       kaynak_bolum: chap.title,
     });
   }
@@ -89,7 +107,7 @@ export function deriveCarouselFromLong({
     `# Carousel Planı (${slides.length} Slayt) — ${parent.konu}`,
     '',
     `- **Kaynak Uzun Video:** video_${parent.id}`,
-    '- **Ek Araştırma Yapılmadı:** Uzun video özeti ve bölümlerinden türetildi.',
+    '- **Ek Araştırma Yapılmadı:** Uzun video bölüm başlıkları ve sonuç cümlelerinden türetildi.',
     '',
     ...slides.map(
       (s) =>
@@ -136,11 +154,12 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.a
   const args = parseCliArgs(process.argv.slice(2));
   const parentPath = args.parent || args.positional[0];
   if (!parentPath) {
-    console.error('Kullanım: node pipeline/derive_carousel.mjs --parent <manifests/video_long.json> [--slides 6|7] [--out-dir <dir>]');
+    console.error('Kullanım: node pipeline/derive_carousel.mjs --parent <manifests/video_long.json> [--chapters <chapters.json>] [--slides 6|7] [--out-dir <dir>]');
     process.exit(1);
   }
   const { jsonPath, mdPath, plan } = deriveCarouselFromLong({
     parentManifestPath: parentPath,
+    chaptersPath: args.chapters || null,
     slideCount: args.slides ? Number(args.slides) : 7,
     outDir: args['out-dir'] || null,
   });

@@ -72,8 +72,15 @@ export const CTA_REPEAT_WINDOW = 8;
 export const CTA_NONE_CADENCE = 4;
 export const TERM_REVEAL_WINDOW = 4;
 export const TERM_REVEAL_MAX_IN_WINDOW = 2;
-export const LONG_SCENE_DURATION_MIN = 10;
+export const LONG_SCENE_DURATION_MIN = 8;
 export const LONG_SCENE_DURATION_MAX = 20;
+export const LONG_CHAPTERS_MIN = 6;
+export const LONG_CHAPTERS_MAX = 8;
+export const LONG_CHAPTER_DUR_MIN = 40;
+export const LONG_CHAPTER_DUR_MAX = 70;
+export const PATTERN_INTERRUPT_MAX_GAP_SEC = 35;
+export const PATTERN_INTERRUPT_MIN_DISTINCT = 4;
+export const REEL_HOOK_MAX_WORDS = 9;
 export const COMPILATION_KEYWORDS = [
   'derleme',
   'compilation',
@@ -164,6 +171,7 @@ export function loadPools(poolsDir = POOLS_DIR) {
     return JSON.parse(fs.readFileSync(filePath, 'utf-8'));
   };
   const layoutPath = path.join(poolsDir, 'layout_presets.json');
+  const piPath = path.join(poolsDir, 'pattern_interrupts.json');
   return {
     locations: readJson('locations.json').items || [],
     characters: readJson('characters.json').items || [],
@@ -172,6 +180,7 @@ export function loadPools(poolsDir = POOLS_DIR) {
     palettes: readJson('palettes.json').items || [],
     narrativeData: readJson('narrative_structures.json'),
     layoutPresets: fs.existsSync(layoutPath) ? JSON.parse(fs.readFileSync(layoutPath, 'utf-8')) : null,
+    patternInterrupts: fs.existsSync(piPath) ? (JSON.parse(fs.readFileSync(piPath, 'utf-8')).items || []) : [],
   };
 }
 

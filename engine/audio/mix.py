@@ -116,13 +116,42 @@ def pad(freq, dur, amp=.08):                     # soft drone: detuned saws, low
 
 def build_manifest_score(m):
     music_cfg = m.get('music', {})
-    bpm = float(music_cfg.get('tempo_bpm', 100))
+    base_bpm = float(music_cfg.get('tempo_bpm', 100))
     family = music_cfg.get('enstruman_ailesi', 'piyano')
     sp = music_cfg.get('synth_params', {})
     root = float(sp.get('scale_root_hz', 220.0))
     scale_type = sp.get('scale_type', 'minor')
     bright = float(sp.get('brightness', 0.58))
     perc = sp.get('percussion', 'soft')
+    is_long = m.get('format') == 'long'
+
+    # Bölüm sınırları & yoğunluk eğrisi (format: long)
+    chapters_file = story / 'chapters.json'
+    chapters = []
+    if chapters_file.exists():
+        try:
+            raw_ch = json.load(open(chapters_file, encoding='utf-8'))
+            chapters = raw_ch if isinstance(raw_ch, list) else raw_ch.get('chapters', [])
+        except Exception:
+            chapters = []
+    if not chapters and isinstance(m.get('chapters'), list):
+        chapters = m.get('chapters', [])
+
+    intensity_curve = m.get('intensity_curve') or []
+    def curve_energy(t_sec, ch_idx):
+        base_e = 0.72 + 0.35 * np.sin(np.pi * (t_sec / max(DUR, 1e-6)))
+        if intensity_curve:
+            pts = sorted(intensity_curve, key=lambda x: float(x.get('t', 0)))
+            for i in range(len(pts) - 1):
+                t0, e0 = float(pts[i].get('t', 0)), float(pts[i].get('level', 0.7))
+                t1, e1 = float(pts[i + 1].get('t', DUR)), float(pts[i + 1].get('level', 0.7))
+                if t0 <= t_sec <= t1 and t1 > t0:
+                    u = (t_sec - t0) / (t1 - t0)
+                    base_e = 0.55 + 0.55 * (e0 + (e1 - e0) * u)
+                    break
+        if chapters:
+            base_e *= (0.92 + 0.14 * ((ch_idx % 3) / 2.0))
+        return base_e
 
     scales = {
         'major': [0, 2, 4, 5, 7, 9, 11, 12],
@@ -131,52 +160,93 @@ def build_manifest_score(m):
     }
     semitones = scales.get(scale_type, scales['minor'])
     notes = [root * (2 ** (s / 12.0)) for s in semitones]
-    # Deterministik ama her seed için benzersiz 8 adımlı motif
     motif_idx = rng.integers(0, len(notes), size=8)
 
-    def render_voice(freq, dur):
+    def render_voice(freq, dur, ch_idx=0):
+        # Bölümler arası ince tını/enstrüman varyasyonu
+        eff_bright = np.clip(bright + (0.06 if ch_idx % 2 == 1 else -0.04), 0.3, 0.9)
         if family == 'piyano':
-            return piano_note(freq, dur, bright)
+            return piano_note(freq, dur, eff_bright)
         if family == 'elektrik_piyano':
-            return epiano_note(freq, dur, bright)
+            return epiano_note(freq, dur, eff_bright)
         if family == 'synth':
-            return synth_note(freq, dur * .75, bright)
+            return synth_note(freq, dur * .75, eff_bright)
         if family == 'vurmalilar_marimba':
-            return marimba_note(freq, dur * .65, bright)
+            return marimba_note(freq, dur * .65, eff_bright)
         if family == 'yaylilar':
-            return string_note(freq, dur * 1.15, bright)
+            return string_note(freq, dur * 1.15, eff_bright)
         if family in ('akustik_gitar', 'ud_kanun'):
-            return pluck(freq, dur, bright) * .45
+            return pluck(freq, dur, eff_bright) * .45
         if family == 'lo_fi_ritim':
-            return epiano_note(freq, dur * .9, bright * .8)
+            return epiano_note(freq, dur * .9, eff_bright * .8)
         return pad(freq, dur * 1.1, .14)
 
     music = np.zeros(N)
-    beat = 60.0 / max(bpm, 40.0)
     t = 0.0
     k = 0
     while t < DUR - 0.35:
+        ch_idx = 0
+        if chapters:
+            for ci, ch in enumerate(chapters):
+                s_t = float(ch.get('start', ch.get('start_sec', 0)))
+                e_t = float(ch.get('end', DUR))
+                if s_t <= t < e_t:
+                    ch_idx = ci
+                    break
+        # Bölüm başına hafif tempo salınımı (±%4)
+        ch_bpm = base_bpm * (1.0 + (0.03 if ch_idx % 2 == 1 else -0.02)) if is_long else base_bpm
+        beat = 60.0 / max(ch_bpm, 40.0)
         b = int(round(t / beat))
         progress = t / max(DUR, 1e-6)
-        energy = 0.72 + 0.35 * np.sin(np.pi * progress)  # ortada doruk, sonda başa dönüş
+        energy = curve_energy(t, ch_idx)
+        # Bölüm geçişlerinde 0.8 sn yumuşak müzik geçişi (azalma)
+        ch_fade = 1.0
+        if chapters and ch_idx > 0:
+            cur_start = float(chapters[ch_idx].get('start', chapters[ch_idx].get('start_sec', 0)))
+            if t - cur_start < 0.8:
+                ch_fade = 0.35 + 0.65 * ((t - cur_start) / 0.8)
         if family == 'ambient_pad':
             if b % 4 == 0:
-                f = notes[motif_idx[k % len(motif_idx)]] * 0.5
-                put(music, t, pad(f, min(beat * 4.2, DUR - t), .09 * energy))
+                f = notes[(motif_idx[k % len(motif_idx)] + ch_idx) % len(notes)] * 0.5
+                put(music, t, pad(f, min(beat * 4.2, DUR - t), .09 * energy * ch_fade))
                 k += 1
         else:
             if b % 2 == 0 or (progress > 0.4 and progress < 0.8 and b % 2 == 1):
-                f = notes[motif_idx[k % len(motif_idx)]]
-                put(music, t, render_voice(f, min(beat * 1.6, DUR - t)), .42 * energy)
+                f = notes[(motif_idx[k % len(motif_idx)] + (ch_idx % 2)) % len(notes)]
+                put(music, t, render_voice(f, min(beat * 1.6, DUR - t), ch_idx), .42 * energy * ch_fade)
                 k += 1
         if perc != 'none':
             if b % 4 == 0:
-                put(music, t, drum('dum'), .38 * energy)
+                put(music, t, drum('dum'), .38 * energy * ch_fade)
             if b % 4 == 2:
                 d_kind = 'wood' if perc == 'wood' else 'tick' if perc in ('tick', 'electronic') else 'tek'
-                put(music, t, drum(d_kind), .24 * energy)
+                put(music, t, drum(d_kind), .24 * energy * ch_fade)
         t += beat
     put(music, 0, pad(root * 0.5, min(DUR, DUR * 0.9), .045))
+
+    # Desen kırıcı "silence_beat" anlarında müziği yumuşakça kıs (ducking)
+    pis = list(m.get('pattern_interrupts') or [])
+    for ch in chapters:
+        pi = ch.get('pattern_interrupt')
+        if isinstance(pi, dict):
+            s_t = float(ch.get('start', ch.get('start_sec', 0)))
+            pis.append({**pi, 't': s_t + float(pi.get('t', 0))})
+    for pi in pis:
+        if pi.get('type') == 'silence_beat':
+            t0 = float(pi.get('t', 0))
+            d_pi = float(pi.get('dur', 1.3))
+            i0 = max(0, int(t0 * SR))
+            i1 = min(N, int((t0 + d_pi) * SR))
+            if i1 > i0:
+                ramp = min(int(0.15 * SR), (i1 - i0) // 3)
+                env = np.full(i1 - i0, 0.05)
+                if ramp > 0:
+                    env[:ramp] = np.linspace(1.0, 0.05, ramp)
+                    env[-ramp:] = np.linspace(0.05, 1.0, ramp)
+                music[i0:i1] *= env
+
+    if is_long and m.get('voiceover_source', m.get('voice', {}).get('source')) == 'tts' and not (m.get('voice', {}).get('human_segments')):
+        print('UYARI: Uzun videoda (format=long) tamamen TTS seçili; en az bir bölümde insan sesi kaydı önerilir.', file=sys.stderr)
     return music
 
 if manifest:

@@ -26,6 +26,12 @@ import {
   TERM_REVEAL_MAX_IN_WINDOW,
   LONG_SCENE_DURATION_MIN,
   LONG_SCENE_DURATION_MAX,
+  LONG_CHAPTERS_MIN,
+  LONG_CHAPTERS_MAX,
+  LONG_CHAPTER_DUR_MIN,
+  LONG_CHAPTER_DUR_MAX,
+  PATTERN_INTERRUPT_MAX_GAP_SEC,
+  PATTERN_INTERRUPT_MIN_DISTINCT,
   COMPILATION_KEYWORDS,
   SENSITIVE_TOPIC_KEYWORDS,
   FORBIDDEN_DIAGNOSTIC_PATTERNS,
@@ -455,21 +461,41 @@ export function validateManifest(manifestInput, options = {}) {
     }
   }
 
-  // Kural C (v2): Uzun video kuralları, türetilmiş kısa videolar, compilation yasağı, topic_registry
+  // Kural C & Bölüm 13 (v2): Uzun video kuralları, desen kırıcılar, türetilmiş kısa videolar, compilation yasağı, topic_registry
   if (format === 'long') {
     const chaps = manifest.chapters;
-    if (!Array.isArray(chaps) || chaps.length < 3) {
-      addError('Kural C', 'chapters', 'Uzun videoda en az 3 bölümlü chapters ([{title, start_sec}]) zorunludur.', 'Bölüm listesi ve başlangıç saniyelerini ekleyin.');
+    if (!Array.isArray(chaps) || chaps.length < LONG_CHAPTERS_MIN || chaps.length > LONG_CHAPTERS_MAX) {
+      addError('Kural C', 'chapters', `Uzun videoda bölüm sayısı ${LONG_CHAPTERS_MIN}–${LONG_CHAPTERS_MAX} aralığında olmalıdır (mevcut: ${Array.isArray(chaps) ? chaps.length : 0}).`, '6-8 arası bölüm tanımlayın.');
     } else {
       let prevStart = -1;
+      let prevSet = null;
+      let prevPal = null;
       for (let i = 0; i < chaps.length; i++) {
         const c = chaps[i];
-        const st = Number(c?.start_sec);
+        const st = Number(c?.start_sec ?? c?.start);
+        const nextSt = i + 1 < chaps.length ? Number(chaps[i + 1]?.start_sec ?? chaps[i + 1]?.start) : dur;
+        const end = c?.end !== undefined ? Number(c.end) : nextSt;
+        const chDur = end - st;
         if (!c?.title || Number.isNaN(st) || (i === 0 && st !== 0) || st <= prevStart || (!Number.isNaN(dur) && st >= dur)) {
           addError('Kural C', `chapters[${i}]`, 'Bölüm zaman damgaları 0\'dan başlamalı, artan sırada ve video süresinden küçük olmalıdır.', 'chapters zamanlarını düzeltin.');
           break;
         }
+        if (Number.isNaN(chDur) || chDur < LONG_CHAPTER_DUR_MIN || chDur > LONG_CHAPTER_DUR_MAX) {
+          addError('Kural C', `chapters[${i}]`, `Her bölüm süresi ${LONG_CHAPTER_DUR_MIN}–${LONG_CHAPTER_DUR_MAX} sn aralığında olmalı (mevcut: ${chDur} sn).`, 'Bölüm süresini 40–70 sn aralığına ayarlayın.');
+        }
+        if (isKnownValue(c.set_id) && prevSet && c.set_id === prevSet) {
+          addError('Kural C', `chapters[${i}].set_id`, `Ardışık bölümlerde aynı mekân (${c.set_id}) kullanılamaz.`, 'Ardışık bölümlere farklı set_id atayın.');
+        }
+        if (isKnownValue(c.palette_id) && prevPal && c.palette_id === prevPal) {
+          addError('Kural C', `chapters[${i}].palette_id`, `Ardışık bölümlerde aynı palet (${c.palette_id}) kullanılamaz.`, 'Ardışık bölümlere farklı palette_id atayın.');
+        }
         prevStart = st;
+        prevSet = isKnownValue(c.set_id) ? c.set_id : null;
+        prevPal = isKnownValue(c.palette_id) ? c.palette_id : null;
+      }
+      const lastEnd = Number(chaps[chaps.length - 1]?.end ?? dur);
+      if (!Number.isNaN(dur) && Math.abs(lastEnd - dur) > 2) {
+        addError('Kural C', 'chapters', `Bölümlerin toplam bitişi (${lastEnd} sn) video süresiyle (${dur} sn) uyuşmuyor.`, 'Son bölüm bitişini duration_sec ile hizalayın.');
       }
     }
     if (!/\b00:00\b/.test(String(manifest.metadata?.description || ''))) {
@@ -477,7 +503,40 @@ export function validateManifest(manifestInput, options = {}) {
     }
     const sdt = manifest.scene_duration_target_sec;
     if (!sdt || Number(sdt.min) < LONG_SCENE_DURATION_MIN || Number(sdt.max) > LONG_SCENE_DURATION_MAX) {
-      addError('Kural C', 'scene_duration_target_sec', `Uzun videoda sahne süre hedefi ${LONG_SCENE_DURATION_MIN}–${LONG_SCENE_DURATION_MAX} sn aralığında olmalıdır.`, 'scene_duration_target_sec değerini 10–20 sn aralığına ayarlayın.');
+      addError('Kural C', 'scene_duration_target_sec', `Uzun videoda sahne süre hedefi ${LONG_SCENE_DURATION_MIN}–${LONG_SCENE_DURATION_MAX} sn aralığında olmalıdır.`, 'scene_duration_target_sec değerini 8–20 sn aralığına ayarlayın.');
+    }
+
+    // Desen kırıcı doğrulaması (Bölüm 13 / Madde 4)
+    const pis = manifest.pattern_interrupts;
+    if (!Array.isArray(pis) || pis.length === 0) {
+      addError('Kural C', 'pattern_interrupts', 'Uzun videoda pattern_interrupts zorunludur.', 'En az 4 farklı tür ve <=35 sn aralıkla desen kırıcılar ekleyin.');
+    } else {
+      const sortedPi = [...pis].sort((a, b) => Number(a.t) - Number(b.t));
+      const distinctTypes = new Set(sortedPi.map((p) => p.type).filter(Boolean));
+      if (distinctTypes.size < PATTERN_INTERRUPT_MIN_DISTINCT) {
+        addError('Kural C', 'pattern_interrupts', `En az ${PATTERN_INTERRUPT_MIN_DISTINCT} farklı desen kırıcı türü kullanılmalı (mevcut: ${distinctTypes.size}).`, 'pools/pattern_interrupts.json içinden farklı türler ekleyin.');
+      }
+      if (Number(sortedPi[0].t) > PATTERN_INTERRUPT_MAX_GAP_SEC) {
+        addError('Kural C', 'pattern_interrupts', `İlk desen kırıcı en geç ${PATTERN_INTERRUPT_MAX_GAP_SEC} sn içinde gelmelidir (mevcut: ${sortedPi[0].t} sn).`, 'İlk desen kırıcıyı <=35 sn içine alın.');
+      }
+      for (let i = 1; i < sortedPi.length; i++) {
+        const gap = Number(sortedPi[i].t) - Number(sortedPi[i - 1].t);
+        if (gap > PATTERN_INTERRUPT_MAX_GAP_SEC) {
+          addError('Kural C', 'pattern_interrupts', `İki desen kırıcı arası ${PATTERN_INTERRUPT_MAX_GAP_SEC} sn\'yi aşamaz (${sortedPi[i - 1].t}s -> ${sortedPi[i].t}s = ${gap}s).`, 'Araya yeni desen kırıcı ekleyin.');
+          break;
+        }
+        if (sortedPi[i].type === sortedPi[i - 1].type) {
+          addError('Kural C', 'pattern_interrupts', `Aynı desen kırıcı türü (${sortedPi[i].type}) arka arkaya gelemez.`, 'Ardışık desen kırıcı türlerini değiştirin.');
+          break;
+        }
+      }
+      const tailGap = !Number.isNaN(dur) ? dur - Number(sortedPi[sortedPi.length - 1].t) : 0;
+      if (tailGap > PATTERN_INTERRUPT_MAX_GAP_SEC) {
+        addError('Kural C', 'pattern_interrupts', `Son desen kırıcı ile bitiş arasında ${tailGap} sn boşluk var (<= ${PATTERN_INTERRUPT_MAX_GAP_SEC} sn olmalı).`, 'Video sonuna yakın bir desen kırıcı daha ekleyin.');
+      }
+    }
+    if (!Array.isArray(manifest.intensity_curve) || manifest.intensity_curve.length === 0) {
+      addError('Kural C', 'intensity_curve', 'Uzun videoda intensity_curve alanı zorunludur.', 'Bölümlere göre yoğunluk eğrisi ekleyin.');
     }
   }
 

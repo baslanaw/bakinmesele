@@ -1,5 +1,5 @@
 // main.js — loads a story, exposes window.render(t) for frame-exact capture (no Remotion, no realtime clock).
-// URL: /engine/index.html?story=is-odasi[&scale=0.5][&nocap=1]
+// URL: /engine/index.html?story=is-odasi[&scale=0.5][&format=long|short][&chapter=N][&reel=1][&nocap=1]
 import * as THREE from 'three';
 import { Post } from './post.js';
 import { groupWords, drawCaption } from './captions.js';
@@ -8,6 +8,8 @@ const q = new URLSearchParams(location.search);
 const STORY = q.get('story') || 'is-odasi';
 const SCALE = parseFloat(q.get('scale') || '1');
 const FORMAT = q.get('format') === 'long' ? 'long' : 'short';
+const CHAPTER = q.get('chapter') ? Number(q.get('chapter')) : null;
+const REEL = q.get('reel') === '1';
 const BASE_W = FORMAT === 'long' ? 1920 : 1080;
 const BASE_H = FORMAT === 'long' ? 1080 : 1920;
 const W = Math.round(BASE_W * SCALE), H = Math.round(BASE_H * SCALE);
@@ -25,16 +27,35 @@ const g = out.getContext('2d');
 const base = `/stories/${STORY}/`;
 const story = await import(base + 'story.js');
 const manifestFile = q.get('manifest');
-const manifest = manifestFile
-  ? await (await fetch(`/manifests/${encodeURIComponent(manifestFile)}`)).json().catch(() => null)
+const manifestUrl = manifestFile
+  ? (manifestFile.startsWith('/') ? manifestFile : `/manifests/${encodeURIComponent(manifestFile)}`)
+  : null;
+const manifest = manifestUrl
+  ? await (await fetch(manifestUrl)).json().catch(() => null)
   : null;
 const words = await (await fetch(base + (story.WORDS || 'voice/words.json'))).json();
 const env = await (await fetch(base + (story.ENV || 'voice/env.json'))).json().catch(() => []);
-const groups = groupWords(words.words);
 const scene = new THREE.Scene();
 const cam = new THREE.PerspectiveCamera(50, W / H, .1, 400);
-const ctx = { THREE, scene, cam, renderer, W, H, format: FORMAT, manifest, words: words.words, env, fps: story.FPS || 30 };
+const ctx = {
+  THREE,
+  scene,
+  cam,
+  renderer,
+  W,
+  H,
+  aspect: W / H,
+  format: FORMAT,
+  chapter: CHAPTER,
+  reel: REEL,
+  slug: STORY,
+  manifest,
+  words: words.words || [],
+  env,
+  fps: story.FPS || 30,
+};
 await story.setup(ctx);
+const groups = groupWords(ctx.words, { format: FORMAT });
 const post = new Post(renderer, W, H);
 
 function one(t) {
@@ -54,9 +75,18 @@ window.render = (t) => {
     }
     g.globalAlpha = 1;
   }
-  if (!q.has('nocap') && look.captions !== false) drawCaption(g, groups, t, W, H);
+  if (!q.has('nocap') && look.captions !== false) drawCaption(g, groups, t, W, H, { format: FORMAT });
   if (story.overlay) story.overlay(g, t, ctx);
 };
-window.__meta = { DUR: story.DUR, FPS: story.FPS || 30, NAME: story.NAME || STORY, W, H, CUES: story.CUES || [] };
+window.__meta = {
+  DUR: story.DUR,
+  FPS: story.FPS || 30,
+  NAME: story.NAME || STORY,
+  FORMAT,
+  CHAPTER,
+  W,
+  H,
+  CUES: story.CUES || [],
+};
 window.__ready = true;
 if (!q.has('capture')) { const t0 = performance.now(); const loop = () => { window.render(((performance.now() - t0) / 1000) % story.DUR); requestAnimationFrame(loop); }; loop(); }
