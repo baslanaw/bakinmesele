@@ -1,16 +1,49 @@
 # mix.py — original score + sound effects synthesized with numpy, mixed under the voice.
-#   python mix.py <story_dir>
+#   python mix.py <story_dir> [--manifest <path/to/video_id.json>]
 # Reads <story>/voice/voice.wav and <story>/audio/cues.json (written by render.mjs), writes <story>/audio/mix.wav
 # (+ music.wav / sfx.wav stems). No samples, no libraries beyond numpy + ffmpeg.
-import sys, json, subprocess, pathlib
+import sys, json, subprocess, pathlib, argparse
 import numpy as np
 
 SR = 48000
-story = pathlib.Path(sys.argv[1])
+
+def parse_args():
+    p = argparse.ArgumentParser(add_help=False)
+    p.add_argument('story', help='Story directory (e.g. stories/is-odasi)')
+    p.add_argument('--manifest', default=None, help='Optional path to manifests/video_<id>.json')
+    p.add_argument('--human-segment', action='append', default=[], help='Optional human audio segment: <path:start_sec[:end_sec]>')
+    return p.parse_args()
+
+args = parse_args()
+story = pathlib.Path(args.story)
 cues = json.load(open(story / 'audio' / 'cues.json', encoding='utf-8'))
-DUR = cues['DUR']
+DUR = float(cues['DUR'])
 N = int(DUR * SR)
-rng = np.random.default_rng(7)
+
+def find_manifest(story_dir: pathlib.Path, explicit_path):
+    if explicit_path:
+        p = pathlib.Path(explicit_path)
+        return json.load(open(p, encoding='utf-8')) if p.exists() else None
+    repo_root = pathlib.Path(__file__).resolve().parents[2]
+    manifests_dir = repo_root / 'manifests'
+    if not manifests_dir.exists():
+        return None
+    slug = story_dir.name
+    direct = manifests_dir / f'video_{slug}.json'
+    if direct.exists():
+        return json.load(open(direct, encoding='utf-8'))
+    for f in sorted(manifests_dir.glob('video_*.json')):
+        try:
+            data = json.load(open(f, encoding='utf-8'))
+            if data.get('story_slug') == slug or str(data.get('id')) == slug:
+                return data
+        except Exception:
+            continue
+    return None
+
+manifest = find_manifest(story, args.manifest)
+seed = int(manifest['seed']) if manifest and manifest.get('seed') else 7
+rng = np.random.default_rng(seed)
 
 def load(p):
     raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(p), '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True).stdout
@@ -29,61 +62,172 @@ def put(buf, t, x, g=1.0):
 
 # ------------------------------------------------------------------ instruments
 def pluck(freq, dur=1.2, bright=.5):            # Karplus-Strong: an oud-like string
-    n = int(dur * SR); p = int(SR / freq)
+    n = int(dur * SR); p = max(2, int(SR / max(freq, 20)))
     buf = rng.uniform(-1, 1, p) * 1.0; out = np.zeros(n)
     for i in range(n):
         out[i] = buf[i % p]
         buf[i % p] = .5 * (buf[i % p] + buf[(i + 1) % p]) * (.994 + bright * .004)
     return out * env_ad(n, .002, dur * .5)
+
+def piano_note(freq, dur=1.1, bright=.6):
+    n = int(dur * SR); t = np.arange(n) / SR
+    sig = (
+        1.0 * np.sin(2 * np.pi * freq * t)
+        + 0.45 * bright * np.sin(2 * np.pi * freq * 2 * t) * np.exp(-t * 3.5)
+        + 0.22 * bright * np.sin(2 * np.pi * freq * 3 * t) * np.exp(-t * 5.5)
+    )
+    return sig * env_ad(n, .003, dur * .42) * .45
+
+def epiano_note(freq, dur=1.2, bright=.55):
+    n = int(dur * SR); t = np.arange(n) / SR
+    bell = np.sin(2 * np.pi * freq * 7 * t) * np.exp(-t * 14) * .25 * bright
+    body = np.sin(2 * np.pi * freq * t) + .3 * np.sin(2 * np.pi * freq * 2 * t)
+    return (body + bell) * env_ad(n, .004, dur * .55) * .4
+
+def synth_note(freq, dur=.7, bright=.65):
+    n = int(dur * SR); t = np.arange(n) / SR
+    saw = ((t * freq) % 1 * 2 - 1) * .6 + ((t * freq * 1.005) % 1 * 2 - 1) * .4
+    hi = 700 + bright * 2800
+    return band(saw, 60, hi) * env_ad(n, .01, dur * .45) * .35
+
+def marimba_note(freq, dur=.6, bright=.6):
+    n = int(dur * SR); t = np.arange(n) / SR
+    sig = np.sin(2 * np.pi * freq * t) + .25 * bright * np.sin(2 * np.pi * freq * 4 * t) * np.exp(-t * 18)
+    return sig * env_ad(n, .002, dur * .25) * .5
+
+def string_note(freq, dur=1.5, bright=.55):
+    n = int(dur * SR); t = np.arange(n) / SR
+    vib = 1 + 0.004 * np.sin(2 * np.pi * 5.2 * t)
+    saw = ((t * freq * vib) % 1 * 2 - 1) + ((t * freq * 0.996 * vib) % 1 * 2 - 1)
+    return band(saw, 120, 1200 + bright * 1600) * env_ad(n, .18, dur * .6) * .22
+
 def drum(kind='dum'):                            # frame drum: dum (low) / tek (slap)
     n = int(.4 * SR); t = np.arange(n) / SR
     if kind == 'dum': return np.sin(2 * np.pi * (70 + 60 * np.exp(-t * 30)) * t) * env_ad(n, .001, .16) * .9
+    if kind == 'tick': return band(rng.standard_normal(n), 2500, 7500) * env_ad(n, .0004, .018) * .45
+    if kind == 'wood': return np.sin(2 * np.pi * 680 * t) * env_ad(n, .0005, .03) * .4
     return band(rng.standard_normal(n), 1500, 6000) * env_ad(n, .0005, .03) * .5 + np.sin(2 * np.pi * 330 * t) * env_ad(n, .001, .04) * .2
+
 def pad(freq, dur, amp=.08):                     # soft drone: detuned saws, low-passed
     n = int(dur * SR); t = np.arange(n) / SR
     x = sum(((t * freq * d) % 1 * 2 - 1) for d in (1, 1.004, .997, 2.002))
     x = band(x, 40, 900) * amp
     fade = np.minimum(1, np.minimum(t / .8, (dur - t) / .8)); return x * fade
 
-# ------------------------------------------------------------------ score (Hicaz on D, 100 bpm)
-HZ = {'D3': 146.8, 'Eb3': 155.6, 'F#3': 185.0, 'G3': 196.0, 'A3': 220.0, 'Bb3': 233.1, 'C4': 261.6, 'D4': 293.7, 'Eb4': 311.1, 'F#4': 370.0, 'A2': 110.0, 'D2': 73.4}
-music = np.zeros(N)
-beat = 60 / 100
-cut = next((c['t'] for c in cues['cues'] if c['type'] == 'cut'), DUR * .6)
-soot = sorted(c['t'] for c in cues['cues'] if c['type'] == 'whoosh')
-t_soot = soot[1] if len(soot) > 1 else cut + 3.6
-t_call = soot[2] if len(soot) > 2 else t_soot + 4.2
-motif = ['D4', 'Eb4', 'F#4', 'Eb4', 'D4', 'C4', 'Bb3', 'A3']
-t = 0.0; k = 0
-while t < DUR - .5:
-    sec = 'hall' if t < cut else 'kitchen' if t < t_soot else 'soot' if t < t_call else 'call'
-    b = int(round(t / beat))
-    if sec != 'soot':
-        if b % 2 == 0: put(music, t, pluck(HZ[motif[k % len(motif)]], 1.0, .6), .32 if sec != 'call' else .26); k += 1
-        if sec == 'kitchen' and b % 2 == 1: put(music, t, pluck(HZ['A3'], .6, .8), .18)
-    if b % 4 == 0: put(music, t, drum('dum'), .5 if sec != 'call' else .3)
-    if b % 4 == 2 and sec != 'call': put(music, t, drum('tek'), .35)
-    if sec == 'hall' and b % 4 == 3: put(music, t + beat / 2, drum('tek'), .25)
-    t += beat
-put(music, 0, pad(HZ['D2'], cut + .3, .07))
-put(music, t_soot, pad(HZ['A2'] * .5, t_call - t_soot + .3, .1))
-put(music, t_call, pad(HZ['D3'], DUR - t_call, .06))
-# final resolve chord
-for f in ('D3', 'A3', 'D4', 'F#4'): put(music, DUR - 1.4, pluck(HZ[f], 1.4, .3), .3)
+def build_manifest_score(m):
+    music_cfg = m.get('music', {})
+    bpm = float(music_cfg.get('tempo_bpm', 100))
+    family = music_cfg.get('enstruman_ailesi', 'piyano')
+    sp = music_cfg.get('synth_params', {})
+    root = float(sp.get('scale_root_hz', 220.0))
+    scale_type = sp.get('scale_type', 'minor')
+    bright = float(sp.get('brightness', 0.58))
+    perc = sp.get('percussion', 'soft')
+
+    scales = {
+        'major': [0, 2, 4, 5, 7, 9, 11, 12],
+        'minor': [0, 2, 3, 5, 7, 8, 10, 12],
+        'hijaz': [0, 1, 4, 5, 7, 8, 10, 12],
+    }
+    semitones = scales.get(scale_type, scales['minor'])
+    notes = [root * (2 ** (s / 12.0)) for s in semitones]
+    # Deterministik ama her seed için benzersiz 8 adımlı motif
+    motif_idx = rng.integers(0, len(notes), size=8)
+
+    def render_voice(freq, dur):
+        if family == 'piyano':
+            return piano_note(freq, dur, bright)
+        if family == 'elektrik_piyano':
+            return epiano_note(freq, dur, bright)
+        if family == 'synth':
+            return synth_note(freq, dur * .75, bright)
+        if family == 'vurmalilar_marimba':
+            return marimba_note(freq, dur * .65, bright)
+        if family == 'yaylilar':
+            return string_note(freq, dur * 1.15, bright)
+        if family in ('akustik_gitar', 'ud_kanun'):
+            return pluck(freq, dur, bright) * .45
+        if family == 'lo_fi_ritim':
+            return epiano_note(freq, dur * .9, bright * .8)
+        return pad(freq, dur * 1.1, .14)
+
+    music = np.zeros(N)
+    beat = 60.0 / max(bpm, 40.0)
+    t = 0.0
+    k = 0
+    while t < DUR - 0.35:
+        b = int(round(t / beat))
+        progress = t / max(DUR, 1e-6)
+        energy = 0.72 + 0.35 * np.sin(np.pi * progress)  # ortada doruk, sonda başa dönüş
+        if family == 'ambient_pad':
+            if b % 4 == 0:
+                f = notes[motif_idx[k % len(motif_idx)]] * 0.5
+                put(music, t, pad(f, min(beat * 4.2, DUR - t), .09 * energy))
+                k += 1
+        else:
+            if b % 2 == 0 or (progress > 0.4 and progress < 0.8 and b % 2 == 1):
+                f = notes[motif_idx[k % len(motif_idx)]]
+                put(music, t, render_voice(f, min(beat * 1.6, DUR - t)), .42 * energy)
+                k += 1
+        if perc != 'none':
+            if b % 4 == 0:
+                put(music, t, drum('dum'), .38 * energy)
+            if b % 4 == 2:
+                d_kind = 'wood' if perc == 'wood' else 'tick' if perc in ('tick', 'electronic') else 'tek'
+                put(music, t, drum(d_kind), .24 * energy)
+        t += beat
+    put(music, 0, pad(root * 0.5, min(DUR, DUR * 0.9), .045))
+    return music
+
+if manifest:
+    music = build_manifest_score(manifest)
+else:
+    # ------------------------------------------------------------------ legacy score (Hicaz on D, 100 bpm)
+    HZ = {'D3': 146.8, 'Eb3': 155.6, 'F#3': 185.0, 'G3': 196.0, 'A3': 220.0, 'Bb3': 233.1, 'C4': 261.6, 'D4': 293.7, 'Eb4': 311.1, 'F#4': 370.0, 'A2': 110.0, 'D2': 73.4}
+    music = np.zeros(N)
+    beat = 60 / 100
+    cut = next((c['t'] for c in cues['cues'] if c['type'] == 'cut'), DUR * .6)
+    soot = sorted(c['t'] for c in cues['cues'] if c['type'] == 'whoosh')
+    t_soot = soot[1] if len(soot) > 1 else cut + 3.6
+    t_call = soot[2] if len(soot) > 2 else t_soot + 4.2
+    motif = ['D4', 'Eb4', 'F#4', 'Eb4', 'D4', 'C4', 'Bb3', 'A3']
+    t = 0.0; k = 0
+    while t < DUR - .5:
+        sec = 'hall' if t < cut else 'kitchen' if t < t_soot else 'soot' if t < t_call else 'call'
+        b = int(round(t / beat))
+        if sec != 'soot':
+            if b % 2 == 0: put(music, t, pluck(HZ[motif[k % len(motif)]], 1.0, .6), .32 if sec != 'call' else .26); k += 1
+            if sec == 'kitchen' and b % 2 == 1: put(music, t, pluck(HZ['A3'], .6, .8), .18)
+        if b % 4 == 0: put(music, t, drum('dum'), .5 if sec != 'call' else .3)
+        if b % 4 == 2 and sec != 'call': put(music, t, drum('tek'), .35)
+        if sec == 'hall' and b % 4 == 3: put(music, t + beat / 2, drum('tek'), .25)
+        t += beat
+    put(music, 0, pad(HZ['D2'], cut + .3, .07))
+    put(music, t_soot, pad(HZ['A2'] * .5, t_call - t_soot + .3, .1))
+    put(music, t_call, pad(HZ['D3'], DUR - t_call, .06))
+    for f in ('D3', 'A3', 'D4', 'F#4'): put(music, DUR - 1.4, pluck(HZ[f], 1.4, .3), .3)
 
 # ------------------------------------------------------------------ effects
 sfx = np.zeros(N)
 def noise(d): return rng.standard_normal(int(round(d * SR)))
+
+sfx_type_map = {}
+if manifest and isinstance(manifest.get('sfx_set'), list):
+    for item in manifest['sfx_set']:
+        if isinstance(item, dict) and item.get('id') and item.get('synth_type'):
+            sfx_type_map[item['id']] = item['synth_type']
+
 for c in cues['cues']:
-    t0, ty, d = c['t'], c['type'], c.get('dur', 1.0)
+    t0, raw_ty, d = c['t'], c['type'], c.get('dur', 1.0)
+    ty = sfx_type_map.get(raw_ty, raw_ty)
     n = int(d * SR)
     if ty == 'whoosh':
         x = noise(.45); tt = np.arange(len(x)) / SR
         x = band(x, 300, 3500) * np.sin(np.pi * tt / .45) ** 2; put(sfx, t0, x, .35)
-    elif ty == 'rise':                           # the camera flies up with the smoke: air that swells, then stops dead
+    elif ty == 'rise':
         x = noise(d); tt = np.arange(len(x)) / SR
-        x = band(x, 250, 2600) * (tt / d) ** 1.7 * np.minimum(1, (d - tt) / .06); put(sfx, t0, x, .3)
-    elif ty == 'lock':                           # a padlock snapping shut: a dry click, a low thunk, a short metal ring
+        x = band(x, 250, 2600) * (tt / max(d, 1e-4)) ** 1.7 * np.minimum(1, (d - tt) / .06); put(sfx, t0, x, .3)
+    elif ty == 'lock':
         nb = int(.6 * SR); tt = np.arange(nb) / SR
         x = band(noise(.6), 1800, 8000)[:nb] * env_ad(nb, .0004, .01) * 1.3 + np.sin(2 * np.pi * 150 * tt) * env_ad(nb, .001, .045) * .9
         x += sum(np.sin(2 * np.pi * f * tt) * env_ad(nb, .0005, dc) * a for f, dc, a in [(860, .05, .8), (1730, .1, .6), (2950, .13, .45), (4410, .08, .3)])
@@ -99,9 +243,9 @@ for c in cues['cues']:
     elif ty == 'simmer':
         x = band(noise(d), 2000, 8000) * .05
         for _ in range(int(d * 14)):
-            tb = rng.uniform(0, d - .1); fb = rng.uniform(300, 750); nb = int(.06 * SR)
+            tb = rng.uniform(0, max(0.01, d - .1)); fb = rng.uniform(300, 750); nb = int(.06 * SR)
             b2 = np.sin(2 * np.pi * np.linspace(fb, fb * 1.6, nb) * np.arange(nb) / SR) * env_ad(nb, .002, .015)
-            i = int(tb * SR); x[i:i + nb] += b2 * .25
+            i = int(tb * SR); x[i:i + nb] += b2[:max(0, len(x) - i)] * .25
         put(sfx, t0, x * np.minimum(1, np.arange(len(x)) / SR / .3), .55)
     elif ty == 'boom':
         nb = int(1.2 * SR); tt = np.arange(nb) / SR
@@ -119,7 +263,7 @@ for c in cues['cues']:
     elif ty == 'pen':
         x = np.zeros(n)
         for _ in range(int(d * 7)):
-            ts = rng.uniform(0, d - .2); ns = int(rng.uniform(.08, .2) * SR)
+            ts = rng.uniform(0, max(0.01, d - .2)); ns = int(rng.uniform(.08, .2) * SR)
             s = band(noise(ns / SR), 2500, 9000) * np.sin(np.pi * np.arange(ns) / ns) ** 2; j = int(ts * SR); x[j:j + ns] += s[:max(0, min(ns, n - j))]
         put(sfx, t0, x, .12)
     elif ty == 'shimmer':
@@ -129,22 +273,78 @@ for c in cues['cues']:
     elif ty == 'lamps':
         x = band(noise(d), 80, 600) * .25
         for _ in range(int(d * 3)):
-            j = int(rng.uniform(0, d - .05) * SR); x[j:j + 200] += rng.standard_normal(200) * .6 * np.exp(-np.arange(200) / 40)
+            j = int(rng.uniform(0, max(0.01, d - .05)) * SR); x[j:j + 200] += rng.standard_normal(min(200, max(0, len(x) - j))) * .6 * np.exp(-np.arange(min(200, max(0, len(x) - j))) / 40)
         put(sfx, t0, x * np.minimum(1, np.arange(len(x)) / SR / .5), .06)
 
 # ------------------------------------------------------------------ mix: voice on top, music ducked under it
-voice = load(story / 'voice' / 'voice.wav'); voice = np.pad(voice, (0, max(0, N - len(voice))))[:N]
+voice_path = story / 'voice' / 'voice.wav'
+if voice_path.exists():
+    voice = load(voice_path)
+    voice = np.pad(voice, (0, max(0, N - len(voice))))[:N]
+else:
+    voice = np.zeros(N, dtype=np.float32)
+
+def rms(x): return np.sqrt(np.mean(x[np.abs(x) > 1e-5] ** 2)) if np.any(np.abs(x) > 1e-5) else 1
+
+# Madde F: İnsan sesi bölümlerini (wav/mp3) birleştir ve seviye dengesi + crossfade uygula
+human_segments = []
+if manifest and isinstance(manifest.get('voice'), dict):
+    for seg in manifest['voice'].get('human_segments') or []:
+        if isinstance(seg, dict) and seg.get('path'):
+            human_segments.append(seg)
+for raw_seg in args.human_segment:
+    parts = raw_seg.split(':')
+    if len(parts) >= 2:
+        human_segments.append({
+            'path': parts[0],
+            'start_sec': float(parts[1]),
+            'end_sec': float(parts[2]) if len(parts) > 2 else None,
+        })
+
+if human_segments:
+    ref_rms = rms(voice) if np.any(np.abs(voice) > 1e-5) else 0.08
+    fade_samples = int(0.03 * SR)
+    for seg in human_segments:
+        seg_path = pathlib.Path(seg['path'])
+        if not seg_path.is_absolute():
+            seg_path = story / seg_path if (story / seg_path).exists() else pathlib.Path(__file__).resolve().parents[2] / seg_path
+        if not seg_path.exists():
+            continue
+        seg_audio = load(seg_path)
+        seg_rms = rms(seg_audio)
+        if seg_rms > 1e-6:
+            seg_audio = seg_audio * (ref_rms / seg_rms)
+        start_i = max(0, int(float(seg.get('start_sec', 0)) * SR))
+        max_len = N - start_i
+        if seg.get('end_sec') is not None:
+            max_len = min(max_len, max(0, int((float(seg['end_sec']) - float(seg.get('start_sec', 0))) * SR)))
+        seg_len = min(len(seg_audio), max_len)
+        if seg_len <= 0:
+            continue
+        seg_slice = seg_audio[:seg_len].copy()
+        f = min(fade_samples, seg_len // 4)
+        if f > 0:
+            fade_in = np.linspace(0.0, 1.0, f)
+            fade_out = np.linspace(1.0, 0.0, f)
+            voice[start_i:start_i + f] = voice[start_i:start_i + f] * (1.0 - fade_in) + seg_slice[:f] * fade_in
+            if seg_len > 2 * f:
+                voice[start_i + f:start_i + seg_len - f] = seg_slice[f:seg_len - f]
+            voice[start_i + seg_len - f:start_i + seg_len] = (
+                voice[start_i + seg_len - f:start_i + seg_len] * (1.0 - fade_out) + seg_slice[seg_len - f:] * fade_out
+            )
+        else:
+            voice[start_i:start_i + seg_len] = seg_slice
+
 win = int(.05 * SR); ve = np.sqrt(np.convolve(voice ** 2, np.ones(win) / win, mode='same'))
 active = np.convolve((ve > .02).astype(float), np.ones(int(.25 * SR)) / int(.25 * SR), mode='same')
 duck = 1 - .45 * np.clip(active, 0, 1)
-def rms(x): return np.sqrt(np.mean(x[np.abs(x) > 1e-5] ** 2)) if np.any(np.abs(x) > 1e-5) else 1
 vr = rms(voice)
-music *= (vr / rms(music)) * 10 ** (-17 / 20)        # music ~17 dB under the voice (before ducking)
-sfx *= (vr / max(rms(sfx), 1e-6)) * 10 ** (-16 / 20)  # effects ~11 dB under in LUFS terms
+music *= (vr / max(rms(music), 1e-6)) * 10 ** (-17 / 20)        # music ~17 dB under the voice (before ducking)
+sfx *= (vr / max(rms(sfx), 1e-6)) * 10 ** (-16 / 20)           # effects ~11 dB under in LUFS terms
 mix = voice + music * duck + sfx
-fade = np.ones(N); fl = int(.3 * SR); fade[-fl:] = np.linspace(1, 0, fl); mix *= fade
+fade = np.ones(N); fl = min(N, int(.3 * SR)); fade[-fl:] = np.linspace(1, 0, fl); mix *= fade
 out = story / 'audio'
 save(out / 'music.wav', music * duck); save(out / 'sfx.wav', sfx)
 save(out / 'premix.wav', mix / max(1e-6, np.abs(mix).max()) * .7)
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(out / 'premix.wav'), '-af', 'loudnorm=I=-14:TP=-2.3:LRA=11,aresample=48000', str(out / 'mix.wav')], check=True)
-print('OK mix.wav', round(DUR, 2), 's')
+print('OK mix.wav', round(DUR, 2), 's', f'(seed={seed})')

@@ -7,7 +7,10 @@ import { groupWords, drawCaption } from './captions.js';
 const q = new URLSearchParams(location.search);
 const STORY = q.get('story') || 'is-odasi';
 const SCALE = parseFloat(q.get('scale') || '1');
-const W = Math.round(1080 * SCALE), H = Math.round(1920 * SCALE);
+const FORMAT = q.get('format') === 'long' ? 'long' : 'short';
+const BASE_W = FORMAT === 'long' ? 1920 : 1080;
+const BASE_H = FORMAT === 'long' ? 1080 : 1920;
+const W = Math.round(BASE_W * SCALE), H = Math.round(BASE_H * SCALE);
 
 const glc = document.getElementById('gl'), out = document.getElementById('out');
 glc.width = W; glc.height = H; out.width = W; out.height = H;
@@ -21,12 +24,16 @@ const g = out.getContext('2d');
 
 const base = `/stories/${STORY}/`;
 const story = await import(base + 'story.js');
+const manifestFile = q.get('manifest');
+const manifest = manifestFile
+  ? await (await fetch(`/manifests/${encodeURIComponent(manifestFile)}`)).json().catch(() => null)
+  : null;
 const words = await (await fetch(base + (story.WORDS || 'voice/words.json'))).json();
 const env = await (await fetch(base + (story.ENV || 'voice/env.json'))).json().catch(() => []);
 const groups = groupWords(words.words);
 const scene = new THREE.Scene();
 const cam = new THREE.PerspectiveCamera(50, W / H, .1, 400);
-const ctx = { THREE, scene, cam, renderer, W, H, words: words.words, env, fps: story.FPS || 30 };
+const ctx = { THREE, scene, cam, renderer, W, H, format: FORMAT, manifest, words: words.words, env, fps: story.FPS || 30 };
 await story.setup(ctx);
 const post = new Post(renderer, W, H);
 

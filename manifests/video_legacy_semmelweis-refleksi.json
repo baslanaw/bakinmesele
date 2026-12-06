@@ -1,0 +1,169 @@
+{
+  "schema_version": "2.0.0",
+  "validation_mode": "legacy",
+  "legacy": true,
+  "id": "legacy_semmelweis-refleksi",
+  "story_slug": "semmelweis-refleksi",
+  "konu": "1847 El Yıkama Skandalı & Semmelweis Refleksi",
+  "tarih": "2026-12-01",
+  "created_at": "2026-12-01T17:19:49.912Z",
+  "sequence_index": 12,
+  "format": "short",
+  "duration_sec": 47.8,
+  "seed": 289491658,
+  "brand_fixed": {
+    "channel_name": "Bakın, mesele...",
+    "handle": "@bakinmesele",
+    "font_family": "Segoe UI Black",
+    "animation_style": "yumurta-kafa 2D karakter kartı + 3D dünya",
+    "cover_style": "sabit @bakinmesele kapak mantığı",
+    "tone": "sade Türkçe"
+  },
+  "music": {
+    "track_id": "legacy_track_semmelweis-refleksi",
+    "tempo_bpm": 118,
+    "tonalite": "unknown",
+    "enstruman_ailesi": "unknown",
+    "license": {
+      "status": "original_procedural",
+      "commercial_use": true,
+      "attribution_required": false
+    }
+  },
+  "sfx_set": [],
+  "location": {
+    "id": "legacy_loc_semmelweis-refleksi",
+    "tanim": "unknown"
+  },
+  "characters": [
+    {
+      "id": "legacy_char_semmelweis",
+      "ad": "semmelweis",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_profesor",
+      "ad": "profesor",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_doktorKibir1",
+      "ad": "doktorKibir1",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_doktorKibir2",
+      "ad": "doktorKibir2",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_ebeKadin",
+      "ad": "ebeKadin",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_anneKadin",
+      "ad": "anneKadin",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_doktorOtopsi1",
+      "ad": "doktorOtopsi1",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_doktorOtopsi2",
+      "ad": "doktorOtopsi2",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_modernKisi",
+      "ad": "modernKisi",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    }
+  ],
+  "palette": "unknown",
+  "layout_preset_id": "unknown",
+  "mascot_position": "unknown",
+  "shot_profile": "unknown",
+  "subtitle_preset": "unknown",
+  "label_preset": "unknown",
+  "cta_text": "unknown",
+  "narrative_structure": "unknown",
+  "editing_rhythm": "unknown",
+  "skeleton_type": "unknown",
+  "term_reveal_point": "unknown",
+  "hook_type": "unknown",
+  "hook_text": "Doktorlara \"elinizi yıkayın\" dediği için alaya alınıp akıl hastanesine kapatıldı!",
+  "outro_text": "ne olabilir? İşte bu yüzden, kanıtı gözlerinin önünde olsa bile...",
+  "sources": [
+    {
+      "calisma_olay_adi": "Encyclopaedia Britannica — Ignaz Semmelweis",
+      "arastirmaci": "unknown",
+      "yil": "unknown",
+      "dogrulama_durumu": "dogrulandi"
+    },
+    {
+      "calisma_olay_adi": "NIH / PubMed Central — Ignaz Semmelweis and the birth of infection control & Döbling asylum / 1865 sepsis",
+      "arastirmaci": "unknown",
+      "yil": 1865,
+      "dogrulama_durumu": "dogrulandi"
+    },
+    {
+      "calisma_olay_adi": "Museum of Health Care at Kingston — First vs. Second Clinic",
+      "arastirmaci": "unknown",
+      "yil": "unknown",
+      "dogrulama_durumu": "dogrulandi"
+    },
+    {
+      "calisma_olay_adi": "Ohio State University / Robert Anton Wilson (The Game of Life, 1979)",
+      "arastirmaci": "unknown",
+      "yil": 1979,
+      "dogrulama_durumu": "dogrulandi"
+    }
+  ],
+  "voiceover_source": "tts",
+  "human_voice_ratio": 0,
+  "voice": {
+    "source": "tts",
+    "prosody_markup": "unknown"
+  },
+  "real_person_images": [],
+  "ai_likeness_of_real_person": false,
+  "sensitive_topic": false,
+  "metadata": {
+    "title": "1847 El Yıkama Skandalı & Semmelweis Refleksi",
+    "description": "unknown",
+    "tags": [
+      "semmelweis-refleksi"
+    ],
+    "altered_or_synthetic_content": true
+  }
+}

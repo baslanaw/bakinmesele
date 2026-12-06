@@ -1,0 +1,61 @@
+{
+  "version": "2.0.0",
+  "description": "Bakın, mesele... kanalı için görsel yerleşim, kamera/çekim profili, altyazı, üst etiket ve CTA varyasyon havuzları.",
+  "mascot_positions": [
+    { "id": "sag_alt", "ad": "Sağ Alt Köşe", "aciklama": "Maskot ekranın sağ alt köşesinde anlatım ve jest yapar." },
+    { "id": "sol_alt", "ad": "Sol Alt Köşe", "aciklama": "Maskot ekranın sol alt köşesinde sahneye eşlik eder." },
+    { "id": "orta", "ad": "Orta Ön Plan", "aciklama": "Maskot sahne merkezinde anlatıcı ve yönlendirici konumdadır." },
+    { "id": "yari_boy_yakin", "ad": "Yarı Boy Yakın Plan", "aciklama": "Maskot göğüs/omuz planında yakın kadrajda tepki ve mimik verir." },
+    { "id": "sadece_ses", "ad": "Sadece Ses (Ekranda Yok)", "aciklama": "Anlatım dış ses olarak akar; ekranda yalnızca mekan, nesneler ve yan karakterler görünür." }
+  ],
+  "shot_profiles": [
+    { "id": "genis_plan_agirlikli", "ad": "Geniş Plan Ağırlıklı (Yavaş Pan/Dolly)", "camera_motion": "yavas_pan_dolly", "aciklama": "Mekanı öne çıkaran geniş kadrajlar ve kesintisiz yavaş yatay kayma." },
+    { "id": "orta_plan_agirlikli", "ad": "Orta Plan Ağırlıklı (Yumuşak Truck & Zoom)", "camera_motion": "yumusak_truck_zoom", "aciklama": "Karakter etkileşimini okutan orta planlar ve yavaş yaklaşma." },
+    { "id": "yakin_plan_vurgulu", "ad": "Yakın Plan Vurgulu (Mikro Zoom)", "camera_motion": "mikro_zoom_tepki", "aciklama": "Yüz/nesne detaylarına odaklanan yakın planlar ve vurgu anlarında mikro yaklaşma." },
+    { "id": "karisik_dinamik", "ad": "Karışık Plan (Geniş-Orta-Yakın Akışı)", "camera_motion": "karisik_yavas_pan_zoom", "aciklama": "Geniş açılış, orta gelişme ve yakın doruk planları arasında akıcı yavaş kamera hareketi." }
+  ],
+  "subtitle_presets": [
+    { "id": "sub_alt_kalin_altin", "ad": "Alt Bant Kalın Altın Vurgu", "pozisyon": "alt", "kalinlik": "black", "vurgu_rengi": "#ffcb66", "mod": "kelime_kelime" },
+    { "id": "sub_orta_bold_beyaz", "ad": "Orta Bant Bold Turkuaz Vurgu", "pozisyon": "orta", "kalinlik": "bold", "vurgu_rengi": "#5ce1e6", "mod": "kelime_kelime" },
+    { "id": "sub_ust_orta_cumle", "ad": "Üst-Orta Cümle Akışı", "pozisyon": "ust_orta", "kalinlik": "bold", "vurgu_rengi": "#ffd97d", "mod": "cumle_cumle" },
+    { "id": "sub_alt_satir_mercan", "ad": "Alt Satır Bloğu Mercan Vurgu", "pozisyon": "alt", "kalinlik": "black", "vurgu_rengi": "#ff8577", "mod": "satir_blogu" },
+    { "id": "sub_orta_satir_nane", "ad": "Orta Satır Bloğu Nane Vurgu", "pozisyon": "orta", "kalinlik": "regular", "vurgu_rengi": "#7de2b8", "mod": "satir_blogu" },
+    { "id": "sub_ust_orta_kalin_lavanta", "ad": "Üst-Orta Kalın Lavanta Vurgu", "pozisyon": "ust_orta", "kalinlik": "black", "vurgu_rengi": "#c7b8ff", "mod": "cumle_cumle" }
+  ],
+  "label_presets": [
+    { "id": "lbl_her_sahnede_hap", "ad": "Her Sahnede İnce Hap Etiket", "stil": "yuvarlatilmis_hap", "gosterim_sikligi": "her_sahnede" },
+    { "id": "lbl_kavram_aninda_kart", "ad": "Sadece Kavram Anında Bilgi Kartı", "stil": "ince_bilgi_karti", "gosterim_sikligi": "sadece_kavram_aninda" },
+    { "id": "lbl_kavram_aninda_minimal", "ad": "Sadece Kavram Anında Sade Satır", "stil": "sade_baslik_satiri", "gosterim_sikligi": "sadece_kavram_aninda" },
+    { "id": "lbl_her_sahnede_ust_bant", "ad": "Her Sahnede Üst Köşe Küçük Etiket", "stil": "kose_etiketi", "gosterim_sikligi": "her_sahnede" },
+    { "id": "lbl_etiketsiz", "ad": "Üst Etiket Yok", "stil": "yok", "gosterim_sikligi": "hic" }
+  ],
+  "cta_pool": [
+    { "id": "cta_yok", "is_none": true, "text": "" },
+    { "id": "cta_sen_ne_yapardin", "is_none": false, "text": "Aynı durumda kalsan ilk tepkin ne olurdu, yorumda yaz." },
+    { "id": "cta_hangisi_daha_zor", "is_none": false, "text": "Sence bunu fark etmek mi daha zor, yoksa durdurmak mı?" },
+    { "id": "cta_kendi_hayatin", "is_none": false, "text": "Son bir haftada bu örüntüyü kendi hayatında nerede gördün?" },
+    { "id": "cta_iki_secenek", "is_none": false, "text": "Karşındaki sence bunu bilinçli mi yapıyor, yoksa alışkanlık mı?" },
+    { "id": "cta_en_sasirtici_kisim", "is_none": false, "text": "Bu deneyde seni en çok şaşırtan detay hangisi oldu?" },
+    { "id": "cta_uzun_video_davet", "is_none": false, "text": "Detaylı vaka analizini izlemek istersen kanalda uzun bölümü açabilirsin." },
+    { "id": "cta_bir_kelime", "is_none": false, "text": "Bu davranışı tek kelimeyle özetlesen ne derdin?" },
+    { "id": "cta_ilk_isaret", "is_none": false, "text": "Sence ilk uyarı işareti hangisi, yorumlarda paylaş." },
+    { "id": "cta_katiliyor_musun", "is_none": false, "text": "Araştırmacıların vardığı sonuca katılıyor musun?" },
+    { "id": "cta_deney_tahmini", "is_none": false, "text": "Deneye katılanların yerinde olsan sence sen nasıl davranırdın?" },
+    { "id": "cta_farkli_aci", "is_none": false, "text": "Bunu bir de karşı tarafın gözünden düşündüğünde ne değişiyor?" },
+    { "id": "cta_not_birak", "is_none": false, "text": "Aklına gelen en belirgin örneği aşağıya not bırakabilirsin." }
+  ],
+  "presets": [
+    { "id": "lay_01", "mascot_position": "sag_alt", "shot_profile": "genis_plan_agirlikli", "subtitle_preset": "sub_alt_kalin_altin", "label_preset": "lbl_kavram_aninda_kart" },
+    { "id": "lay_02", "mascot_position": "sol_alt", "shot_profile": "orta_plan_agirlikli", "subtitle_preset": "sub_orta_bold_beyaz", "label_preset": "lbl_her_sahnede_hap" },
+    { "id": "lay_03", "mascot_position": "orta", "shot_profile": "yakin_plan_vurgulu", "subtitle_preset": "sub_ust_orta_cumle", "label_preset": "lbl_etiketsiz" },
+    { "id": "lay_04", "mascot_position": "yari_boy_yakin", "shot_profile": "karisik_dinamik", "subtitle_preset": "sub_alt_satir_mercan", "label_preset": "lbl_kavram_aninda_minimal" },
+    { "id": "lay_05", "mascot_position": "sadece_ses", "shot_profile": "genis_plan_agirlikli", "subtitle_preset": "sub_orta_satir_nane", "label_preset": "lbl_her_sahnede_ust_bant" },
+    { "id": "lay_06", "mascot_position": "sag_alt", "shot_profile": "yakin_plan_vurgulu", "subtitle_preset": "sub_ust_orta_kalin_lavanta", "label_preset": "lbl_etiketsiz" },
+    { "id": "lay_07", "mascot_position": "sol_alt", "shot_profile": "karisik_dinamik", "subtitle_preset": "sub_alt_kalin_altin", "label_preset": "lbl_kavram_aninda_kart" },
+    { "id": "lay_08", "mascot_position": "orta", "shot_profile": "genis_plan_agirlikli", "subtitle_preset": "sub_orta_bold_beyaz", "label_preset": "lbl_kavram_aninda_minimal" },
+    { "id": "lay_09", "mascot_position": "yari_boy_yakin", "shot_profile": "orta_plan_agirlikli", "subtitle_preset": "sub_ust_orta_cumle", "label_preset": "lbl_her_sahnede_hap" },
+    { "id": "lay_10", "mascot_position": "sadece_ses", "shot_profile": "karisik_dinamik", "subtitle_preset": "sub_alt_satir_mercan", "label_preset": "lbl_etiketsiz" },
+    { "id": "lay_11", "mascot_position": "sag_alt", "shot_profile": "orta_plan_agirlikli", "subtitle_preset": "sub_orta_satir_nane", "label_preset": "lbl_her_sahnede_ust_bant" },
+    { "id": "lay_12", "mascot_position": "sol_alt", "shot_profile": "yakin_plan_vurgulu", "subtitle_preset": "sub_ust_orta_kalin_lavanta", "label_preset": "lbl_kavram_aninda_kart" }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+ "DUR": 47.8,
+ "cues": [
+  {
+   "t": 0.04,
+   "type": "hit",
+   "dur": 0.45
+  },
+  {
+   "t": 4.0600000000000005,
+   "type": "whoosh",
+   "dur": 0.48
+  },
+  {
+   "t": 10.46,
+   "type": "chart_rise",
+   "dur": 1.55
+  },
+  {
+   "t": 13.36,
+   "type": "whoosh",
+   "dur": 0.48
+  },
+  {
+   "t": 13.819999999999999,
+   "type": "footsteps",
+   "dur": 2.3
+  },
+  {
+   "t": 16.54,
+   "type": "whoosh",
+   "dur": 0.48
+  },
+  {
+   "t": 17.08,
+   "type": "water_wash",
+   "dur": 1.8
+  },
+  {
+   "t": 21.24,
+   "type": "drop_win",
+   "dur": 0.85
+  },
+  {
+   "t": 21.66,
+   "type": "whoosh",
+   "dur": 0.48
+  },
+  {
+   "t": 23.939999999999998,
+   "type": "scoff_laugh",
+   "dur": 1.1
+  },
+  {
+   "t": 25.77,
+   "type": "reject_x",
+   "dur": 0.6
+  },
+  {
+   "t": 26.26,
+   "type": "whoosh",
+   "dur": 0.48
+  },
+  {
+   "t": 26.85,
+   "type": "door_close",
+   "dur": 0.7
+  },
+  {
+   "t": 30.52,
+   "type": "whoosh",
+   "dur": 0.48
+  },
+  {
+   "t": 36.07,
+   "type": "shimmer",
+   "dur": 0.9
+  },
+  {
+   "t": 38.55,
+   "type": "shield_hit",
+   "dur": 0.62
+  },
+  {
+   "t": 41.5,
+   "type": "curious_pop",
+   "dur": 0.5
+  },
+  {
+   "t": 44.44,
+   "type": "whoosh",
+   "dur": 0.48
+  }
+ ]
+}

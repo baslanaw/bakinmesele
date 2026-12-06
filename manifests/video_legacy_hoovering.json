@@ -1,0 +1,135 @@
+{
+  "schema_version": "2.0.0",
+  "validation_mode": "legacy",
+  "legacy": true,
+  "id": "legacy_hoovering",
+  "story_slug": "hoovering",
+  "konu": "Hoovering — Geri Vakumlama Taktiği",
+  "tarih": "2026-12-04",
+  "created_at": "2026-12-04T14:11:32.546Z",
+  "sequence_index": 7,
+  "format": "short",
+  "duration_sec": 35,
+  "seed": 218810558,
+  "brand_fixed": {
+    "channel_name": "Bakın, mesele...",
+    "handle": "@bakinmesele",
+    "font_family": "Segoe UI Black",
+    "animation_style": "yumurta-kafa 2D karakter kartı + 3D dünya",
+    "cover_style": "sabit @bakinmesele kapak mantığı",
+    "tone": "sade Türkçe"
+  },
+  "music": {
+    "track_id": "legacy_track_hoovering",
+    "tempo_bpm": 104,
+    "tonalite": "unknown",
+    "enstruman_ailesi": "unknown",
+    "license": {
+      "status": "original_procedural",
+      "commercial_use": true,
+      "attribution_required": false
+    }
+  },
+  "sfx_set": [],
+  "location": {
+    "id": "legacy_loc_hoovering",
+    "tanim": "unknown"
+  },
+  "characters": [
+    {
+      "id": "legacy_char_elifKadin",
+      "ad": "elifKadin",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_mertErkek",
+      "ad": "mertErkek",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_selinKadin",
+      "ad": "selinKadin",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_kafeErkek",
+      "ad": "kafeErkek",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    }
+  ],
+  "palette": "unknown",
+  "layout_preset_id": "unknown",
+  "mascot_position": "unknown",
+  "shot_profile": "unknown",
+  "subtitle_preset": "unknown",
+  "label_preset": "unknown",
+  "cta_text": "unknown",
+  "narrative_structure": "unknown",
+  "editing_rhythm": "unknown",
+  "skeleton_type": "unknown",
+  "term_reveal_point": "unknown",
+  "hook_type": "unknown",
+  "hook_text": "Tam unutmuşken o mesaj neden gelir?",
+  "outro_text": "olsan, kontrol yine ona geçer. Şimdi kendine şu soruyu sor:",
+  "sources": [
+    {
+      "calisma_olay_adi": "Cleveland Clinic — Hoovering: What It Is, Signs and How to Respond",
+      "arastirmaci": "unknown",
+      "yil": "unknown",
+      "dogrulama_durumu": "dogrulandi"
+    },
+    {
+      "calisma_olay_adi": "Healthline — Hoovering: Definition, Examples, and Coping",
+      "arastirmaci": "unknown",
+      "yil": "unknown",
+      "dogrulama_durumu": "dogrulandi"
+    },
+    {
+      "calisma_olay_adi": "Psychology Today — Hoovering in Toxic Relationships",
+      "arastirmaci": "unknown",
+      "yil": "unknown",
+      "dogrulama_durumu": "dogrulandi"
+    },
+    {
+      "calisma_olay_adi": "Psych Central — What Is Hoovering? Signs and How to Handle It",
+      "arastirmaci": "unknown",
+      "yil": "unknown",
+      "dogrulama_durumu": "dogrulandi"
+    },
+    {
+      "calisma_olay_adi": "Simply Psychology — Hoovering Manipulation Tactics & Intermittent Reinforcement",
+      "arastirmaci": "unknown",
+      "yil": "unknown",
+      "dogrulama_durumu": "dogrulandi"
+    }
+  ],
+  "voiceover_source": "tts",
+  "human_voice_ratio": 0,
+  "voice": {
+    "source": "tts",
+    "prosody_markup": "unknown"
+  },
+  "real_person_images": [],
+  "ai_likeness_of_real_person": false,
+  "sensitive_topic": true,
+  "metadata": {
+    "title": "Hoovering — Geri Vakumlama Taktiği",
+    "description": "unknown",
+    "tags": [
+      "hoovering"
+    ],
+    "altered_or_synthetic_content": true
+  }
+}

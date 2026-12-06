@@ -1,0 +1,95 @@
+{
+ "DUR": 53.394,
+ "cues": [
+  {
+   "t": 0.08,
+   "type": "megaphone",
+   "dur": 1.2
+  },
+  {
+   "t": 4.78,
+   "type": "whoosh",
+   "dur": 0.42
+  },
+  {
+   "t": 5.21,
+   "type": "bank_bell",
+   "dur": 0.65
+  },
+  {
+   "t": 11.559999999999999,
+   "type": "cam_whir",
+   "dur": 0.9
+  },
+  {
+   "t": 13.58,
+   "type": "pop_card",
+   "dur": 0.45
+  },
+  {
+   "t": 18.400000000000002,
+   "type": "whoosh",
+   "dur": 0.42
+  },
+  {
+   "t": 19.78,
+   "type": "shutter",
+   "dur": 0.55
+  },
+  {
+   "t": 20.88,
+   "type": "pop_card",
+   "dur": 0.45
+  },
+  {
+   "t": 23.520000000000003,
+   "type": "whoosh",
+   "dur": 0.42
+  },
+  {
+   "t": 23.85,
+   "type": "tv_on",
+   "dur": 0.65
+  },
+  {
+   "t": 27.58,
+   "type": "shock_hit",
+   "dur": 0.7
+  },
+  {
+   "t": 29.6,
+   "type": "whoosh",
+   "dur": 0.42
+  },
+  {
+   "t": 30.23,
+   "type": "papers",
+   "dur": 1.4
+  },
+  {
+   "t": 35.980000000000004,
+   "type": "whoosh",
+   "dur": 0.42
+  },
+  {
+   "t": 38.12,
+   "type": "bar_up",
+   "dur": 0.55
+  },
+  {
+   "t": 39.64,
+   "type": "bar_big",
+   "dur": 0.75
+  },
+  {
+   "t": 44.72,
+   "type": "curve_draw",
+   "dur": 1.25
+  },
+  {
+   "t": 51.08,
+   "type": "whoosh",
+   "dur": 0.42
+  }
+ ]
+}

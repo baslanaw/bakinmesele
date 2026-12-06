@@ -1,0 +1,375 @@
+{
+ "words": [
+  {
+   "word": "Tam",
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "word": "unutmuşken",
+   "start": 0.18,
+   "end": 0.88
+  },
+  {
+   "word": "o",
+   "start": 0.88,
+   "end": 1.16
+  },
+  {
+   "word": "mesaj",
+   "start": 1.16,
+   "end": 1.56
+  },
+  {
+   "word": "neden",
+   "start": 1.56,
+   "end": 1.8
+  },
+  {
+   "word": "gelir?",
+   "start": 1.8,
+   "end": 2.4
+  },
+  {
+   "word": "Aylarca",
+   "start": 2.78,
+   "end": 3.34
+  },
+  {
+   "word": "susan",
+   "start": 3.34,
+   "end": 3.74
+  },
+  {
+   "word": "biri,",
+   "start": 3.74,
+   "end": 4.12
+  },
+  {
+   "word": "tam",
+   "start": 4.12,
+   "end": 4.48
+  },
+  {
+   "word": "hayatına",
+   "start": 4.48,
+   "end": 5.02
+  },
+  {
+   "word": "devam",
+   "start": 5.02,
+   "end": 5.3
+  },
+  {
+   "word": "ederken",
+   "start": 5.3,
+   "end": 5.84
+  },
+  {
+   "word": "aniden",
+   "start": 5.84,
+   "end": 6.44
+  },
+  {
+   "word": "yazar:",
+   "start": 6.44,
+   "end": 7.02
+  },
+  {
+   "word": "\"Eşyan",
+   "start": 7.26,
+   "end": 7.66
+  },
+  {
+   "word": "kalmış\",",
+   "start": 7.66,
+   "end": 8.34
+  },
+  {
+   "word": "\"rüyamda",
+   "start": 8.34,
+   "end": 8.9
+  },
+  {
+   "word": "seni",
+   "start": 8.9,
+   "end": 9.12
+  },
+  {
+   "word": "gördüm\"",
+   "start": 9.12,
+   "end": 9.6
+  },
+  {
+   "word": "ya",
+   "start": 9.6,
+   "end": 9.96
+  },
+  {
+   "word": "da",
+   "start": 9.96,
+   "end": 10.16
+  },
+  {
+   "word": "uydurma",
+   "start": 10.16,
+   "end": 10.78
+  },
+  {
+   "word": "bir",
+   "start": 10.78,
+   "end": 10.92
+  },
+  {
+   "word": "kriz.",
+   "start": 10.92,
+   "end": 11.48
+  },
+  {
+   "word": "Psikolojide",
+   "start": 11.84,
+   "end": 12.44
+  },
+  {
+   "word": "buna",
+   "start": 12.44,
+   "end": 12.7
+  },
+  {
+   "word": "\"Hoovering\"",
+   "start": 12.7,
+   "end": 13.28
+  },
+  {
+   "word": "denir,",
+   "start": 13.28,
+   "end": 13.78
+  },
+  {
+   "word": "adını",
+   "start": 14.02,
+   "end": 14.3
+  },
+  {
+   "word": "elektrikli",
+   "start": 14.3,
+   "end": 14.94
+  },
+  {
+   "word": "süpürgeden",
+   "start": 14.94,
+   "end": 15.5
+  },
+  {
+   "word": "alan",
+   "start": 15.5,
+   "end": 15.74
+  },
+  {
+   "word": "geri",
+   "start": 15.74,
+   "end": 16.06
+  },
+  {
+   "word": "vakumlama",
+   "start": 16.06,
+   "end": 16.6
+  },
+  {
+   "word": "taktiği.",
+   "start": 16.6,
+   "end": 17.2
+  },
+  {
+   "word": "Bakın,",
+   "start": 17.52,
+   "end": 18.22
+  },
+  {
+   "word": "mesele",
+   "start": 18.22,
+   "end": 18.52
+  },
+  {
+   "word": "seni",
+   "start": 18.52,
+   "end": 18.76
+  },
+  {
+   "word": "özlemesi",
+   "start": 18.76,
+   "end": 19.32
+  },
+  {
+   "word": "değil.",
+   "start": 19.32,
+   "end": 19.86
+  },
+  {
+   "word": "Mesele,",
+   "start": 20.08,
+   "end": 20.52
+  },
+  {
+   "word": "seni",
+   "start": 20.52,
+   "end": 20.98
+  },
+  {
+   "word": "hâlâ",
+   "start": 20.98,
+   "end": 21.42
+  },
+  {
+   "word": "çekip",
+   "start": 21.42,
+   "end": 21.8
+  },
+  {
+   "word": "çekemediğini",
+   "start": 21.8,
+   "end": 22.44
+  },
+  {
+   "word": "test",
+   "start": 22.44,
+   "end": 22.76
+  },
+  {
+   "word": "etmek.",
+   "start": 22.76,
+   "end": 23.28
+  },
+  {
+   "word": "Çünkü",
+   "start": 23.48,
+   "end": 23.78
+  },
+  {
+   "word": "beyin,",
+   "start": 23.78,
+   "end": 24.18
+  },
+  {
+   "word": "bir",
+   "start": 24.18,
+   "end": 24.58
+  },
+  {
+   "word": "sıcak",
+   "start": 24.58,
+   "end": 25.14
+  },
+  {
+   "word": "bir",
+   "start": 25.14,
+   "end": 25.26
+  },
+  {
+   "word": "soğuk",
+   "start": 25.26,
+   "end": 25.64
+  },
+  {
+   "word": "ödüllere",
+   "start": 25.64,
+   "end": 26.08
+  },
+  {
+   "word": "kumar",
+   "start": 26.08,
+   "end": 26.5
+  },
+  {
+   "word": "makinesi",
+   "start": 26.5,
+   "end": 26.96
+  },
+  {
+   "word": "gibi",
+   "start": 26.96,
+   "end": 27.12
+  },
+  {
+   "word": "kilitlenir.",
+   "start": 27.12,
+   "end": 27.94
+  },
+  {
+   "word": "Cevap",
+   "start": 28.36,
+   "end": 29.12
+  },
+  {
+   "word": "verdiğin",
+   "start": 29.12,
+   "end": 29.64
+  },
+  {
+   "word": "an,",
+   "start": 29.64,
+   "end": 29.82
+  },
+  {
+   "word": "öfkeli",
+   "start": 29.82,
+   "end": 30.54
+  },
+  {
+   "word": "bile",
+   "start": 30.54,
+   "end": 30.72
+  },
+  {
+   "word": "olsan,",
+   "start": 30.72,
+   "end": 31.16
+  },
+  {
+   "word": "kontrol",
+   "start": 31.16,
+   "end": 31.92
+  },
+  {
+   "word": "yine",
+   "start": 31.92,
+   "end": 32.22
+  },
+  {
+   "word": "ona",
+   "start": 32.22,
+   "end": 32.44
+  },
+  {
+   "word": "geçer.",
+   "start": 32.44,
+   "end": 33.08
+  },
+  {
+   "word": "Şimdi",
+   "start": 33.46,
+   "end": 33.7
+  },
+  {
+   "word": "kendine",
+   "start": 33.7,
+   "end": 34.16
+  },
+  {
+   "word": "şu",
+   "start": 34.16,
+   "end": 34.38
+  },
+  {
+   "word": "soruyu",
+   "start": 34.38,
+   "end": 34.76
+  },
+  {
+   "word": "sor:",
+   "start": 34.76,
+   "end": 34.98
+  }
+ ],
+ "duration": 35.0
+}

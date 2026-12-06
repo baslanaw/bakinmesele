@@ -1,0 +1,169 @@
+{
+  "schema_version": "2.0.0",
+  "validation_mode": "legacy",
+  "legacy": true,
+  "id": "legacy_gottman-dort-atlisi",
+  "story_slug": "gottman-dort-atlisi",
+  "konu": "Gottman'ın \"Dört Atlısı\" (1990'lar Aşk Laboratuvarı — John Gottman)",
+  "tarih": "2026-12-01",
+  "created_at": "2026-12-01T22:44:32.819Z",
+  "sequence_index": 6,
+  "format": "short",
+  "duration_sec": 47.74,
+  "seed": 438161492,
+  "brand_fixed": {
+    "channel_name": "Bakın, mesele...",
+    "handle": "@bakinmesele",
+    "font_family": "Segoe UI Black",
+    "animation_style": "yumurta-kafa 2D karakter kartı + 3D dünya",
+    "cover_style": "sabit @bakinmesele kapak mantığı",
+    "tone": "sade Türkçe"
+  },
+  "music": {
+    "track_id": "legacy_track_gottman-dort-atlisi",
+    "tempo_bpm": 114,
+    "tonalite": "unknown",
+    "enstruman_ailesi": "unknown",
+    "license": {
+      "status": "original_procedural",
+      "commercial_use": true,
+      "attribution_required": false
+    }
+  },
+  "sfx_set": [],
+  "location": {
+    "id": "legacy_loc_gottman-dort-atlisi",
+    "tanim": "unknown"
+  },
+  "characters": [
+    {
+      "id": "legacy_char_gottman",
+      "ad": "gottman",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_selin",
+      "ad": "selin",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_mert",
+      "ad": "mert",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_defne",
+      "ad": "defne",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_kerem",
+      "ad": "kerem",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_elif",
+      "ad": "elif",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_can",
+      "ad": "can",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_zeynep",
+      "ad": "zeynep",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_emre",
+      "ad": "emre",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    }
+  ],
+  "palette": "unknown",
+  "layout_preset_id": "unknown",
+  "mascot_position": "unknown",
+  "shot_profile": "unknown",
+  "subtitle_preset": "unknown",
+  "label_preset": "unknown",
+  "cta_text": "unknown",
+  "narrative_structure": "unknown",
+  "editing_rhythm": "unknown",
+  "skeleton_type": "unknown",
+  "term_reveal_point": "unknown",
+  "hook_type": "unknown",
+  "hook_text": "Bir psikolog, çiftlerin sadece 15 dakikalık tartışmasını izleyip ayrılacaklarını %90 doğrulukla nasıl bildi?",
+  "outro_text": "hangisi? İşte bunu çözdüğü için herkes hâlâ aynı soruyu soruyor:",
+  "sources": [
+    {
+      "calisma_olay_adi": "The Gottman Institute — The Four Horsemen: Criticism, Contempt, Defensiveness, and Stonewalling (`gottman.com`)",
+      "arastirmaci": "unknown",
+      "yil": "unknown",
+      "dogrulama_durumu": "dogrulandi"
+    },
+    {
+      "calisma_olay_adi": "Buehlman, K. T., Gottman, J. M., & Katz, L. F. (1992). Journal of Family Psychology (University of Washington)",
+      "arastirmaci": "unknown",
+      "yil": 1992,
+      "dogrulama_durumu": "dogrulandi"
+    },
+    {
+      "calisma_olay_adi": "Carrère, S., & Gottman, J. M. (1999). Family Process (PubMed / NIH)",
+      "arastirmaci": "unknown",
+      "yil": 1999,
+      "dogrulama_durumu": "dogrulandi"
+    },
+    {
+      "calisma_olay_adi": "University of Washington & UC Berkeley (Gottman & Levenson longitudinal studies)",
+      "arastirmaci": "unknown",
+      "yil": "unknown",
+      "dogrulama_durumu": "dogrulandi"
+    }
+  ],
+  "voiceover_source": "tts",
+  "human_voice_ratio": 0,
+  "voice": {
+    "source": "tts",
+    "prosody_markup": "unknown"
+  },
+  "real_person_images": [],
+  "ai_likeness_of_real_person": false,
+  "sensitive_topic": false,
+  "metadata": {
+    "title": "Gottman'ın \"Dört Atlısı\" (1990'lar Aşk Laboratuvarı — John Gottman)",
+    "description": "unknown",
+    "tags": [
+      "gottman-dort-atlisi"
+    ],
+    "altered_or_synthetic_content": true
+  }
+}

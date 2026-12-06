@@ -1,0 +1,85 @@
+{
+ "DUR": 47.57,
+ "cues": [
+  {
+   "t": 0.04,
+   "type": "hit",
+   "dur": 0.45
+  },
+  {
+   "t": 5.12,
+   "type": "badge_pop",
+   "dur": 0.28
+  },
+  {
+   "t": 6.3,
+   "type": "badge_pop",
+   "dur": 0.28
+  },
+  {
+   "t": 7.5,
+   "type": "badge_pop",
+   "dur": 0.28
+  },
+  {
+   "t": 9.139999999999999,
+   "type": "table_slap",
+   "dur": 0.42
+  },
+  {
+   "t": 10.6,
+   "type": "whoosh",
+   "dur": 0.48
+  },
+  {
+   "t": 13.78,
+   "type": "lantern_click",
+   "dur": 0.55
+  },
+  {
+   "t": 18.26,
+   "type": "whoosh",
+   "dur": 0.48
+  },
+  {
+   "t": 22.740000000000002,
+   "type": "chest_creak",
+   "dur": 0.75
+  },
+  {
+   "t": 26.22,
+   "type": "whoosh",
+   "dur": 0.48
+  },
+  {
+   "t": 32.82,
+   "type": "filter_lock",
+   "dur": 0.65
+  },
+  {
+   "t": 33.66,
+   "type": "whoosh",
+   "dur": 0.48
+  },
+  {
+   "t": 39.24,
+   "type": "radar_ping",
+   "dur": 0.85
+  },
+  {
+   "t": 41.3,
+   "type": "whoosh",
+   "dur": 0.48
+  },
+  {
+   "t": 44,
+   "type": "mirror_chime",
+   "dur": 0.9
+  },
+  {
+   "t": 46.199999999999996,
+   "type": "whoosh",
+   "dur": 0.48
+  }
+ ]
+}

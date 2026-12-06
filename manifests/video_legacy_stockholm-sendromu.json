@@ -1,0 +1,184 @@
+{
+  "schema_version": "2.0.0",
+  "validation_mode": "legacy",
+  "legacy": true,
+  "id": "legacy_stockholm-sendromu",
+  "story_slug": "stockholm-sendromu",
+  "konu": "1973 Stockholm Banka Soygunu & Stockholm Sendromu",
+  "tarih": "2026-12-01",
+  "created_at": "2026-12-01T13:19:35.763Z",
+  "sequence_index": 13,
+  "format": "short",
+  "duration_sec": 49.51,
+  "seed": 223296477,
+  "brand_fixed": {
+    "channel_name": "Bakın, mesele...",
+    "handle": "@bakinmesele",
+    "font_family": "Segoe UI Black",
+    "animation_style": "yumurta-kafa 2D karakter kartı + 3D dünya",
+    "cover_style": "sabit @bakinmesele kapak mantığı",
+    "tone": "sade Türkçe"
+  },
+  "music": {
+    "track_id": "legacy_track_stockholm-sendromu",
+    "tempo_bpm": 114,
+    "tonalite": "unknown",
+    "enstruman_ailesi": "unknown",
+    "license": {
+      "status": "original_procedural",
+      "commercial_use": true,
+      "attribution_required": false
+    }
+  },
+  "sfx_set": [],
+  "location": {
+    "id": "legacy_loc_stockholm-sendromu",
+    "tanim": "unknown"
+  },
+  "characters": [
+    {
+      "id": "legacy_char_soyguncu1",
+      "ad": "soyguncu1",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_soyguncu1_nocoat",
+      "ad": "soyguncu1_nocoat",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_soyguncu2",
+      "ad": "soyguncu2",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_kristin",
+      "ad": "kristin",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_kristin_jacket",
+      "ad": "kristin_jacket",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_elisabeth",
+      "ad": "elisabeth",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_birgitta",
+      "ad": "birgitta",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_sven",
+      "ad": "sven",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_polis1",
+      "ad": "polis1",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_polis2",
+      "ad": "polis2",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_psikolog",
+      "ad": "psikolog",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_partner",
+      "ad": "partner",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_sevgili",
+      "ad": "sevgili",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_arkadas",
+      "ad": "arkadas",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    }
+  ],
+  "palette": "unknown",
+  "layout_preset_id": "unknown",
+  "mascot_position": "unknown",
+  "shot_profile": "unknown",
+  "subtitle_preset": "unknown",
+  "label_preset": "unknown",
+  "cta_text": "unknown",
+  "narrative_structure": "unknown",
+  "editing_rhythm": "unknown",
+  "skeleton_type": "unknown",
+  "term_reveal_point": "unknown",
+  "hook_type": "unknown",
+  "hook_text": "Rehin aldıkları insanlar, soyguncuları korumak için polise karşı çıktı!",
+  "outro_text": "sırtını dönersin. Tanıdık geldi mi? İşte tam da bu yüzden...",
+  "sources": [],
+  "voiceover_source": "tts",
+  "human_voice_ratio": 0,
+  "voice": {
+    "source": "tts",
+    "prosody_markup": "unknown"
+  },
+  "real_person_images": [],
+  "ai_likeness_of_real_person": false,
+  "sensitive_topic": false,
+  "metadata": {
+    "title": "1973 Stockholm Banka Soygunu & Stockholm Sendromu",
+    "description": "unknown",
+    "tags": [
+      "stockholm-sendromu"
+    ],
+    "altered_or_synthetic_content": true
+  }
+}

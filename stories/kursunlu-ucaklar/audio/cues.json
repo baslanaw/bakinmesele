@@ -1,0 +1,75 @@
+{
+ "DUR": 52.964,
+ "cues": [
+  {
+   "t": 0.05,
+   "type": "prop_hum",
+   "dur": 4.8
+  },
+  {
+   "t": 2.123,
+   "type": "ping",
+   "dur": 0.55
+  },
+  {
+   "t": 5.673,
+   "type": "whoosh",
+   "dur": 0.34
+  },
+  {
+   "t": 10.6,
+   "type": "chalk_dots",
+   "dur": 1.8
+  },
+  {
+   "t": 15.964,
+   "type": "slam",
+   "dur": 0.55
+  },
+  {
+   "t": 21.287,
+   "type": "whoosh",
+   "dur": 0.34
+  },
+  {
+   "t": 25.323,
+   "type": "cross_boom",
+   "dur": 0.85
+  },
+  {
+   "t": 26.586,
+   "type": "whoosh",
+   "dur": 0.34
+  },
+  {
+   "t": 32.444,
+   "type": "plane_fall",
+   "dur": 2.8
+  },
+  {
+   "t": 37.231,
+   "type": "target_lock",
+   "dur": 0.7
+  },
+  {
+   "t": 38.834,
+   "type": "whoosh",
+   "dur": 0.34
+  },
+  {
+   "t": 39.254,
+   "type": "spotlight",
+   "dur": 0.65
+  },
+  {
+   "t": 45.502,
+   "type": "whoosh",
+   "dur": 0.34
+  },
+  {
+   "t": 50.608000000000004,
+   "type": "whoosh",
+   "dur": 0.34
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+  "schema_version": "2.0.0",
+  "validation_mode": "legacy",
+  "legacy": true,
+  "id": "legacy_kursunlu-ucaklar",
+  "story_slug": "kursunlu-ucaklar",
+  "konu": "1943 Kurşunlu Uçaklar & Abraham Wald (Hayatta Kalma Yanılgısı)",
+  "tarih": "2026-11-30",
+  "created_at": "2026-11-30T22:39:03.806Z",
+  "sequence_index": 9,
+  "format": "short",
+  "duration_sec": 52.96,
+  "seed": 473404340,
+  "brand_fixed": {
+    "channel_name": "Bakın, mesele...",
+    "handle": "@bakinmesele",
+    "font_family": "Segoe UI Black",
+    "animation_style": "yumurta-kafa 2D karakter kartı + 3D dünya",
+    "cover_style": "sabit @bakinmesele kapak mantığı",
+    "tone": "sade Türkçe"
+  },
+  "music": {
+    "track_id": "legacy_track_kursunlu-ucaklar",
+    "tempo_bpm": 112,
+    "tonalite": "unknown",
+    "enstruman_ailesi": "unknown",
+    "license": {
+      "status": "original_procedural",
+      "commercial_use": true,
+      "attribution_required": false
+    }
+  },
+  "sfx_set": [],
+  "location": {
+    "id": "legacy_loc_kursunlu-ucaklar",
+    "tanim": "unknown"
+  },
+  "characters": [
+    {
+      "id": "legacy_char_teknisyen",
+      "ad": "teknisyen",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_muhendis",
+      "ad": "muhendis",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_general",
+      "ad": "general",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_subay",
+      "ad": "subay",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_wald",
+      "ad": "wald",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_konusmaci",
+      "ad": "konusmaci",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_kayip1",
+      "ad": "kayip1",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_kayip2",
+      "ad": "kayip2",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_ogr1",
+      "ad": "ogr1",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_ogr2",
+      "ad": "ogr2",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_ogr3",
+      "ad": "ogr3",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_ogr4",
+      "ad": "ogr4",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_ogr5",
+      "ad": "ogr5",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    }
+  ],
+  "palette": "unknown",
+  "layout_preset_id": "unknown",
+  "mascot_position": "unknown",
+  "shot_profile": "unknown",
+  "subtitle_preset": "unknown",
+  "label_preset": "unknown",
+  "cta_text": "unknown",
+  "narrative_structure": "unknown",
+  "editing_rhythm": "unknown",
+  "skeleton_type": "unknown",
+  "term_reveal_point": "unknown",
+  "hook_type": "unknown",
+  "hook_text": "Savaştan kurşun delikleriyle dönen uçakların neden vurulan yerleri değil, hiç vurulmayan yerleri zırhlandı?",
+  "outro_text": "batan binlercesini görmeyiz. Yoksa siz de hâlâ merak ediyor musunuz?",
+  "sources": [],
+  "voiceover_source": "tts",
+  "human_voice_ratio": 0,
+  "voice": {
+    "source": "tts",
+    "prosody_markup": "unknown"
+  },
+  "real_person_images": [],
+  "ai_likeness_of_real_person": false,
+  "sensitive_topic": false,
+  "metadata": {
+    "title": "1943 Kurşunlu Uçaklar & Abraham Wald (Hayatta Kalma Yanılgısı)",
+    "description": "unknown",
+    "tags": [
+      "kursunlu-ucaklar"
+    ],
+    "altered_or_synthetic_content": true
+  }
+}

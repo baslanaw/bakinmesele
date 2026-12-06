@@ -1,0 +1,620 @@
+{
+ "words": [
+  {
+   "word": "Savaştan",
+   "start": 0.0,
+   "end": 0.58
+  },
+  {
+   "word": "kurşun",
+   "start": 0.58,
+   "end": 1.02
+  },
+  {
+   "word": "delikleriyle",
+   "start": 1.02,
+   "end": 1.6
+  },
+  {
+   "word": "dönen",
+   "start": 1.6,
+   "end": 1.86
+  },
+  {
+   "word": "uçakların",
+   "start": 1.86,
+   "end": 2.42
+  },
+  {
+   "word": "neden",
+   "start": 2.42,
+   "end": 2.84
+  },
+  {
+   "word": "vurulan",
+   "start": 2.84,
+   "end": 3.36
+  },
+  {
+   "word": "yerleri",
+   "start": 3.36,
+   "end": 3.8
+  },
+  {
+   "word": "değil,",
+   "start": 3.8,
+   "end": 4.18
+  },
+  {
+   "word": "hiç",
+   "start": 4.18,
+   "end": 4.5
+  },
+  {
+   "word": "vurulmayan",
+   "start": 4.5,
+   "end": 5.1
+  },
+  {
+   "word": "yerleri",
+   "start": 5.1,
+   "end": 5.48
+  },
+  {
+   "word": "zırhlandı?",
+   "start": 5.48,
+   "end": 6.1
+  },
+  {
+   "word": "Bakın,",
+   "start": 6.58,
+   "end": 7.14
+  },
+  {
+   "word": "1943'te",
+   "start": 7.14,
+   "end": 8.32
+  },
+  {
+   "word": "Amerikan",
+   "start": 8.32,
+   "end": 8.84
+  },
+  {
+   "word": "ordusu",
+   "start": 8.84,
+   "end": 9.28
+  },
+  {
+   "word": "bombardıman",
+   "start": 9.28,
+   "end": 9.96
+  },
+  {
+   "word": "uçaklarını",
+   "start": 9.96,
+   "end": 10.44
+  },
+  {
+   "word": "korumak",
+   "start": 10.44,
+   "end": 10.88
+  },
+  {
+   "word": "istiyordu.",
+   "start": 10.88,
+   "end": 11.48
+  },
+  {
+   "word": "Hangara",
+   "start": 11.68,
+   "end": 12.0
+  },
+  {
+   "word": "dönen",
+   "start": 12.0,
+   "end": 12.3
+  },
+  {
+   "word": "her",
+   "start": 12.3,
+   "end": 12.58
+  },
+  {
+   "word": "uçağın",
+   "start": 12.58,
+   "end": 12.98
+  },
+  {
+   "word": "kanatları",
+   "start": 12.98,
+   "end": 13.5
+  },
+  {
+   "word": "ve",
+   "start": 13.5,
+   "end": 13.64
+  },
+  {
+   "word": "gövdesi",
+   "start": 13.64,
+   "end": 14.16
+  },
+  {
+   "word": "delik",
+   "start": 14.16,
+   "end": 14.46
+  },
+  {
+   "word": "deşikti.",
+   "start": 14.46,
+   "end": 15.02
+  },
+  {
+   "word": "Motorlarsa",
+   "start": 15.28,
+   "end": 15.88
+  },
+  {
+   "word": "neredeyse",
+   "start": 15.88,
+   "end": 16.72
+  },
+  {
+   "word": "tertemizdi.",
+   "start": 16.72,
+   "end": 17.54
+  },
+  {
+   "word": "Komutanlar",
+   "start": 17.74,
+   "end": 18.26
+  },
+  {
+   "word": "hemen",
+   "start": 18.26,
+   "end": 18.58
+  },
+  {
+   "word": "karar",
+   "start": 18.58,
+   "end": 18.96
+  },
+  {
+   "word": "verdi:",
+   "start": 18.96,
+   "end": 19.38
+  },
+  {
+   "word": "\"En",
+   "start": 19.58,
+   "end": 19.7
+  },
+  {
+   "word": "çok",
+   "start": 19.7,
+   "end": 19.88
+  },
+  {
+   "word": "vurulan",
+   "start": 19.88,
+   "end": 20.26
+  },
+  {
+   "word": "yerleri",
+   "start": 20.26,
+   "end": 20.68
+  },
+  {
+   "word": "zırhlayalım!\"",
+   "start": 20.68,
+   "end": 21.28
+  },
+  {
+   "word": "Sizce",
+   "start": 21.58,
+   "end": 21.86
+  },
+  {
+   "word": "de",
+   "start": 21.86,
+   "end": 21.98
+  },
+  {
+   "word": "mantıklı",
+   "start": 21.98,
+   "end": 22.4
+  },
+  {
+   "word": "değil",
+   "start": 22.4,
+   "end": 22.56
+  },
+  {
+   "word": "mi?",
+   "start": 22.56,
+   "end": 22.96
+  },
+  {
+   "word": "Yorumda",
+   "start": 23.12,
+   "end": 23.4
+  },
+  {
+   "word": "dürüst",
+   "start": 23.4,
+   "end": 23.74
+  },
+  {
+   "word": "olun.",
+   "start": 23.74,
+   "end": 24.06
+  },
+  {
+   "word": "Ama",
+   "start": 24.4,
+   "end": 24.56
+  },
+  {
+   "word": "Columbia",
+   "start": 24.56,
+   "end": 25.29
+  },
+  {
+   "word": "Üniversitesi'nden",
+   "start": 25.29,
+   "end": 26.02
+  },
+  {
+   "word": "matematikçi",
+   "start": 26.02,
+   "end": 26.7
+  },
+  {
+   "word": "Abraham",
+   "start": 26.7,
+   "end": 27.14
+  },
+  {
+   "word": "Wald",
+   "start": 27.14,
+   "end": 27.52
+  },
+  {
+   "word": "ayağa",
+   "start": 27.52,
+   "end": 27.98
+  },
+  {
+   "word": "kalktı",
+   "start": 27.98,
+   "end": 28.38
+  },
+  {
+   "word": "ve",
+   "start": 28.38,
+   "end": 28.64
+  },
+  {
+   "word": "\"Tam",
+   "start": 28.92,
+   "end": 29.14
+  },
+  {
+   "word": "tersi!\"",
+   "start": 29.14,
+   "end": 29.7
+  },
+  {
+   "word": "dedi.",
+   "start": 29.7,
+   "end": 30.22
+  },
+  {
+   "word": "Çünkü",
+   "start": 30.44,
+   "end": 30.64
+  },
+  {
+   "word": "ordu",
+   "start": 30.64,
+   "end": 31.1
+  },
+  {
+   "word": "sadece",
+   "start": 31.1,
+   "end": 31.58
+  },
+  {
+   "word": "hayatta",
+   "start": 31.58,
+   "end": 32.1
+  },
+  {
+   "word": "kalıp",
+   "start": 32.1,
+   "end": 32.46
+  },
+  {
+   "word": "üsse",
+   "start": 32.46,
+   "end": 32.74
+  },
+  {
+   "word": "dönebilen",
+   "start": 32.74,
+   "end": 33.22
+  },
+  {
+   "word": "uçaklara",
+   "start": 33.22,
+   "end": 33.68
+  },
+  {
+   "word": "bakıyordu.",
+   "start": 33.68,
+   "end": 34.34
+  },
+  {
+   "word": "Kanadından",
+   "start": 34.5,
+   "end": 35.02
+  },
+  {
+   "word": "vurulanlar",
+   "start": 35.02,
+   "end": 35.62
+  },
+  {
+   "word": "eve",
+   "start": 35.62,
+   "end": 35.86
+  },
+  {
+   "word": "dönebiliyordu;",
+   "start": 35.86,
+   "end": 36.74
+  },
+  {
+   "word": "motorundan",
+   "start": 36.98,
+   "end": 37.58
+  },
+  {
+   "word": "vurulanlar",
+   "start": 37.58,
+   "end": 38.12
+  },
+  {
+   "word": "ise",
+   "start": 38.12,
+   "end": 38.38
+  },
+  {
+   "word": "düşmüş,",
+   "start": 38.38,
+   "end": 39.22
+  },
+  {
+   "word": "hiç",
+   "start": 39.22,
+   "end": 39.56
+  },
+  {
+   "word": "geri",
+   "start": 39.56,
+   "end": 39.78
+  },
+  {
+   "word": "dönememişti.",
+   "start": 39.78,
+   "end": 40.64
+  },
+  {
+   "word": "Yani",
+   "start": 40.84,
+   "end": 41.16
+  },
+  {
+   "word": "boş",
+   "start": 41.16,
+   "end": 41.5
+  },
+  {
+   "word": "sandıkları",
+   "start": 41.5,
+   "end": 42.06
+  },
+  {
+   "word": "yer,",
+   "start": 42.06,
+   "end": 42.3
+  },
+  {
+   "word": "aslında",
+   "start": 42.3,
+   "end": 42.94
+  },
+  {
+   "word": "ölümcül",
+   "start": 42.94,
+   "end": 43.56
+  },
+  {
+   "word": "noktaydı.",
+   "start": 43.56,
+   "end": 44.22
+  },
+  {
+   "word": "İşte",
+   "start": 44.4,
+   "end": 44.64
+  },
+  {
+   "word": "buna",
+   "start": 44.64,
+   "end": 44.92
+  },
+  {
+   "word": "\"Hayatta",
+   "start": 44.92,
+   "end": 45.5
+  },
+  {
+   "word": "Kalma",
+   "start": 45.5,
+   "end": 45.92
+  },
+  {
+   "word": "Yanılgısı\"",
+   "start": 45.92,
+   "end": 46.4
+  },
+  {
+   "word": "denir.",
+   "start": 46.4,
+   "end": 46.86
+  },
+  {
+   "word": "Beynimiz",
+   "start": 47.06,
+   "end": 47.5
+  },
+  {
+   "word": "göz",
+   "start": 47.5,
+   "end": 47.8
+  },
+  {
+   "word": "önündeki",
+   "start": 47.8,
+   "end": 48.24
+  },
+  {
+   "word": "başarılı",
+   "start": 48.24,
+   "end": 48.74
+  },
+  {
+   "word": "örneklere",
+   "start": 48.74,
+   "end": 49.22
+  },
+  {
+   "word": "odaklanır,",
+   "start": 49.22,
+   "end": 49.96
+  },
+  {
+   "word": "görünmeyen",
+   "start": 49.96,
+   "end": 50.62
+  },
+  {
+   "word": "kayıpları",
+   "start": 50.62,
+   "end": 51.12
+  },
+  {
+   "word": "yok",
+   "start": 51.12,
+   "end": 51.34
+  },
+  {
+   "word": "sayar.",
+   "start": 51.34,
+   "end": 51.84
+  },
+  {
+   "word": "Okulu",
+   "start": 52.0,
+   "end": 52.3
+  },
+  {
+   "word": "bırakıp",
+   "start": 52.3,
+   "end": 52.68
+  },
+  {
+   "word": "zengin",
+   "start": 52.68,
+   "end": 53.06
+  },
+  {
+   "word": "olan",
+   "start": 53.06,
+   "end": 53.28
+  },
+  {
+   "word": "birini",
+   "start": 53.28,
+   "end": 53.62
+  },
+  {
+   "word": "dinleriz,",
+   "start": 53.62,
+   "end": 54.38
+  },
+  {
+   "word": "aynı",
+   "start": 54.38,
+   "end": 55.34
+  },
+  {
+   "word": "yolda",
+   "start": 55.34,
+   "end": 55.7
+  },
+  {
+   "word": "batan",
+   "start": 55.7,
+   "end": 56.04
+  },
+  {
+   "word": "binlercesini",
+   "start": 56.04,
+   "end": 56.86
+  },
+  {
+   "word": "görmeyiz.",
+   "start": 56.86,
+   "end": 57.58
+  },
+  {
+   "word": "Yoksa",
+   "start": 57.82,
+   "end": 58.18
+  },
+  {
+   "word": "siz",
+   "start": 58.18,
+   "end": 58.56
+  },
+  {
+   "word": "de",
+   "start": 58.56,
+   "end": 58.7
+  },
+  {
+   "word": "hâlâ",
+   "start": 58.7,
+   "end": 59.04
+  },
+  {
+   "word": "merak",
+   "start": 59.04,
+   "end": 59.4
+  },
+  {
+   "word": "ediyor",
+   "start": 59.4,
+   "end": 59.6
+  },
+  {
+   "word": "musunuz,",
+   "start": 59.6,
+   "end": 60.32
+  }
+ ],
+ "duration": 60.369
+}

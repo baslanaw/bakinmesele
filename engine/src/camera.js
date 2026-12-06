@@ -30,16 +30,34 @@ export class CamPath {
     let pos = this._drifted(a, i, t), look = new THREE.Vector3(...a.look).add(this._lookOff), fov = a.fov, roll = a.roll || 0, moving = 0;
     let holdStart = a.t;
     if (b && b.move !== 'cut') {
-      const dur = b.dur ?? 1, t0 = b.t - dur;
+      const dur = b.move === 'whip' ? Math.max(b.dur ?? 0.52, 0.48) : (b.dur ?? 1), t0 = b.t - dur;
       if (t >= t0) {
         pos = this._drifted(a, i, t0); look = new THREE.Vector3(...a.look).add(this._lookOff);
         const x = (t - t0) / dur, e = b.move === 'whip' ? whipEase(x) : smoother(x);
         if (b.move === 'whip' && pos.distanceTo(new THREE.Vector3(...b.pos)) > 30) {
-          // whip PAN between two far sets: spin away inside set A, spin in inside set B (motion blur hides the swap)
-          const first = x < .5, k = first ? (x / .5) ** 2 : ((1 - x) / .5) ** 2, ang = (first ? 1 : -1) * k * 75 * Math.PI / 180;
+          // Global whip PAN: Set A'dan hızlanarak dönerek çık, Set B'ye ters açıdan (reverse whip-in) yavaşlayarak dönüp merkeze otur!
+          const split = 0.44;
+          const first = x < split;
+          let ang, rollW, fovBoost, mov;
+          if (first) {
+            const u = x / split;                    // 0 -> 1 (hızlanarak çıkış)
+            const k = u * u * (0.4 + 0.6 * u);      // yumuşak ivmelenme
+            ang = k * 48 * Math.PI / 180;
+            rollW = k * 4.5;
+            fovBoost = k * 5.0;
+            mov = Math.pow(u, 0.55);
+          } else {
+            const u = (x - split) / (1 - split);    // 0 -> 1 (ters yönden yavaşlayarak giriş!)
+            const rem = 1 - smoother(u);            // 1 -> 0 pürüzsüz frenleme (asla "pat" diye oturmaz, boş duvara düşmez!)
+            ang = -rem * 48 * Math.PI / 180;
+            rollW = -rem * 4.5;
+            fovBoost = rem * 5.0;
+            mov = Math.pow(rem, 0.50);
+          }
           const P = first ? pos : new THREE.Vector3(...b.pos), Lk = first ? look : new THREE.Vector3(...b.look);
           const d = Lk.clone().sub(P).applyAxisAngle(new THREE.Vector3(0, 1, 0), ang);
-          return this._fin(t, P, P.clone().add(d), first ? this._crept(a, t0) : b.fov, 0, 1);
+          const baseFov = first ? this._crept(a, t0) : b.fov;
+          return this._fin(t, P, P.clone().add(d), baseFov + fovBoost, rollW, mov);
         }
         // creep accumulated during the hold continues smoothly into the glide
         const fa = this._crept(a, t0);

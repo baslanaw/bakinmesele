@@ -1,0 +1,580 @@
+{
+ "words": [
+  {
+   "word": "İnsanlar",
+   "start": 0.0,
+   "end": 0.58
+  },
+  {
+   "word": "15",
+   "start": 0.58,
+   "end": 0.92
+  },
+  {
+   "word": "dakika",
+   "start": 0.92,
+   "end": 1.28
+  },
+  {
+   "word": "sessizliğe",
+   "start": 1.28,
+   "end": 1.96
+  },
+  {
+   "word": "dayanamayıp",
+   "start": 1.96,
+   "end": 2.5
+  },
+  {
+   "word": "kendilerine",
+   "start": 2.5,
+   "end": 3.04
+  },
+  {
+   "word": "elektrik",
+   "start": 3.04,
+   "end": 3.5
+  },
+  {
+   "word": "verdi.",
+   "start": 3.5,
+   "end": 4.0
+  },
+  {
+   "word": "2014'te",
+   "start": 4.38,
+   "end": 5.22
+  },
+  {
+   "word": "Virginia",
+   "start": 5.22,
+   "end": 5.64
+  },
+  {
+   "word": "Üniversitesi'nde",
+   "start": 5.64,
+   "end": 6.48
+  },
+  {
+   "word": "garip",
+   "start": 6.48,
+   "end": 6.86
+  },
+  {
+   "word": "bir",
+   "start": 6.86,
+   "end": 6.98
+  },
+  {
+   "word": "deney",
+   "start": 6.98,
+   "end": 7.28
+  },
+  {
+   "word": "yapıldı.",
+   "start": 7.28,
+   "end": 7.8
+  },
+  {
+   "word": "Katılımcılara",
+   "start": 8.12,
+   "end": 8.74
+  },
+  {
+   "word": "önce",
+   "start": 8.74,
+   "end": 9.14
+  },
+  {
+   "word": "hafif",
+   "start": 9.14,
+   "end": 9.62
+  },
+  {
+   "word": "bir",
+   "start": 9.62,
+   "end": 9.76
+  },
+  {
+   "word": "elektrik",
+   "start": 9.76,
+   "end": 10.22
+  },
+  {
+   "word": "şoku",
+   "start": 10.22,
+   "end": 10.48
+  },
+  {
+   "word": "tattırıldı.",
+   "start": 10.48,
+   "end": 11.18
+  },
+  {
+   "word": "42",
+   "start": 11.46,
+   "end": 11.76
+  },
+  {
+   "word": "kişi,",
+   "start": 11.76,
+   "end": 12.18
+  },
+  {
+   "word": "\"Bir",
+   "start": 12.18,
+   "end": 12.6
+  },
+  {
+   "word": "daha",
+   "start": 12.6,
+   "end": 12.84
+  },
+  {
+   "word": "asla,",
+   "start": 12.84,
+   "end": 13.46
+  },
+  {
+   "word": "kaçınmak",
+   "start": 13.46,
+   "end": 13.94
+  },
+  {
+   "word": "için",
+   "start": 13.94,
+   "end": 14.14
+  },
+  {
+   "word": "para",
+   "start": 14.14,
+   "end": 14.42
+  },
+  {
+   "word": "bile",
+   "start": 14.42,
+   "end": 14.62
+  },
+  {
+   "word": "öderim\"",
+   "start": 14.62,
+   "end": 15.12
+  },
+  {
+   "word": "dedi.",
+   "start": 15.12,
+   "end": 15.5
+  },
+  {
+   "word": "Sonra",
+   "start": 15.82,
+   "end": 16.06
+  },
+  {
+   "word": "onları",
+   "start": 16.06,
+   "end": 16.44
+  },
+  {
+   "word": "telefonsuz,",
+   "start": 16.44,
+   "end": 17.46
+  },
+  {
+   "word": "kitapsız,",
+   "start": 17.46,
+   "end": 18.22
+  },
+  {
+   "word": "bomboş",
+   "start": 18.22,
+   "end": 18.66
+  },
+  {
+   "word": "bir",
+   "start": 18.66,
+   "end": 18.8
+  },
+  {
+   "word": "odada",
+   "start": 18.8,
+   "end": 19.12
+  },
+  {
+   "word": "15",
+   "start": 19.12,
+   "end": 19.52
+  },
+  {
+   "word": "dakika",
+   "start": 19.52,
+   "end": 20.0
+  },
+  {
+   "word": "bıraktılar.",
+   "start": 20.0,
+   "end": 20.7
+  },
+  {
+   "word": "Masada",
+   "start": 20.94,
+   "end": 21.28
+  },
+  {
+   "word": "tek",
+   "start": 21.28,
+   "end": 21.54
+  },
+  {
+   "word": "bir",
+   "start": 21.54,
+   "end": 21.68
+  },
+  {
+   "word": "şey",
+   "start": 21.68,
+   "end": 21.84
+  },
+  {
+   "word": "vardı:",
+   "start": 21.84,
+   "end": 22.38
+  },
+  {
+   "word": "o",
+   "start": 22.38,
+   "end": 22.76
+  },
+  {
+   "word": "şok",
+   "start": 22.76,
+   "end": 23.1
+  },
+  {
+   "word": "düğmesi.",
+   "start": 23.1,
+   "end": 23.74
+  },
+  {
+   "word": "Sonuç?",
+   "start": 24.04,
+   "end": 24.6
+  },
+  {
+   "word": "Erkeklerin",
+   "start": 24.6,
+   "end": 25.3
+  },
+  {
+   "word": "%67'si,",
+   "start": 25.3,
+   "end": 26.5
+  },
+  {
+   "word": "kadınların",
+   "start": 26.56,
+   "end": 27.0
+  },
+  {
+   "word": "%25'i",
+   "start": 27.0,
+   "end": 27.96
+  },
+  {
+   "word": "kendi",
+   "start": 28.18,
+   "end": 28.36
+  },
+  {
+   "word": "kendine",
+   "start": 28.36,
+   "end": 28.72
+  },
+  {
+   "word": "elektrik",
+   "start": 28.72,
+   "end": 29.16
+  },
+  {
+   "word": "verdi.",
+   "start": 29.16,
+   "end": 29.66
+  },
+  {
+   "word": "Hatta",
+   "start": 30.24,
+   "end": 30.64
+  },
+  {
+   "word": "bir",
+   "start": 30.64,
+   "end": 30.82
+  },
+  {
+   "word": "adam",
+   "start": 30.82,
+   "end": 31.1
+  },
+  {
+   "word": "15",
+   "start": 31.1,
+   "end": 31.58
+  },
+  {
+   "word": "dakikada",
+   "start": 31.58,
+   "end": 32.12
+  },
+  {
+   "word": "tam",
+   "start": 32.24,
+   "end": 32.38
+  },
+  {
+   "word": "190",
+   "start": 32.38,
+   "end": 32.76
+  },
+  {
+   "word": "kez",
+   "start": 32.76,
+   "end": 33.36
+  },
+  {
+   "word": "bastı!",
+   "start": 33.36,
+   "end": 33.88
+  },
+  {
+   "word": "Bakın,",
+   "start": 34.74,
+   "end": 35.32
+  },
+  {
+   "word": "mesele",
+   "start": 35.32,
+   "end": 35.78
+  },
+  {
+   "word": "can",
+   "start": 35.78,
+   "end": 36.0
+  },
+  {
+   "word": "sıkıntısı",
+   "start": 36.12,
+   "end": 36.5
+  },
+  {
+   "word": "değil;",
+   "start": 36.5,
+   "end": 37.12
+  },
+  {
+   "word": "beynin",
+   "start": 37.12,
+   "end": 37.56
+  },
+  {
+   "word": "sessizliğe",
+   "start": 37.56,
+   "end": 38.2
+  },
+  {
+   "word": "tahammülü",
+   "start": 38.26,
+   "end": 38.76
+  },
+  {
+   "word": "yok.",
+   "start": 38.76,
+   "end": 39.2
+  },
+  {
+   "word": "Uyaran",
+   "start": 39.2,
+   "end": 39.62
+  },
+  {
+   "word": "kesilince",
+   "start": 39.62,
+   "end": 40.2
+  },
+  {
+   "word": "zihin",
+   "start": 40.3,
+   "end": 40.56
+  },
+  {
+   "word": "boşluktan",
+   "start": 40.56,
+   "end": 41.08
+  },
+  {
+   "word": "kaçmak",
+   "start": 41.08,
+   "end": 41.44
+  },
+  {
+   "word": "için",
+   "start": 41.44,
+   "end": 41.68
+  },
+  {
+   "word": "acıya",
+   "start": 41.68,
+   "end": 42.14
+  },
+  {
+   "word": "bile",
+   "start": 42.2,
+   "end": 42.3
+  },
+  {
+   "word": "razı",
+   "start": 42.3,
+   "end": 42.68
+  },
+  {
+   "word": "oluyor.",
+   "start": 42.68,
+   "end": 43.2
+  },
+  {
+   "word": "Bugün",
+   "start": 44.24,
+   "end": 44.52
+  },
+  {
+   "word": "sırada,",
+   "start": 44.52,
+   "end": 45.24
+  },
+  {
+   "word": "asansörde",
+   "start": 45.24,
+   "end": 45.88
+  },
+  {
+   "word": "elinin",
+   "start": 45.88,
+   "end": 46.26
+  },
+  {
+   "word": "telefona",
+   "start": 46.4,
+   "end": 46.72
+  },
+  {
+   "word": "gitmesi",
+   "start": 46.72,
+   "end": 47.12
+  },
+  {
+   "word": "merak",
+   "start": 47.12,
+   "end": 47.38
+  },
+  {
+   "word": "değil,",
+   "start": 47.38,
+   "end": 47.88
+  },
+  {
+   "word": "sessizliğe",
+   "start": 48.04,
+   "end": 48.66
+  },
+  {
+   "word": "tahammülsüzlük.",
+   "start": 48.66,
+   "end": 49.66
+  },
+  {
+   "word": "Sen",
+   "start": 49.92,
+   "end": 50.14
+  },
+  {
+   "word": "telefonsuz",
+   "start": 50.14,
+   "end": 50.84
+  },
+  {
+   "word": "15",
+   "start": 50.84,
+   "end": 51.2
+  },
+  {
+   "word": "dakika",
+   "start": 51.2,
+   "end": 51.5
+  },
+  {
+   "word": "boş",
+   "start": 51.5,
+   "end": 51.98
+  },
+  {
+   "word": "duvara",
+   "start": 51.98,
+   "end": 52.3
+  },
+  {
+   "word": "bakabilir",
+   "start": 52.3,
+   "end": 52.72
+  },
+  {
+   "word": "misin?",
+   "start": 52.72,
+   "end": 53.18
+  },
+  {
+   "word": "Beyin",
+   "start": 53.38,
+   "end": 53.68
+  },
+  {
+   "word": "sessizlikten",
+   "start": 53.68,
+   "end": 54.38
+  },
+  {
+   "word": "öyle",
+   "start": 54.38,
+   "end": 54.66
+  },
+  {
+   "word": "korkuyor",
+   "start": 54.66,
+   "end": 55.18
+  },
+  {
+   "word": "ki,",
+   "start": 55.18,
+   "end": 55.74
+  },
+  {
+   "word": "işte",
+   "start": 55.74,
+   "end": 55.98
+  },
+  {
+   "word": "tam",
+   "start": 55.98,
+   "end": 56.28
+  },
+  {
+   "word": "bu",
+   "start": 56.28,
+   "end": 56.48
+  },
+  {
+   "word": "yüzden...",
+   "start": 56.48,
+   "end": 57.06
+  }
+ ],
+ "duration": 57.078
+}

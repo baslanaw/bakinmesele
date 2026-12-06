@@ -1,0 +1,85 @@
+{
+ "DUR": 47.74,
+ "cues": [
+  {
+   "t": 0.04,
+   "type": "clock_tick",
+   "dur": 2.6
+  },
+  {
+   "t": 4.469,
+   "type": "lock_90",
+   "dur": 0.55
+  },
+  {
+   "t": 6.296,
+   "type": "whoosh",
+   "dur": 0.48
+  },
+  {
+   "t": 12.127,
+   "type": "four_beats",
+   "dur": 1.85
+  },
+  {
+   "t": 16.251,
+   "type": "target_lock",
+   "dur": 0.58
+  },
+  {
+   "t": 18.46,
+   "type": "whoosh",
+   "dur": 0.48
+  },
+  {
+   "t": 21.405,
+   "type": "scoff",
+   "dur": 0.75
+  },
+  {
+   "t": 24.156,
+   "type": "danger_boom",
+   "dur": 0.75
+  },
+  {
+   "t": 25.778,
+   "type": "whoosh",
+   "dur": 0.48
+  },
+  {
+   "t": 26.317999999999998,
+   "type": "car_cruise",
+   "dur": 3.4
+  },
+  {
+   "t": 29.496000000000002,
+   "type": "blame_zap",
+   "dur": 0.55
+  },
+  {
+   "t": 31.289,
+   "type": "whoosh",
+   "dur": 0.48
+  },
+  {
+   "t": 33.577000000000005,
+   "type": "brick_wall",
+   "dur": 2.15
+  },
+  {
+   "t": 35.333,
+   "type": "whoosh",
+   "dur": 0.48
+  },
+  {
+   "t": 37.909,
+   "type": "shimmer",
+   "dur": 0.85
+  },
+  {
+   "t": 41.961999999999996,
+   "type": "curious_pop",
+   "dur": 0.52
+  }
+ ]
+}

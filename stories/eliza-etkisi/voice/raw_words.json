@@ -1,0 +1,590 @@
+{
+ "words": [
+  {
+   "word": "1966'da",
+   "start": 0.0,
+   "end": 1.42
+  },
+  {
+   "word": "insanlar",
+   "start": 1.42,
+   "end": 2.06
+  },
+  {
+   "word": "ilkel",
+   "start": 2.06,
+   "end": 2.62
+  },
+  {
+   "word": "bir",
+   "start": 2.62,
+   "end": 2.8
+  },
+  {
+   "word": "bilgisayara",
+   "start": 2.8,
+   "end": 3.36
+  },
+  {
+   "word": "sırlarını",
+   "start": 3.36,
+   "end": 3.86
+  },
+  {
+   "word": "döktü.",
+   "start": 3.86,
+   "end": 4.36
+  },
+  {
+   "word": "Hem",
+   "start": 4.7,
+   "end": 4.8
+  },
+  {
+   "word": "de",
+   "start": 4.8,
+   "end": 4.94
+  },
+  {
+   "word": "hiçbir",
+   "start": 4.94,
+   "end": 5.28
+  },
+  {
+   "word": "şey",
+   "start": 5.28,
+   "end": 5.48
+  },
+  {
+   "word": "anlamayan",
+   "start": 5.48,
+   "end": 5.98
+  },
+  {
+   "word": "birkaç",
+   "start": 5.98,
+   "end": 6.48
+  },
+  {
+   "word": "yüz",
+   "start": 6.48,
+   "end": 6.62
+  },
+  {
+   "word": "satırlık",
+   "start": 6.62,
+   "end": 7.06
+  },
+  {
+   "word": "bir",
+   "start": 7.06,
+   "end": 7.2
+  },
+  {
+   "word": "koda.",
+   "start": 7.2,
+   "end": 7.68
+  },
+  {
+   "word": "MIT",
+   "start": 8.06,
+   "end": 8.42
+  },
+  {
+   "word": "profesörü",
+   "start": 8.42,
+   "end": 9.26
+  },
+  {
+   "word": "Joseph",
+   "start": 9.26,
+   "end": 9.58
+  },
+  {
+   "word": "Weizenbaum,",
+   "start": 9.58,
+   "end": 10.58
+  },
+  {
+   "word": "ELIZA",
+   "start": 10.58,
+   "end": 10.96
+  },
+  {
+   "word": "adında",
+   "start": 10.96,
+   "end": 11.3
+  },
+  {
+   "word": "basit",
+   "start": 11.3,
+   "end": 11.74
+  },
+  {
+   "word": "bir",
+   "start": 11.74,
+   "end": 11.86
+  },
+  {
+   "word": "program",
+   "start": 11.86,
+   "end": 12.26
+  },
+  {
+   "word": "yazdı.",
+   "start": 12.26,
+   "end": 12.8
+  },
+  {
+   "word": "Program",
+   "start": 13.02,
+   "end": 13.36
+  },
+  {
+   "word": "akıllı",
+   "start": 13.36,
+   "end": 13.88
+  },
+  {
+   "word": "değildi;",
+   "start": 13.88,
+   "end": 14.38
+  },
+  {
+   "word": "senin",
+   "start": 14.64,
+   "end": 14.8
+  },
+  {
+   "word": "cümleni",
+   "start": 14.8,
+   "end": 15.26
+  },
+  {
+   "word": "alıp",
+   "start": 15.26,
+   "end": 15.56
+  },
+  {
+   "word": "soru",
+   "start": 15.56,
+   "end": 16.04
+  },
+  {
+   "word": "diye",
+   "start": 16.04,
+   "end": 16.2
+  },
+  {
+   "word": "geri",
+   "start": 16.2,
+   "end": 16.48
+  },
+  {
+   "word": "çeviriyordu.",
+   "start": 16.48,
+   "end": 17.28
+  },
+  {
+   "word": "\"Üzgünüm\"",
+   "start": 17.52,
+   "end": 18.0
+  },
+  {
+   "word": "yazıyordun,",
+   "start": 18.0,
+   "end": 18.88
+  },
+  {
+   "word": "o",
+   "start": 18.88,
+   "end": 19.16
+  },
+  {
+   "word": "\"Neden",
+   "start": 19.16,
+   "end": 19.72
+  },
+  {
+   "word": "üzgünsün?\"",
+   "start": 19.72,
+   "end": 20.32
+  },
+  {
+   "word": "diyordu.",
+   "start": 20.32,
+   "end": 21.04
+  },
+  {
+   "word": "Hepsi",
+   "start": 21.32,
+   "end": 21.66
+  },
+  {
+   "word": "buydu.",
+   "start": 21.66,
+   "end": 22.2
+  },
+  {
+   "word": "Ama",
+   "start": 22.9,
+   "end": 23.26
+  },
+  {
+   "word": "sonra",
+   "start": 23.26,
+   "end": 23.76
+  },
+  {
+   "word": "profesörü",
+   "start": 23.76,
+   "end": 24.46
+  },
+  {
+   "word": "bile",
+   "start": 24.46,
+   "end": 24.62
+  },
+  {
+   "word": "şoke",
+   "start": 24.62,
+   "end": 24.92
+  },
+  {
+   "word": "eden",
+   "start": 24.92,
+   "end": 25.14
+  },
+  {
+   "word": "bir",
+   "start": 25.14,
+   "end": 25.34
+  },
+  {
+   "word": "şey",
+   "start": 25.34,
+   "end": 25.5
+  },
+  {
+   "word": "oldu.",
+   "start": 25.5,
+   "end": 25.92
+  },
+  {
+   "word": "Kodu",
+   "start": 25.8,
+   "end": 26.46
+  },
+  {
+   "word": "aylarca",
+   "start": 26.46,
+   "end": 27.1
+  },
+  {
+   "word": "izleyen",
+   "start": 27.1,
+   "end": 27.54
+  },
+  {
+   "word": "kendi",
+   "start": 27.54,
+   "end": 27.86
+  },
+  {
+   "word": "sekreteri,",
+   "start": 27.86,
+   "end": 28.44
+  },
+  {
+   "word": "bilgisayarla",
+   "start": 28.44,
+   "end": 29.3
+  },
+  {
+   "word": "birkaç",
+   "start": 29.3,
+   "end": 29.74
+  },
+  {
+   "word": "dakika",
+   "start": 29.74,
+   "end": 30.06
+  },
+  {
+   "word": "yazıştı...",
+   "start": 30.06,
+   "end": 30.72
+  },
+  {
+   "word": "Sonra",
+   "start": 30.98,
+   "end": 31.3
+  },
+  {
+   "word": "dönüp",
+   "start": 31.3,
+   "end": 31.66
+  },
+  {
+   "word": "profesöre",
+   "start": 31.66,
+   "end": 32.26
+  },
+  {
+   "word": "\"Odadan",
+   "start": 32.26,
+   "end": 32.94
+  },
+  {
+   "word": "çıkar",
+   "start": 32.94,
+   "end": 33.2
+  },
+  {
+   "word": "mısınız,",
+   "start": 33.2,
+   "end": 33.82
+  },
+  {
+   "word": "özel",
+   "start": 33.82,
+   "end": 34.18
+  },
+  {
+   "word": "konuşacağım\"",
+   "start": 34.18,
+   "end": 34.76
+  },
+  {
+   "word": "dedi.",
+   "start": 34.76,
+   "end": 35.46
+  },
+  {
+   "word": "Bakın,",
+   "start": 36.4,
+   "end": 36.84
+  },
+  {
+   "word": "mesele",
+   "start": 36.84,
+   "end": 37.58
+  },
+  {
+   "word": "bilgisayarın",
+   "start": 37.58,
+   "end": 38.28
+  },
+  {
+   "word": "zeki",
+   "start": 38.28,
+   "end": 38.6
+  },
+  {
+   "word": "olması",
+   "start": 38.6,
+   "end": 38.96
+  },
+  {
+   "word": "değildi;",
+   "start": 38.96,
+   "end": 39.64
+  },
+  {
+   "word": "beynimizin",
+   "start": 39.92,
+   "end": 40.42
+  },
+  {
+   "word": "boşlukları",
+   "start": 40.42,
+   "end": 41.02
+  },
+  {
+   "word": "doldurmasıydı.",
+   "start": 41.02,
+   "end": 41.96
+  },
+  {
+   "word": "Psikolojide",
+   "start": 42.2,
+   "end": 42.74
+  },
+  {
+   "word": "buna",
+   "start": 42.74,
+   "end": 43.02
+  },
+  {
+   "word": "ELIZA",
+   "start": 43.02,
+   "end": 43.54
+  },
+  {
+   "word": "Etkisi",
+   "start": 43.54,
+   "end": 43.92
+  },
+  {
+   "word": "deniyor.",
+   "start": 43.92,
+   "end": 44.48
+  },
+  {
+   "word": "Makinenin",
+   "start": 44.66,
+   "end": 45.3
+  },
+  {
+   "word": "duygusu",
+   "start": 45.3,
+   "end": 45.64
+  },
+  {
+   "word": "olmadığını",
+   "start": 45.64,
+   "end": 46.2
+  },
+  {
+   "word": "bilsek",
+   "start": 46.2,
+   "end": 46.6
+  },
+  {
+   "word": "de",
+   "start": 46.6,
+   "end": 46.8
+  },
+  {
+   "word": "birkaç",
+   "start": 46.8,
+   "end": 47.42
+  },
+  {
+   "word": "sıcak",
+   "start": 47.42,
+   "end": 47.74
+  },
+  {
+   "word": "kelime",
+   "start": 47.74,
+   "end": 48.12
+  },
+  {
+   "word": "ona",
+   "start": 48.12,
+   "end": 48.5
+  },
+  {
+   "word": "ruh",
+   "start": 48.5,
+   "end": 48.76
+  },
+  {
+   "word": "yüklüyor.",
+   "start": 48.76,
+   "end": 49.4
+  },
+  {
+   "word": "Peki",
+   "start": 49.62,
+   "end": 49.92
+  },
+  {
+   "word": "sen",
+   "start": 49.92,
+   "end": 50.42
+  },
+  {
+   "word": "hiç",
+   "start": 50.42,
+   "end": 50.66
+  },
+  {
+   "word": "yapay",
+   "start": 50.66,
+   "end": 51.04
+  },
+  {
+   "word": "zekâya",
+   "start": 51.04,
+   "end": 51.5
+  },
+  {
+   "word": "içini",
+   "start": 51.5,
+   "end": 51.78
+  },
+  {
+   "word": "döktün",
+   "start": 51.78,
+   "end": 52.16
+  },
+  {
+   "word": "mü?",
+   "start": 52.16,
+   "end": 52.44
+  },
+  {
+   "word": "Bugün",
+   "start": 52.66,
+   "end": 52.96
+  },
+  {
+   "word": "milyonlarca",
+   "start": 52.96,
+   "end": 53.74
+  },
+  {
+   "word": "insan",
+   "start": 53.74,
+   "end": 54.02
+  },
+  {
+   "word": "aynı",
+   "start": 54.02,
+   "end": 54.4
+  },
+  {
+   "word": "tuzağa",
+   "start": 54.4,
+   "end": 54.82
+  },
+  {
+   "word": "düşüyor;",
+   "start": 54.82,
+   "end": 55.38
+  },
+  {
+   "word": "değişen",
+   "start": 55.56,
+   "end": 55.98
+  },
+  {
+   "word": "tek",
+   "start": 55.98,
+   "end": 56.16
+  },
+  {
+   "word": "şey",
+   "start": 56.16,
+   "end": 56.44
+  },
+  {
+   "word": "ekran,",
+   "start": 56.44,
+   "end": 57.12
+  },
+  {
+   "word": "çünkü",
+   "start": 57.38,
+   "end": 57.52
+  },
+  {
+   "word": "daha",
+   "start": 57.52,
+   "end": 58.1
+  }
+ ],
+ "duration": 58.201
+}

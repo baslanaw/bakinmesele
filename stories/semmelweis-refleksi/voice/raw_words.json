@@ -1,0 +1,560 @@
+{
+ "words": [
+  {
+   "word": "Doktorlara",
+   "start": 0.0,
+   "end": 0.7
+  },
+  {
+   "word": "\"elinizi",
+   "start": 0.7,
+   "end": 1.32
+  },
+  {
+   "word": "yıkayın\"",
+   "start": 1.32,
+   "end": 1.8
+  },
+  {
+   "word": "dediği",
+   "start": 1.8,
+   "end": 2.12
+  },
+  {
+   "word": "için",
+   "start": 2.12,
+   "end": 2.34
+  },
+  {
+   "word": "alaya",
+   "start": 2.34,
+   "end": 2.72
+  },
+  {
+   "word": "alınıp",
+   "start": 2.72,
+   "end": 3.08
+  },
+  {
+   "word": "akıl",
+   "start": 3.08,
+   "end": 3.42
+  },
+  {
+   "word": "hastanesine",
+   "start": 3.42,
+   "end": 4.0
+  },
+  {
+   "word": "kapatıldı!",
+   "start": 4.0,
+   "end": 4.72
+  },
+  {
+   "word": "1847",
+   "start": 5.18,
+   "end": 6.18
+  },
+  {
+   "word": "Viyana'sında",
+   "start": 6.18,
+   "end": 6.92
+  },
+  {
+   "word": "doktor",
+   "start": 6.92,
+   "end": 7.66
+  },
+  {
+   "word": "İgnaz",
+   "start": 7.66,
+   "end": 8.06
+  },
+  {
+   "word": "Semmelweis",
+   "start": 8.06,
+   "end": 8.6
+  },
+  {
+   "word": "tuhaf",
+   "start": 8.6,
+   "end": 9.08
+  },
+  {
+   "word": "bir",
+   "start": 9.08,
+   "end": 9.2
+  },
+  {
+   "word": "şey",
+   "start": 9.2,
+   "end": 9.34
+  },
+  {
+   "word": "fark",
+   "start": 9.34,
+   "end": 9.66
+  },
+  {
+   "word": "etti:",
+   "start": 9.66,
+   "end": 10.04
+  },
+  {
+   "word": "ebelerin",
+   "start": 10.4,
+   "end": 10.84
+  },
+  {
+   "word": "kliniğinde",
+   "start": 10.84,
+   "end": 11.4
+  },
+  {
+   "word": "anneler",
+   "start": 11.4,
+   "end": 11.98
+  },
+  {
+   "word": "yaşarken,",
+   "start": 11.98,
+   "end": 12.5
+  },
+  {
+   "word": "doktorların",
+   "start": 12.5,
+   "end": 13.4
+  },
+  {
+   "word": "kliniğinde",
+   "start": 13.4,
+   "end": 13.96
+  },
+  {
+   "word": "ölümler",
+   "start": 13.96,
+   "end": 14.48
+  },
+  {
+   "word": "yüzde",
+   "start": 14.48,
+   "end": 14.807
+  },
+  {
+   "word": "on",
+   "start": 14.807,
+   "end": 15.133
+  },
+  {
+   "word": "sekize",
+   "start": 15.133,
+   "end": 15.46
+  },
+  {
+   "word": "çıkıyordu.",
+   "start": 15.46,
+   "end": 16.12
+  },
+  {
+   "word": "Doktorlar",
+   "start": 16.42,
+   "end": 16.94
+  },
+  {
+   "word": "otopsiden",
+   "start": 16.94,
+   "end": 17.48
+  },
+  {
+   "word": "çıkıp",
+   "start": 17.48,
+   "end": 17.86
+  },
+  {
+   "word": "ellerini",
+   "start": 17.86,
+   "end": 18.34
+  },
+  {
+   "word": "yıkamadan",
+   "start": 18.34,
+   "end": 18.92
+  },
+  {
+   "word": "doğuma",
+   "start": 18.92,
+   "end": 19.28
+  },
+  {
+   "word": "giriyordu.",
+   "start": 19.28,
+   "end": 20.02
+  },
+  {
+   "word": "Semmelweis",
+   "start": 20.46,
+   "end": 21.08
+  },
+  {
+   "word": "klorlu",
+   "start": 21.08,
+   "end": 21.58
+  },
+  {
+   "word": "çözeltiyle",
+   "start": 21.58,
+   "end": 22.2
+  },
+  {
+   "word": "el",
+   "start": 22.2,
+   "end": 22.48
+  },
+  {
+   "word": "yıkamayı",
+   "start": 22.48,
+   "end": 22.9
+  },
+  {
+   "word": "zorunlu",
+   "start": 22.9,
+   "end": 23.32
+  },
+  {
+   "word": "kıldı.",
+   "start": 23.32,
+   "end": 23.78
+  },
+  {
+   "word": "Ölümler",
+   "start": 24.04,
+   "end": 24.44
+  },
+  {
+   "word": "bir",
+   "start": 24.44,
+   "end": 24.68
+  },
+  {
+   "word": "anda",
+   "start": 24.68,
+   "end": 24.94
+  },
+  {
+   "word": "yüzde",
+   "start": 24.94,
+   "end": 25.34
+  },
+  {
+   "word": "birlere",
+   "start": 25.34,
+   "end": 25.72
+  },
+  {
+   "word": "çakıldı!",
+   "start": 25.72,
+   "end": 26.3
+  },
+  {
+   "word": "Ama",
+   "start": 26.6,
+   "end": 26.76
+  },
+  {
+   "word": "meslektaşları",
+   "start": 26.76,
+   "end": 27.54
+  },
+  {
+   "word": "onu",
+   "start": 27.54,
+   "end": 27.74
+  },
+  {
+   "word": "dinlemek",
+   "start": 27.74,
+   "end": 28.26
+  },
+  {
+   "word": "yerine,",
+   "start": 28.26,
+   "end": 28.6
+  },
+  {
+   "word": "\"Bir",
+   "start": 28.88,
+   "end": 29.04
+  },
+  {
+   "word": "beyefendinin",
+   "start": 29.04,
+   "end": 29.68
+  },
+  {
+   "word": "eli",
+   "start": 29.68,
+   "end": 29.86
+  },
+  {
+   "word": "kirli",
+   "start": 29.86,
+   "end": 30.22
+  },
+  {
+   "word": "olmaz!\"",
+   "start": 30.22,
+   "end": 30.84
+  },
+  {
+   "word": "deyip",
+   "start": 30.84,
+   "end": 31.24
+  },
+  {
+   "word": "dışladı.",
+   "start": 31.24,
+   "end": 31.88
+  },
+  {
+   "word": "Yıllar",
+   "start": 32.14,
+   "end": 32.48
+  },
+  {
+   "word": "sonra",
+   "start": 32.48,
+   "end": 32.76
+  },
+  {
+   "word": "akıl",
+   "start": 32.76,
+   "end": 33.14
+  },
+  {
+   "word": "hastanesine",
+   "start": 33.14,
+   "end": 33.7
+  },
+  {
+   "word": "kapatıldı",
+   "start": 33.7,
+   "end": 34.24
+  },
+  {
+   "word": "ve",
+   "start": 34.24,
+   "end": 34.7
+  },
+  {
+   "word": "orada",
+   "start": 34.7,
+   "end": 35.1
+  },
+  {
+   "word": "kaptığı",
+   "start": 35.1,
+   "end": 35.54
+  },
+  {
+   "word": "enfeksiyondan",
+   "start": 35.54,
+   "end": 36.38
+  },
+  {
+   "word": "öldü.",
+   "start": 36.38,
+   "end": 36.96
+  },
+  {
+   "word": "Bakın,",
+   "start": 37.8,
+   "end": 38.58
+  },
+  {
+   "word": "mesele",
+   "start": 38.58,
+   "end": 38.96
+  },
+  {
+   "word": "ellerin",
+   "start": 38.96,
+   "end": 39.42
+  },
+  {
+   "word": "kirli",
+   "start": 39.42,
+   "end": 39.74
+  },
+  {
+   "word": "olması",
+   "start": 39.74,
+   "end": 40.04
+  },
+  {
+   "word": "değil;",
+   "start": 40.04,
+   "end": 40.8
+  },
+  {
+   "word": "egonun",
+   "start": 40.9,
+   "end": 41.26
+  },
+  {
+   "word": "yanıldığını",
+   "start": 41.26,
+   "end": 41.8
+  },
+  {
+   "word": "kabul",
+   "start": 41.8,
+   "end": 42.12
+  },
+  {
+   "word": "edememesiydi.",
+   "start": 42.12,
+   "end": 43.08
+  },
+  {
+   "word": "Psikolojide",
+   "start": 43.32,
+   "end": 43.88
+  },
+  {
+   "word": "buna",
+   "start": 43.88,
+   "end": 44.16
+  },
+  {
+   "word": "\"Semmelweis",
+   "start": 44.16,
+   "end": 44.88
+  },
+  {
+   "word": "Refleksi\"",
+   "start": 44.88,
+   "end": 45.36
+  },
+  {
+   "word": "denir:",
+   "start": 45.36,
+   "end": 45.9
+  },
+  {
+   "word": "alışkanlığımıza",
+   "start": 46.1,
+   "end": 46.86
+  },
+  {
+   "word": "ters",
+   "start": 46.86,
+   "end": 47.18
+  },
+  {
+   "word": "düşen",
+   "start": 47.18,
+   "end": 47.5
+  },
+  {
+   "word": "kanıtlı",
+   "start": 47.5,
+   "end": 47.96
+  },
+  {
+   "word": "gerçeği",
+   "start": 47.96,
+   "end": 48.44
+  },
+  {
+   "word": "refleksle",
+   "start": 48.44,
+   "end": 49.14
+  },
+  {
+   "word": "reddetmek.",
+   "start": 49.14,
+   "end": 49.84
+  },
+  {
+   "word": "Peki",
+   "start": 50.2,
+   "end": 50.42
+  },
+  {
+   "word": "bugün",
+   "start": 50.42,
+   "end": 50.94
+  },
+  {
+   "word": "hâlâ",
+   "start": 50.94,
+   "end": 51.44
+  },
+  {
+   "word": "refleksle",
+   "start": 51.44,
+   "end": 52.06
+  },
+  {
+   "word": "reddettiğimiz",
+   "start": 52.06,
+   "end": 52.66
+  },
+  {
+   "word": "gerçek",
+   "start": 52.66,
+   "end": 53.0
+  },
+  {
+   "word": "ne",
+   "start": 53.0,
+   "end": 53.3
+  },
+  {
+   "word": "olabilir?",
+   "start": 53.3,
+   "end": 53.96
+  },
+  {
+   "word": "İşte",
+   "start": 54.24,
+   "end": 54.46
+  },
+  {
+   "word": "bu",
+   "start": 54.46,
+   "end": 54.66
+  },
+  {
+   "word": "yüzden,",
+   "start": 54.66,
+   "end": 55.04
+  },
+  {
+   "word": "kanıtı",
+   "start": 55.04,
+   "end": 55.7
+  },
+  {
+   "word": "gözlerinin",
+   "start": 55.7,
+   "end": 56.36
+  },
+  {
+   "word": "önünde",
+   "start": 56.36,
+   "end": 56.78
+  },
+  {
+   "word": "olsa",
+   "start": 56.78,
+   "end": 57.12
+  },
+  {
+   "word": "bile...",
+   "start": 57.12,
+   "end": 57.52
+  }
+ ],
+ "duration": 57.731
+}

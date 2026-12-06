@@ -1,0 +1,160 @@
+{
+  "schema_version": "2.0.0",
+  "validation_mode": "legacy",
+  "legacy": true,
+  "id": "legacy_dunning-kruger",
+  "story_slug": "dunning-kruger",
+  "konu": "Dunning-Kruger Etkisi (1995 McArthur Wheeler + 1999 Cornell Üniversitesi Deneyi)",
+  "tarih": "2026-11-30",
+  "created_at": "2026-11-30T23:53:45.840Z",
+  "sequence_index": 3,
+  "format": "short",
+  "duration_sec": 53.39,
+  "seed": 24129663,
+  "brand_fixed": {
+    "channel_name": "Bakın, mesele...",
+    "handle": "@bakinmesele",
+    "font_family": "Segoe UI Black",
+    "animation_style": "yumurta-kafa 2D karakter kartı + 3D dünya",
+    "cover_style": "sabit @bakinmesele kapak mantığı",
+    "tone": "sade Türkçe"
+  },
+  "music": {
+    "track_id": "legacy_track_dunning-kruger",
+    "tempo_bpm": 118,
+    "tonalite": "unknown",
+    "enstruman_ailesi": "unknown",
+    "license": {
+      "status": "original_procedural",
+      "commercial_use": true,
+      "attribution_required": false
+    }
+  },
+  "sfx_set": [],
+  "location": {
+    "id": "legacy_loc_dunning-kruger",
+    "tanim": "unknown"
+  },
+  "characters": [
+    {
+      "id": "legacy_char_bagiran",
+      "ad": "bagiran",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_uzman",
+      "ad": "uzman",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_wheeler",
+      "ad": "wheeler",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_veznedar",
+      "ad": "veznedar",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_musteri",
+      "ad": "musteri",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_dedektif",
+      "ad": "dedektif",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_dunning",
+      "ad": "dunning",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_kruger",
+      "ad": "kruger",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_ogrKiz1",
+      "ad": "ogrKiz1",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_ogrErkek",
+      "ad": "ogrErkek",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_ogrKiz2",
+      "ad": "ogrKiz2",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    }
+  ],
+  "palette": "unknown",
+  "layout_preset_id": "unknown",
+  "mascot_position": "unknown",
+  "shot_profile": "unknown",
+  "subtitle_preset": "unknown",
+  "label_preset": "unknown",
+  "cta_text": "unknown",
+  "narrative_structure": "unknown",
+  "editing_rhythm": "unknown",
+  "skeleton_type": "unknown",
+  "term_reveal_point": "unknown",
+  "hook_type": "unknown",
+  "hook_text": "Cahiller bu kadar özgüvenle bağırırken, uzmanlar neden sürekli şüphede?",
+  "outro_text": "biri hemen aklınıza geldi mi? Peki siz hâlâ şaşırmıyor musunuz;",
+  "sources": [],
+  "voiceover_source": "tts",
+  "human_voice_ratio": 0,
+  "voice": {
+    "source": "tts",
+    "prosody_markup": "unknown"
+  },
+  "real_person_images": [],
+  "ai_likeness_of_real_person": false,
+  "sensitive_topic": false,
+  "metadata": {
+    "title": "Dunning-Kruger Etkisi (1995 McArthur Wheeler + 1999 Cornell Üniversitesi Deneyi)",
+    "description": "unknown",
+    "tags": [
+      "dunning-kruger"
+    ],
+    "altered_or_synthetic_content": true
+  }
+}

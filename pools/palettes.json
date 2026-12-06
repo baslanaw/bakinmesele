@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "description": "Bakın, mesele... kanalı için sıcak-soğuk dengeli, saf siyah içermeyen 20 renk paleti.",
+  "items": [
+    { "id": "pal_gece_kehribar", "ad": "Gece Kehribar & Çivit", "mood": "gizem", "colors": ["#233868", "#f2b866", "#d96b64", "#edf2f7", "#3f4c7a"] },
+    { "id": "pal_sabah_nane", "ad": "Sabah Nane & Terrakotta", "mood": "taze", "colors": ["#3b8a7e", "#d4735a", "#f4c86a", "#f4f7f5", "#4a6b78"] },
+    { "id": "pal_kutuphane_zumrut", "ad": "Kütüphane Zümrüt & Altın", "mood": "bilgi", "colors": ["#2c6b58", "#e8b44c", "#4d78a6", "#f2ede4", "#384863"] },
+    { "id": "pal_kafe_krem", "ad": "Kafe Karamel & Deniz Mavisi", "mood": "samimi", "colors": ["#b87748", "#3f7ca6", "#e6b85c", "#f5efe6", "#4f5672"] },
+    { "id": "pal_amfi_hardal", "ad": "Amfi Hardal & Slate", "mood": "akademik", "colors": ["#d49a3a", "#4a6482", "#c85d4b", "#eef2f5", "#3a455c"] },
+    { "id": "pal_aksam_leylak", "ad": "Akşam Leylak & Şeftali", "mood": "duygusal", "colors": ["#6e5c9c", "#eb9c78", "#48889e", "#f3eef7", "#423966"] },
+    { "id": "pal_vapur_turkuaz", "ad": "Vapur Turkuaz & Mercan", "mood": "ferah", "colors": ["#2b8a9c", "#de6d5d", "#f5ce69", "#eef6f8", "#355570"] },
+    { "id": "pal_galeri_tas", "ad": "Galeri Taş & Kobalt", "mood": "minimal", "colors": ["#355ca8", "#d68448", "#68997e", "#f4f1ea", "#3e4866"] },
+    { "id": "pal_sinema_bordo", "ad": "Sinema Bordo & Buz Mavisi", "mood": "dramatik", "colors": ["#8f3a4d", "#5482b0", "#f0c265", "#edf0f7", "#322e4f"] },
+    { "id": "pal_park_adaçayi", "ad": "Park Adaçayı & Safran", "mood": "huzurlu", "colors": ["#59886b", "#e3a63b", "#4f729c", "#f1f5ee", "#3c5460"] },
+    { "id": "pal_ofis_petrol", "ad": "Ofis Petrol & Bakır", "mood": "modern", "colors": ["#2b6b73", "#c46d45", "#e3b659", "#eff4f5", "#38475c"] },
+    { "id": "pal_laboratuvar_gok", "ad": "Laboratuvar Gök & Kiremit", "mood": "deneysel", "colors": ["#457fb8", "#c95f48", "#6ca684", "#f0f5fa", "#34466b"] },
+    { "id": "pal_kitapci_bal", "ad": "Kitapçı Bal & İndigo", "mood": "nostaljik", "colors": ["#d49844", "#3b4c80", "#b85c52", "#f6f0e4", "#36385c"] },
+    { "id": "pal_metro_sari", "ad": "Metro Güneş Sarısı & Lacivert", "mood": "hizli", "colors": ["#e6b23c", "#2e4675", "#d16258", "#eef2f6", "#2b3656"] },
+    { "id": "pal_balkon_lavanta", "ad": "Balkon Lavanta & Kayısı", "mood": "sicak", "colors": ["#7e6ba8", "#e89258", "#489488", "#f6f1f8", "#443d68"] },
+    { "id": "pal_tren_zeytin", "ad": "Tren Zeytin & Gül Kurusu", "mood": "yolculuk", "colors": ["#5d7a4c", "#c46c7e", "#5b86ad", "#f3f2eb", "#3b4759"] },
+    { "id": "pal_atolye_okre", "ad": "Atölye Okre & Turkuaz", "mood": "yaratici", "colors": ["#c98838", "#35828e", "#87598f", "#f7f2e8", "#3e425e"] },
+    { "id": "pal_hastane_ferah", "ad": "Klinik Açık Mavi & Kavun", "mood": "temiz", "colors": ["#4e8cc2", "#e08d63", "#589c86", "#f2f7fa", "#3b5270"] },
+    { "id": "pal_stadyum_cim", "ad": "Stadyum Çim & Portakal", "mood": "rekabet", "colors": ["#3e8c58", "#e0763c", "#426ea8", "#eff6f0", "#304863"] },
+    { "id": "pal_restoran_erik", "ad": "Restoran Erik & Şampanya", "mood": "samimi", "colors": ["#78426e", "#e6b86a", "#4a7c96", "#f5eff4", "#382f52"] }
+  ]
+}

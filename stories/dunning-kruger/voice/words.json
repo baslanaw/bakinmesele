@@ -1,0 +1,570 @@
+{
+ "words": [
+  {
+   "word": "Cahiller",
+   "start": 0.0,
+   "end": 0.56
+  },
+  {
+   "word": "bu",
+   "start": 0.56,
+   "end": 0.86
+  },
+  {
+   "word": "kadar",
+   "start": 0.86,
+   "end": 1.14
+  },
+  {
+   "word": "özgüvenle",
+   "start": 1.14,
+   "end": 1.72
+  },
+  {
+   "word": "bağırırken,",
+   "start": 1.72,
+   "end": 2.3
+  },
+  {
+   "word": "uzmanlar",
+   "start": 2.3,
+   "end": 3.14
+  },
+  {
+   "word": "neden",
+   "start": 3.14,
+   "end": 3.38
+  },
+  {
+   "word": "sürekli",
+   "start": 3.38,
+   "end": 3.84
+  },
+  {
+   "word": "şüphede?",
+   "start": 3.84,
+   "end": 4.38
+  },
+  {
+   "word": "Bakın,",
+   "start": 4.86,
+   "end": 5.2
+  },
+  {
+   "word": "1995'te",
+   "start": 5.2,
+   "end": 6.84
+  },
+  {
+   "word": "McArthur",
+   "start": 6.84,
+   "end": 7.68
+  },
+  {
+   "word": "Wheeler",
+   "start": 7.68,
+   "end": 8.08
+  },
+  {
+   "word": "yüzüne",
+   "start": 8.08,
+   "end": 8.58
+  },
+  {
+   "word": "limon",
+   "start": 8.58,
+   "end": 8.94
+  },
+  {
+   "word": "suyu",
+   "start": 8.94,
+   "end": 9.16
+  },
+  {
+   "word": "sürüp",
+   "start": 9.16,
+   "end": 9.46
+  },
+  {
+   "word": "güpegündüz",
+   "start": 9.46,
+   "end": 10.18
+  },
+  {
+   "word": "iki",
+   "start": 10.18,
+   "end": 10.46
+  },
+  {
+   "word": "banka",
+   "start": 10.46,
+   "end": 10.9
+  },
+  {
+   "word": "soydu.",
+   "start": 10.9,
+   "end": 11.28
+  },
+  {
+   "word": "Maske",
+   "start": 11.86,
+   "end": 12.3
+  },
+  {
+   "word": "bile",
+   "start": 12.3,
+   "end": 12.48
+  },
+  {
+   "word": "takmadı!",
+   "start": 12.48,
+   "end": 13.08
+  },
+  {
+   "word": "Çünkü",
+   "start": 13.48,
+   "end": 13.64
+  },
+  {
+   "word": "limon",
+   "start": 13.64,
+   "end": 14.08
+  },
+  {
+   "word": "suyunun",
+   "start": 14.08,
+   "end": 14.44
+  },
+  {
+   "word": "görünmez",
+   "start": 14.44,
+   "end": 14.92
+  },
+  {
+   "word": "mürekkep",
+   "start": 14.92,
+   "end": 15.38
+  },
+  {
+   "word": "olduğunu",
+   "start": 15.38,
+   "end": 15.66
+  },
+  {
+   "word": "biliyor,",
+   "start": 15.66,
+   "end": 16.34
+  },
+  {
+   "word": "kameralara",
+   "start": 16.34,
+   "end": 16.86
+  },
+  {
+   "word": "da",
+   "start": 16.86,
+   "end": 16.98
+  },
+  {
+   "word": "görünmeyeceğini",
+   "start": 16.98,
+   "end": 17.66
+  },
+  {
+   "word": "sanıyordu.",
+   "start": 17.66,
+   "end": 18.22
+  },
+  {
+   "word": "Hatta",
+   "start": 18.48,
+   "end": 18.8
+  },
+  {
+   "word": "öncesinde",
+   "start": 18.8,
+   "end": 19.34
+  },
+  {
+   "word": "fotoğraf",
+   "start": 19.34,
+   "end": 19.78
+  },
+  {
+   "word": "çekip",
+   "start": 19.78,
+   "end": 20.08
+  },
+  {
+   "word": "kareyi",
+   "start": 20.08,
+   "end": 20.4
+  },
+  {
+   "word": "bozunca,",
+   "start": 20.4,
+   "end": 20.88
+  },
+  {
+   "word": "yüzü",
+   "start": 20.88,
+   "end": 21.44
+  },
+  {
+   "word": "çıkmadı",
+   "start": 21.44,
+   "end": 21.86
+  },
+  {
+   "word": "diye",
+   "start": 21.86,
+   "end": 22.04
+  },
+  {
+   "word": "buna",
+   "start": 22.04,
+   "end": 22.28
+  },
+  {
+   "word": "iyice",
+   "start": 22.28,
+   "end": 22.78
+  },
+  {
+   "word": "inandı!",
+   "start": 22.78,
+   "end": 23.36
+  },
+  {
+   "word": "Polis",
+   "start": 23.6,
+   "end": 23.88
+  },
+  {
+   "word": "onu",
+   "start": 23.88,
+   "end": 24.06
+  },
+  {
+   "word": "kamera",
+   "start": 24.06,
+   "end": 24.4
+  },
+  {
+   "word": "görüntüsüyle",
+   "start": 24.4,
+   "end": 25.0
+  },
+  {
+   "word": "yakalayınca",
+   "start": 25.0,
+   "end": 25.62
+  },
+  {
+   "word": "şok",
+   "start": 25.62,
+   "end": 26.14
+  },
+  {
+   "word": "olup",
+   "start": 26.14,
+   "end": 26.36
+  },
+  {
+   "word": "şunu",
+   "start": 26.36,
+   "end": 26.56
+  },
+  {
+   "word": "dedi:",
+   "start": 26.56,
+   "end": 26.96
+  },
+  {
+   "word": "\"Ama",
+   "start": 27.7,
+   "end": 27.9
+  },
+  {
+   "word": "limon",
+   "start": 27.9,
+   "end": 28.3
+  },
+  {
+   "word": "suyu",
+   "start": 28.3,
+   "end": 28.54
+  },
+  {
+   "word": "sürmüştüm!\"",
+   "start": 28.54,
+   "end": 29.18
+  },
+  {
+   "word": "Bu",
+   "start": 29.68,
+   "end": 29.8
+  },
+  {
+   "word": "olayı",
+   "start": 29.8,
+   "end": 30.08
+  },
+  {
+   "word": "okuyan",
+   "start": 30.08,
+   "end": 30.46
+  },
+  {
+   "word": "Cornell",
+   "start": 30.46,
+   "end": 30.84
+  },
+  {
+   "word": "psikologları",
+   "start": 30.84,
+   "end": 31.54
+  },
+  {
+   "word": "Dunning",
+   "start": 31.54,
+   "end": 31.94
+  },
+  {
+   "word": "ve",
+   "start": 31.94,
+   "end": 32.08
+  },
+  {
+   "word": "Kruger,",
+   "start": 32.08,
+   "end": 32.48
+  },
+  {
+   "word": "yüzlerce",
+   "start": 32.48,
+   "end": 33.36
+  },
+  {
+   "word": "öğrenciye",
+   "start": 33.36,
+   "end": 33.88
+  },
+  {
+   "word": "mantık",
+   "start": 33.88,
+   "end": 34.34
+  },
+  {
+   "word": "ve",
+   "start": 34.34,
+   "end": 34.5
+  },
+  {
+   "word": "dilbilgisi",
+   "start": 34.5,
+   "end": 35.04
+  },
+  {
+   "word": "testi",
+   "start": 35.04,
+   "end": 35.42
+  },
+  {
+   "word": "yaptı.",
+   "start": 35.42,
+   "end": 35.82
+  },
+  {
+   "word": "En",
+   "start": 36.06,
+   "end": 36.26
+  },
+  {
+   "word": "kötü",
+   "start": 36.26,
+   "end": 36.52
+  },
+  {
+   "word": "%25,",
+   "start": 36.52,
+   "end": 37.52
+  },
+  {
+   "word": "gerçekte",
+   "start": 37.52,
+   "end": 38.12
+  },
+  {
+   "word": "%12'de",
+   "start": 38.12,
+   "end": 38.92
+  },
+  {
+   "word": "kalıp",
+   "start": 38.92,
+   "end": 39.2
+  },
+  {
+   "word": "kendini",
+   "start": 39.2,
+   "end": 39.64
+  },
+  {
+   "word": "%62'de",
+   "start": 39.64,
+   "end": 40.64
+  },
+  {
+   "word": "sandı.",
+   "start": 40.64,
+   "end": 41.06
+  },
+  {
+   "word": "Çünkü",
+   "start": 41.36,
+   "end": 41.54
+  },
+  {
+   "word": "az",
+   "start": 41.54,
+   "end": 41.9
+  },
+  {
+   "word": "bilgi,",
+   "start": 41.9,
+   "end": 42.4
+  },
+  {
+   "word": "kendi",
+   "start": 42.4,
+   "end": 42.84
+  },
+  {
+   "word": "hatanı",
+   "start": 42.84,
+   "end": 43.26
+  },
+  {
+   "word": "görecek",
+   "start": 43.26,
+   "end": 43.68
+  },
+  {
+   "word": "gözü",
+   "start": 43.68,
+   "end": 43.96
+  },
+  {
+   "word": "de",
+   "start": 44.02,
+   "end": 44.06
+  },
+  {
+   "word": "kör",
+   "start": 44.06,
+   "end": 44.28
+  },
+  {
+   "word": "eder.",
+   "start": 44.28,
+   "end": 44.72
+  },
+  {
+   "word": "Uzmanlarsa",
+   "start": 44.72,
+   "end": 45.54
+  },
+  {
+   "word": "konunun",
+   "start": 45.88,
+   "end": 46.2
+  },
+  {
+   "word": "derinliğini",
+   "start": 46.2,
+   "end": 46.72
+  },
+  {
+   "word": "bildiği",
+   "start": 46.72,
+   "end": 47.1
+  },
+  {
+   "word": "için",
+   "start": 47.1,
+   "end": 47.36
+  },
+  {
+   "word": "hep",
+   "start": 47.36,
+   "end": 47.68
+  },
+  {
+   "word": "temkinlidir.",
+   "start": 47.84,
+   "end": 48.58
+  },
+  {
+   "word": "Çevrenizde",
+   "start": 48.58,
+   "end": 49.26
+  },
+  {
+   "word": "böyle",
+   "start": 49.26,
+   "end": 49.5
+  },
+  {
+   "word": "biri",
+   "start": 49.5,
+   "end": 49.72
+  },
+  {
+   "word": "hemen",
+   "start": 49.86,
+   "end": 49.98
+  },
+  {
+   "word": "aklınıza",
+   "start": 49.98,
+   "end": 50.46
+  },
+  {
+   "word": "geldi",
+   "start": 50.46,
+   "end": 50.72
+  },
+  {
+   "word": "mi?",
+   "start": 50.72,
+   "end": 51.08
+  },
+  {
+   "word": "Peki",
+   "start": 51.08,
+   "end": 51.48
+  },
+  {
+   "word": "siz",
+   "start": 51.48,
+   "end": 51.74
+  },
+  {
+   "word": "hâlâ",
+   "start": 51.84,
+   "end": 52.14
+  },
+  {
+   "word": "şaşırmıyor",
+   "start": 52.14,
+   "end": 52.68
+  },
+  {
+   "word": "musunuz;",
+   "start": 52.68,
+   "end": 53.24
+  }
+ ],
+ "duration": 53.394
+}

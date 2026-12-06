@@ -1,0 +1,276 @@
+{
+  "version": "1.0.0",
+  "description": "Bakın, mesele... kanalı için 30 benzersiz mekan havuzu (en az 25 mekan kuralı). Her mekan aydınlık, 360° tam kapalı ve telif-güvenli tasarlanmıştır.",
+  "items": [
+    {
+      "id": "loc_mahalle_kafesi",
+      "ad": "Mahalle Kafesi",
+      "kategori": "sosyal_ic_mekan",
+      "tanim": "Sıcak ahşap masalı, vitrin camından gün ışığı alan, arka tezgahında porselen fincanlar dizili samimi mahalle kafesi.",
+      "ic_mekan": true,
+      "isik_tipi": "gun_isigi_ve_sarkit_lamba",
+      "etiketler": ["kafe", "sohbet", "gunluk_hayat"]
+    },
+    {
+      "id": "loc_universite_amfisi",
+      "ad": "Üniversite Amfisi",
+      "kategori": "egitim",
+      "tanim": "Basamaklı ahşap sıraları, geniş yeşil yazı tahtası ve yüksek pencerelerinden dolan sabah ışığıyla klasik üniversite amfisi.",
+      "ic_mekan": true,
+      "isik_tipi": "pencere_ve_tavan_armaturu",
+      "etiketler": ["okul", "deney", "ders"]
+    },
+    {
+      "id": "loc_acik_ofis",
+      "ad": "Açık Ofis Katı",
+      "kategori": "calisma",
+      "tanim": "Bölme panelli çalışma masaları, mantar pano, saksı bitkileri ve geniş cam cepheli aydınlık açık ofis.",
+      "ic_mekan": true,
+      "isik_tipi": "ofis_panelleri_ve_cam_cephe",
+      "etiketler": ["ofis", "is_hayati", "toplanti"]
+    },
+    {
+      "id": "loc_aksamustu_sokak",
+      "ad": "Akşamüstü Şehir Sokağı",
+      "kategori": "dis_mekan",
+      "tanim": "Arnavut kaldırımlı yaya yolu, pastel cepheli apartmanlar, dükkan tenteleri ve sıcak sokak lambalarıyla canlı cadde.",
+      "ic_mekan": false,
+      "isik_tipi": "altin_saat_gunesi_ve_sokak_lambasi",
+      "etiketler": ["sokak", "sehir", "kalabalik"]
+    },
+    {
+      "id": "loc_ev_salonu",
+      "ad": "Aydınlık Ev Salonu",
+      "kategori": "ev_ici",
+      "tanim": "Kitaplıklı, desenli kilimli, rahat kanepeli ve tül perdeli büyük pencereli sıcak ev oturma odası.",
+      "ic_mekan": true,
+      "isik_tipi": "pencere_isigi_ve_abajur",
+      "etiketler": ["ev", "aile", "iliski"]
+    },
+    {
+      "id": "loc_ev_mutfagi",
+      "ad": "Sabah Mutfağı",
+      "kategori": "ev_ici",
+      "tanim": "Kare fayanslı duvarı, açık rafları, ahşap kahvaltı masası ve pencereden süzülen sabah güneşiyle ev mutfağı.",
+      "ic_mekan": true,
+      "isik_tipi": "sabah_gunesi_ve_tezgah_isigi",
+      "etiketler": ["ev", "mutfak", "sabah"]
+    },
+    {
+      "id": "loc_sehir_parki",
+      "ad": "Şehir Parkı Bankı",
+      "kategori": "dis_mekan",
+      "tanim": "Çınar ağaçları altında taş yürüyüş yolu, ferforje park bankları ve arka planda gölet siluetli açık park.",
+      "ic_mekan": false,
+      "isik_tipi": "acik_hava_gun_isigi",
+      "etiketler": ["park", "doga", "dinlenme"]
+    },
+    {
+      "id": "loc_belediye_otobusu",
+      "ad": "Şehir İçi Otobüs",
+      "kategori": "ulasim",
+      "tanim": "Mavi-gri yolcu koltukları, sarı tutamak barları ve yan camlardan akan şehir manzaralı otobüs içi.",
+      "ic_mekan": true,
+      "isik_tipi": "tavan_serit_led_ve_yan_cam",
+      "etiketler": ["otobus", "ulasim", "yolculuk"]
+    },
+    {
+      "id": "loc_hastane_bekleme",
+      "ad": "Hastane Bekleme Salonu",
+      "kategori": "kamusal_ic_mekan",
+      "tanim": "Sıralı mavi bekleme koltukları, sıra numarası ekranı, danışma bankosu ve ferah koridor ışıklarıyla klinik bekleme alanı.",
+      "ic_mekan": true,
+      "isik_tipi": "yumusak_tavan_paneli",
+      "etiketler": ["hastane", "bekleme", "saglik"]
+    },
+    {
+      "id": "loc_stadyum_tribunu",
+      "ad": "Stadyum Tribünü",
+      "kategori": "dis_mekan",
+      "tanim": "Renkli basamaklı tribün koltukları, yeşil saha çizgileri ve yüksek projektör direkleriyle açık hava stadyumu.",
+      "ic_mekan": false,
+      "isik_tipi": "stadyum_projektori_ve_gokyuzu",
+      "etiketler": ["stadyum", "kalabalik", "rekabet"]
+    },
+    {
+      "id": "loc_sinema_salonu",
+      "ad": "Sinema Salonu",
+      "kategori": "kultur_eglence",
+      "tanim": "Kademeli bordo kadife koltuklar, duvar aplikleri ve geniş perdeden yansıyan yumuşak ışıkla sinema salonu.",
+      "ic_mekan": true,
+      "isik_tipi": "perde_yansimasi_ve_duvar_apligi",
+      "etiketler": ["sinema", "izleyici", "odak"]
+    },
+    {
+      "id": "loc_halk_kutuphanesi",
+      "ad": "Sessiz Kütüphane Salonu",
+      "kategori": "egitim",
+      "tanim": "Uzun meşe okuma masaları, yeşil camlı masa lambaları ve tavana uzanan ahşap kitap raflarıyla kütüphane.",
+      "ic_mekan": true,
+      "isik_tipi": "yesil_abajur_ve_tepe_pencere",
+      "etiketler": ["kutuphane", "okuma", "arastirma"]
+    },
+    {
+      "id": "loc_metro_peronu",
+      "ad": "Metro Peronu",
+      "kategori": "ulasim",
+      "tanim": "Sarı güvenlik şeritli taş zemin, kemerli duvar panelleri ve aydınlık peron ışıklarıyla yeraltı metro istasyonu.",
+      "ic_mekan": true,
+      "isik_tipi": "lineer_istasyon_isigi",
+      "etiketler": ["metro", "sehir", "kalabalik"]
+    },
+    {
+      "id": "loc_supermarket_koridoru",
+      "ad": "Süpermarket Koridoru",
+      "kategori": "ticaret",
+      "tanim": "Renkli ama markasız kutularla dolu düzenli raflar, fiyat etiketleri ve parlak tavan ışıklarıyla market reyonu.",
+      "ic_mekan": true,
+      "isik_tipi": "parlak_magaza_armaturu",
+      "etiketler": ["market", "tuketim", "karar"]
+    },
+    {
+      "id": "loc_spor_salonu",
+      "ad": "Spor Salonu",
+      "kategori": "spor",
+      "tanim": "Kauçuk zemin, duvar boyu ayna, ağırlık istasyonları ve geniş pencereden ışık alan temiz spor salonu.",
+      "ic_mekan": true,
+      "isik_tipi": "gun_isigi_ve_tavan_spotu",
+      "etiketler": ["spor", "aliskanlik", "irade"]
+    },
+    {
+      "id": "loc_bagimsiz_kitapci",
+      "ad": "Bağımsız Kitapçı",
+      "kategori": "kultur_eglence",
+      "tanim": "Tavan arası ahşap raflar, merdiven basamaklı sergileme masaları ve sıcak sarı sarkıt lambalarıyla kitap dükkanı.",
+      "ic_mekan": true,
+      "isik_tipi": "sicak_sarkit_ve_vitrin",
+      "etiketler": ["kitapci", "kultur", "secim"]
+    },
+    {
+      "id": "loc_havalimani_kapisi",
+      "ad": "Havalimanı Biniş Kapısı",
+      "kategori": "ulasim",
+      "tanim": "Yüksek cam cepheden pist manzaralı, sıra koltuklu ve dijital uçuş panolu modern havalimanı bekleme alanı.",
+      "ic_mekan": true,
+      "isik_tipi": "genis_cam_cephe_ve_tavan_isigi",
+      "etiketler": ["havalimani", "seyahat", "bekleme"]
+    },
+    {
+      "id": "loc_apartman_asansoru",
+      "ad": "Kabin Asansör İçi",
+      "kategori": "kamusal_ic_mekan",
+      "tanim": "Paslanmaz çerçeveli ayna duvar, ışıklı kat düğmeleri ve sıcak ahşap panelli geniş asansör kabini.",
+      "ic_mekan": true,
+      "isik_tipi": "tavan_diffuser_isigi",
+      "etiketler": ["asansor", "sosyal_mesafe", "garipseme"]
+    },
+    {
+      "id": "loc_psikoloji_laboratuvari",
+      "ad": "Psikoloji Deney Odası",
+      "kategori": "bilim",
+      "tanim": "Gözlem camlı duvar, iki sandalye ve sade deney masası bulunan nötr ama aydınlık üniversite laboratuvarı.",
+      "ic_mekan": true,
+      "isik_tipi": "laboratuvar_tavan_isigi",
+      "etiketler": ["deney", "laboratuvar", "bilim"]
+    },
+    {
+      "id": "loc_sanat_galerisi",
+      "ad": "Sanat Galerisi Salonu",
+      "kategori": "kultur_eglence",
+      "tanim": "Yüksek tavanlı açık krem duvarlar, çerçeveli soyut tablolar ve ortada kadife puf bulunan sergi salonu.",
+      "ic_mekan": true,
+      "isik_tipi": "ray_spot_ve_tepe_isigi",
+      "etiketler": ["galeri", "algi", "deger"]
+    },
+    {
+      "id": "loc_vapur_guvertesi",
+      "ad": "Şehir Vapuru Güvertesi",
+      "kategori": "dis_mekan",
+      "tanim": "Ahşap oturma sıraları, beyaz can simitleri ve arkada martılı deniz ufkuyla güneşli vapur dış güvertesi.",
+      "ic_mekan": false,
+      "isik_tipi": "acik_deniz_gunesi",
+      "etiketler": ["vapur", "deniz", "istanbul"]
+    },
+    {
+      "id": "loc_mahalle_berberi",
+      "ad": "Aydınlık Kuaför / Berber",
+      "kategori": "ticaret",
+      "tanim": "Büyük çerçeveli aynalar, klasik hidrolik koltuklar ve damalı zeminiyle nostaljik mahalle kuaförü.",
+      "ic_mekan": true,
+      "isik_tipi": "ayna_cevre_isigi_ve_vitrin",
+      "etiketler": ["berber", "ayna", "gorunus"]
+    },
+    {
+      "id": "loc_restoran_masasi",
+      "ad": "Sıcak Restoran Salonu",
+      "kategori": "sosyal_ic_mekan",
+      "tanim": "Beyaz örtülü masalar, masa üstü küçük mum feneri ve kemerli tuğla duvarıyla akşam restoranı.",
+      "ic_mekan": true,
+      "isik_tipi": "masa_feneri_ve_duvar_apligi",
+      "etiketler": ["restoran", "bulusma", "iliski"]
+    },
+    {
+      "id": "loc_apartman_balkonu",
+      "ad": "Apartman Balkonu",
+      "kategori": "dis_mekan",
+      "tanim": "Çiçek saksıları, iki katlanır sandalye, küçük sehpa ve karşı binaların manzarasıyla güneşli balkon.",
+      "ic_mekan": false,
+      "isik_tipi": "ogleden_sonra_gunesi",
+      "etiketler": ["balkon", "ev", "dusunce"]
+    },
+    {
+      "id": "loc_toplanti_odasi",
+      "ad": "Cam Bölmeli Toplantı Odası",
+      "kategori": "calisma",
+      "tanim": "Oval konferans masası, beyaz sunum tahtası ve şeffaf cam bölmesiyle kurumsal toplantı odası.",
+      "ic_mekan": true,
+      "isik_tipi": "lineer_tavan_ve_gun_isigi",
+      "etiketler": ["toplanti", "grup_karari", "ikna"]
+    },
+    {
+      "id": "loc_etkinlik_sahnesi",
+      "ad": "Küçük Konferans Sahnesi",
+      "kategori": "kultur_eglence",
+      "tanim": "Ahşap kürsü, mavi fon perdesi ve üstten vuran yumuşak sahne ışıklarıyla konuşma salonu.",
+      "ic_mekan": true,
+      "isik_tipi": "sahne_spotlari_ve_dolgu",
+      "etiketler": ["sahne", "sunum", "topluluk"]
+    },
+    {
+      "id": "loc_mahalle_eczanesi",
+      "ad": "Aydınlık Eczane",
+      "kategori": "ticaret",
+      "tanim": "Beyaz ve açık yeşil düzenli dolaplar, cam banko ve danışma köşesiyle ferah eczane içi.",
+      "ic_mekan": true,
+      "isik_tipi": "temiz_gun_isigi_led",
+      "etiketler": ["eczane", "saglik", "danisma"]
+    },
+    {
+      "id": "loc_tren_kompartimani",
+      "ad": "Şehirlerarası Tren Vagonu",
+      "kategori": "ulasim",
+      "tanim": "Karşılıklı kadife koltuklar, pencere kenarı küçük masa ve kırsal manzaranın aktığı tren vagonu.",
+      "ic_mekan": true,
+      "isik_tipi": "pencere_gunesi_ve_okuma_lambasi",
+      "etiketler": ["tren", "yolculuk", "sohbet"]
+    },
+    {
+      "id": "loc_tasarim_atolyesi",
+      "ad": "Tasarım ve Çizim Atölyesi",
+      "kategori": "calisma",
+      "tanim": "Eğimli çizim masaları, renk kartelaları, duvar askılı araçlar ve çatı penceresiyle yaratıcı atölye.",
+      "ic_mekan": true,
+      "isik_tipi": "cati_penceresi_ve_calisma_lambasi",
+      "etiketler": ["atolye", "uretim", "emek"]
+    },
+    {
+      "id": "loc_banka_bekleme_salonu",
+      "ad": "Resmî İşlem ve Banka Salonu",
+      "kategori": "kamusal_ic_mekan",
+      "tanim": "Numaratörlü gişeler, açık taş zemin, cam seperatörler ve düzenli bekleme sıralarıyla işlem salonu.",
+      "ic_mekan": true,
+      "isik_tipi": "mimari_tavan_isigi",
+      "etiketler": ["banka", "kuyruk", "karar"]
+    }
+  ]
+}

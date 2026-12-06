@@ -1,0 +1,590 @@
+{
+ "words": [
+  {
+   "word": "1518'de",
+   "start": 0.0,
+   "end": 1.1
+  },
+  {
+   "word": "yüzlerce",
+   "start": 1.1,
+   "end": 1.68
+  },
+  {
+   "word": "insan,",
+   "start": 1.68,
+   "end": 2.0
+  },
+  {
+   "word": "ortada",
+   "start": 2.0,
+   "end": 2.6
+  },
+  {
+   "word": "müzik",
+   "start": 2.6,
+   "end": 2.92
+  },
+  {
+   "word": "bile",
+   "start": 2.92,
+   "end": 3.12
+  },
+  {
+   "word": "yokken",
+   "start": 3.12,
+   "end": 3.46
+  },
+  {
+   "word": "duramadan",
+   "start": 3.46,
+   "end": 4.04
+  },
+  {
+   "word": "haftalarca",
+   "start": 4.04,
+   "end": 4.74
+  },
+  {
+   "word": "dans",
+   "start": 4.74,
+   "end": 4.94
+  },
+  {
+   "word": "etti.",
+   "start": 4.94,
+   "end": 5.32
+  },
+  {
+   "word": "Temmuz",
+   "start": 5.46,
+   "end": 5.74
+  },
+  {
+   "word": "ayında",
+   "start": 5.74,
+   "end": 6.04
+  },
+  {
+   "word": "Strazburg'da",
+   "start": 6.04,
+   "end": 6.74
+  },
+  {
+   "word": "bir",
+   "start": 6.74,
+   "end": 6.84
+  },
+  {
+   "word": "kadın",
+   "start": 6.84,
+   "end": 7.06
+  },
+  {
+   "word": "sokağa",
+   "start": 7.06,
+   "end": 7.44
+  },
+  {
+   "word": "çıktı",
+   "start": 7.44,
+   "end": 7.68
+  },
+  {
+   "word": "ve",
+   "start": 7.68,
+   "end": 8.02
+  },
+  {
+   "word": "sessizce",
+   "start": 8.02,
+   "end": 8.66
+  },
+  {
+   "word": "dans",
+   "start": 8.66,
+   "end": 8.86
+  },
+  {
+   "word": "etmeye",
+   "start": 8.86,
+   "end": 9.14
+  },
+  {
+   "word": "başladı.",
+   "start": 9.14,
+   "end": 9.64
+  },
+  {
+   "word": "Gülümsemiyordu.",
+   "start": 9.72,
+   "end": 10.68
+  },
+  {
+   "word": "Sadece",
+   "start": 10.68,
+   "end": 11.16
+  },
+  {
+   "word": "bitkin",
+   "start": 11.16,
+   "end": 11.58
+  },
+  {
+   "word": "düşene",
+   "start": 11.58,
+   "end": 11.9
+  },
+  {
+   "word": "kadar",
+   "start": 11.9,
+   "end": 12.14
+  },
+  {
+   "word": "hareket",
+   "start": 12.14,
+   "end": 12.52
+  },
+  {
+   "word": "ediyordu.",
+   "start": 12.52,
+   "end": 13.02
+  },
+  {
+   "word": "Bir",
+   "start": 13.12,
+   "end": 13.22
+  },
+  {
+   "word": "hafta",
+   "start": 13.22,
+   "end": 13.56
+  },
+  {
+   "word": "içinde",
+   "start": 13.56,
+   "end": 13.8
+  },
+  {
+   "word": "onlarca",
+   "start": 13.8,
+   "end": 14.4
+  },
+  {
+   "word": "kişi",
+   "start": 14.4,
+   "end": 14.62
+  },
+  {
+   "word": "ona",
+   "start": 14.62,
+   "end": 14.76
+  },
+  {
+   "word": "katıldı,",
+   "start": 14.76,
+   "end": 15.26
+  },
+  {
+   "word": "ardından",
+   "start": 15.26,
+   "end": 15.74
+  },
+  {
+   "word": "kalabalık",
+   "start": 15.74,
+   "end": 16.26
+  },
+  {
+   "word": "yüzleri",
+   "start": 16.26,
+   "end": 16.62
+  },
+  {
+   "word": "buldu.",
+   "start": 16.62,
+   "end": 16.98
+  },
+  {
+   "word": "Peki",
+   "start": 17.08,
+   "end": 17.32
+  },
+  {
+   "word": "şehir",
+   "start": 17.32,
+   "end": 17.82
+  },
+  {
+   "word": "yönetimi",
+   "start": 17.82,
+   "end": 18.14
+  },
+  {
+   "word": "ne",
+   "start": 18.14,
+   "end": 18.26
+  },
+  {
+   "word": "yaptı?",
+   "start": 18.26,
+   "end": 18.72
+  },
+  {
+   "word": "\"Dans",
+   "start": 18.8,
+   "end": 19.02
+  },
+  {
+   "word": "ederek",
+   "start": 19.02,
+   "end": 19.3
+  },
+  {
+   "word": "atlatırlar\"",
+   "start": 19.3,
+   "end": 19.88
+  },
+  {
+   "word": "deyip",
+   "start": 19.88,
+   "end": 20.28
+  },
+  {
+   "word": "meydana",
+   "start": 20.28,
+   "end": 20.7
+  },
+  {
+   "word": "sahne",
+   "start": 20.7,
+   "end": 21.0
+  },
+  {
+   "word": "kurdular,",
+   "start": 21.0,
+   "end": 21.66
+  },
+  {
+   "word": "müzisyen",
+   "start": 21.66,
+   "end": 22.06
+  },
+  {
+   "word": "bile",
+   "start": 22.06,
+   "end": 22.2
+  },
+  {
+   "word": "tuttular.",
+   "start": 22.2,
+   "end": 22.8
+  },
+  {
+   "word": "Sonuç",
+   "start": 23.42,
+   "end": 23.8
+  },
+  {
+   "word": "felaket",
+   "start": 23.8,
+   "end": 24.32
+  },
+  {
+   "word": "oldu.",
+   "start": 24.32,
+   "end": 24.76
+  },
+  {
+   "word": "Kalabalık",
+   "start": 24.8,
+   "end": 25.18
+  },
+  {
+   "word": "büyüdü,",
+   "start": 25.18,
+   "end": 25.7
+  },
+  {
+   "word": "pek",
+   "start": 25.7,
+   "end": 25.92
+  },
+  {
+   "word": "çok",
+   "start": 25.92,
+   "end": 26.02
+  },
+  {
+   "word": "kişi",
+   "start": 26.02,
+   "end": 26.28
+  },
+  {
+   "word": "bitkinlikten",
+   "start": 26.28,
+   "end": 26.86
+  },
+  {
+   "word": "yere",
+   "start": 26.86,
+   "end": 27.08
+  },
+  {
+   "word": "yığıldı.",
+   "start": 27.08,
+   "end": 27.56
+  },
+  {
+   "word": "Peki",
+   "start": 27.66,
+   "end": 27.86
+  },
+  {
+   "word": "bu",
+   "start": 27.86,
+   "end": 28.2
+  },
+  {
+   "word": "bir",
+   "start": 28.2,
+   "end": 28.4
+  },
+  {
+   "word": "lanet",
+   "start": 28.4,
+   "end": 28.84
+  },
+  {
+   "word": "ya",
+   "start": 28.84,
+   "end": 28.98
+  },
+  {
+   "word": "da",
+   "start": 28.98,
+   "end": 29.12
+  },
+  {
+   "word": "zehirli",
+   "start": 29.12,
+   "end": 29.58
+  },
+  {
+   "word": "ekmek",
+   "start": 29.58,
+   "end": 29.84
+  },
+  {
+   "word": "miydi?",
+   "start": 29.84,
+   "end": 30.2
+  },
+  {
+   "word": "Modern",
+   "start": 30.36,
+   "end": 30.62
+  },
+  {
+   "word": "tıp",
+   "start": 30.62,
+   "end": 30.82
+  },
+  {
+   "word": "tarihçileri",
+   "start": 30.82,
+   "end": 31.4
+  },
+  {
+   "word": "buna",
+   "start": 31.4,
+   "end": 31.76
+  },
+  {
+   "word": "\"kitlesel",
+   "start": 31.76,
+   "end": 32.42
+  },
+  {
+   "word": "psikojenik",
+   "start": 32.42,
+   "end": 32.96
+  },
+  {
+   "word": "hastalık\"",
+   "start": 32.96,
+   "end": 33.34
+  },
+  {
+   "word": "diyor.",
+   "start": 33.34,
+   "end": 33.7
+  },
+  {
+   "word": "Şehir",
+   "start": 33.84,
+   "end": 34.12
+  },
+  {
+   "word": "yıllardır",
+   "start": 34.12,
+   "end": 34.68
+  },
+  {
+   "word": "kıtlık,",
+   "start": 34.68,
+   "end": 35.28
+  },
+  {
+   "word": "yoksulluk",
+   "start": 35.28,
+   "end": 35.8
+  },
+  {
+   "word": "ve",
+   "start": 35.8,
+   "end": 35.94
+  },
+  {
+   "word": "salgınların",
+   "start": 35.94,
+   "end": 36.48
+  },
+  {
+   "word": "yarattığı",
+   "start": 36.48,
+   "end": 36.94
+  },
+  {
+   "word": "ağır",
+   "start": 36.94,
+   "end": 37.3
+  },
+  {
+   "word": "stres",
+   "start": 37.3,
+   "end": 37.6
+  },
+  {
+   "word": "altındaydı.",
+   "start": 37.6,
+   "end": 38.26
+  },
+  {
+   "word": "Beyin",
+   "start": 38.36,
+   "end": 38.64
+  },
+  {
+   "word": "aşırı",
+   "start": 38.64,
+   "end": 38.98
+  },
+  {
+   "word": "baskı",
+   "start": 38.98,
+   "end": 39.28
+  },
+  {
+   "word": "altında",
+   "start": 39.28,
+   "end": 39.58
+  },
+  {
+   "word": "kaldığında,",
+   "start": 39.58,
+   "end": 40.38
+  },
+  {
+   "word": "korkuyu",
+   "start": 40.38,
+   "end": 40.76
+  },
+  {
+   "word": "ve",
+   "start": 40.76,
+   "end": 40.9
+  },
+  {
+   "word": "grup",
+   "start": 40.9,
+   "end": 41.16
+  },
+  {
+   "word": "davranışını",
+   "start": 41.16,
+   "end": 41.76
+  },
+  {
+   "word": "istemsizce",
+   "start": 41.76,
+   "end": 42.46
+  },
+  {
+   "word": "kopyalayabiliyor.",
+   "start": 42.46,
+   "end": 43.32
+  },
+  {
+   "word": "Sence",
+   "start": 43.44,
+   "end": 43.76
+  },
+  {
+   "word": "o",
+   "start": 43.76,
+   "end": 43.96
+  },
+  {
+   "word": "meydanda",
+   "start": 43.96,
+   "end": 44.34
+  },
+  {
+   "word": "olsan,",
+   "start": 44.34,
+   "end": 44.72
+  },
+  {
+   "word": "sen",
+   "start": 44.72,
+   "end": 45.04
+  },
+  {
+   "word": "durabilir",
+   "start": 45.04,
+   "end": 45.4
+  },
+  {
+   "word": "miydin?",
+   "start": 45.4,
+   "end": 45.76
+  },
+  {
+   "word": "İşte",
+   "start": 45.9,
+   "end": 46.1
+  },
+  {
+   "word": "tam",
+   "start": 46.1,
+   "end": 46.42
+  },
+  {
+   "word": "da",
+   "start": 46.42,
+   "end": 46.56
+  },
+  {
+   "word": "bu",
+   "start": 46.56,
+   "end": 46.68
+  },
+  {
+   "word": "yüzden...",
+   "start": 46.68,
+   "end": 47.12
+  }
+ ],
+ "duration": 47.282
+}

@@ -1,0 +1,605 @@
+{
+ "words": [
+  {
+   "word": "Koskaca",
+   "start": 0.0,
+   "end": 0.6
+  },
+  {
+   "word": "ülkede",
+   "start": 0.6,
+   "end": 0.98
+  },
+  {
+   "word": "tuvalet",
+   "start": 0.98,
+   "end": 1.42
+  },
+  {
+   "word": "kâğıdı",
+   "start": 1.42,
+   "end": 1.74
+  },
+  {
+   "word": "bitti,",
+   "start": 1.74,
+   "end": 2.12
+  },
+  {
+   "word": "gerçekten!",
+   "start": 2.12,
+   "end": 2.92
+  },
+  {
+   "word": "Hem",
+   "start": 3.14,
+   "end": 3.3
+  },
+  {
+   "word": "de",
+   "start": 3.3,
+   "end": 3.44
+  },
+  {
+   "word": "sebebi",
+   "start": 3.44,
+   "end": 3.86
+  },
+  {
+   "word": "yalnızca",
+   "start": 3.86,
+   "end": 4.4
+  },
+  {
+   "word": "bir",
+   "start": 4.4,
+   "end": 4.5
+  },
+  {
+   "word": "şaka.",
+   "start": 4.5,
+   "end": 5.14
+  },
+  {
+   "word": "1973'te",
+   "start": 5.5,
+   "end": 6.68
+  },
+  {
+   "word": "Amerika'da",
+   "start": 6.68,
+   "end": 7.4
+  },
+  {
+   "word": "ünlü",
+   "start": 7.4,
+   "end": 7.72
+  },
+  {
+   "word": "bir",
+   "start": 7.72,
+   "end": 7.84
+  },
+  {
+   "word": "televizyon",
+   "start": 7.84,
+   "end": 8.36
+  },
+  {
+   "word": "sunucusu",
+   "start": 8.36,
+   "end": 8.94
+  },
+  {
+   "word": "canlı",
+   "start": 8.94,
+   "end": 9.4
+  },
+  {
+   "word": "yayında",
+   "start": 9.4,
+   "end": 9.78
+  },
+  {
+   "word": "şaka",
+   "start": 9.78,
+   "end": 10.42
+  },
+  {
+   "word": "yollu",
+   "start": 10.42,
+   "end": 10.78
+  },
+  {
+   "word": "\"Ülkede",
+   "start": 11.04,
+   "end": 11.5
+  },
+  {
+   "word": "tuvalet",
+   "start": 11.5,
+   "end": 11.94
+  },
+  {
+   "word": "kâğıdı",
+   "start": 11.94,
+   "end": 12.22
+  },
+  {
+   "word": "kıtlığı",
+   "start": 12.22,
+   "end": 12.6
+  },
+  {
+   "word": "var!\"",
+   "start": 12.6,
+   "end": 13.0
+  },
+  {
+   "word": "dedi.",
+   "start": 13.0,
+   "end": 13.4
+  },
+  {
+   "word": "Aslında",
+   "start": 13.76,
+   "end": 14.12
+  },
+  {
+   "word": "ortada",
+   "start": 14.12,
+   "end": 14.52
+  },
+  {
+   "word": "hiçbir",
+   "start": 14.52,
+   "end": 14.86
+  },
+  {
+   "word": "kıtlık",
+   "start": 14.86,
+   "end": 15.28
+  },
+  {
+   "word": "yoktu;",
+   "start": 15.28,
+   "end": 15.84
+  },
+  {
+   "word": "fabrikalar",
+   "start": 16.02,
+   "end": 16.48
+  },
+  {
+   "word": "tıkır",
+   "start": 16.48,
+   "end": 16.88
+  },
+  {
+   "word": "tıkır",
+   "start": 16.88,
+   "end": 17.14
+  },
+  {
+   "word": "çalışıyordu.",
+   "start": 17.14,
+   "end": 17.9
+  },
+  {
+   "word": "Ama",
+   "start": 18.2,
+   "end": 18.36
+  },
+  {
+   "word": "izleyiciler",
+   "start": 18.36,
+   "end": 19.0
+  },
+  {
+   "word": "şakayı",
+   "start": 19.0,
+   "end": 19.4
+  },
+  {
+   "word": "ciddiye",
+   "start": 19.4,
+   "end": 19.84
+  },
+  {
+   "word": "aldı.",
+   "start": 19.84,
+   "end": 20.3
+  },
+  {
+   "word": "Ertesi",
+   "start": 20.5,
+   "end": 20.9
+  },
+  {
+   "word": "sabah",
+   "start": 20.9,
+   "end": 21.2
+  },
+  {
+   "word": "milyonlarca",
+   "start": 21.2,
+   "end": 21.98
+  },
+  {
+   "word": "insan",
+   "start": 21.98,
+   "end": 22.32
+  },
+  {
+   "word": "panikle",
+   "start": 22.32,
+   "end": 22.8
+  },
+  {
+   "word": "marketlere",
+   "start": 22.8,
+   "end": 23.36
+  },
+  {
+   "word": "koştu,",
+   "start": 23.36,
+   "end": 23.88
+  },
+  {
+   "word": "rafları",
+   "start": 24.0,
+   "end": 24.38
+  },
+  {
+   "word": "silip",
+   "start": 24.38,
+   "end": 24.72
+  },
+  {
+   "word": "süpürdü.",
+   "start": 24.72,
+   "end": 25.2
+  },
+  {
+   "word": "Ve",
+   "start": 25.2,
+   "end": 25.62
+  },
+  {
+   "word": "var",
+   "start": 25.62,
+   "end": 25.92
+  },
+  {
+   "word": "olmayan",
+   "start": 25.92,
+   "end": 26.32
+  },
+  {
+   "word": "kıtlık,",
+   "start": 26.32,
+   "end": 26.7
+  },
+  {
+   "word": "saatler",
+   "start": 26.7,
+   "end": 27.38
+  },
+  {
+   "word": "içinde",
+   "start": 27.38,
+   "end": 27.66
+  },
+  {
+   "word": "gerçeğe",
+   "start": 27.66,
+   "end": 28.22
+  },
+  {
+   "word": "dönüştü!",
+   "start": 28.22,
+   "end": 28.78
+  },
+  {
+   "word": "Bakın,",
+   "start": 29.1,
+   "end": 29.38
+  },
+  {
+   "word": "mesele",
+   "start": 29.38,
+   "end": 29.86
+  },
+  {
+   "word": "sadece",
+   "start": 29.86,
+   "end": 30.28
+  },
+  {
+   "word": "boşalan",
+   "start": 30.28,
+   "end": 30.76
+  },
+  {
+   "word": "raflar",
+   "start": 30.76,
+   "end": 31.16
+  },
+  {
+   "word": "değil;",
+   "start": 31.16,
+   "end": 31.82
+  },
+  {
+   "word": "psikolojide",
+   "start": 31.82,
+   "end": 32.4
+  },
+  {
+   "word": "buna",
+   "start": 32.4,
+   "end": 32.68
+  },
+  {
+   "word": "\"kendini",
+   "start": 32.68,
+   "end": 33.28
+  },
+  {
+   "word": "gerçekleştiren",
+   "start": 33.28,
+   "end": 34.12
+  },
+  {
+   "word": "kehanet\"",
+   "start": 34.12,
+   "end": 34.7
+  },
+  {
+   "word": "deniyor.",
+   "start": 34.7,
+   "end": 35.18
+  },
+  {
+   "word": "Bir",
+   "start": 35.44,
+   "end": 35.54
+  },
+  {
+   "word": "şeyden",
+   "start": 35.54,
+   "end": 35.88
+  },
+  {
+   "word": "aşırı",
+   "start": 35.88,
+   "end": 36.3
+  },
+  {
+   "word": "korkup",
+   "start": 36.3,
+   "end": 36.68
+  },
+  {
+   "word": "ona",
+   "start": 36.68,
+   "end": 36.92
+  },
+  {
+   "word": "göre",
+   "start": 36.92,
+   "end": 37.14
+  },
+  {
+   "word": "davrandığında,",
+   "start": 37.14,
+   "end": 37.92
+  },
+  {
+   "word": "korktuğun",
+   "start": 37.92,
+   "end": 38.7
+  },
+  {
+   "word": "sonucu",
+   "start": 38.7,
+   "end": 39.08
+  },
+  {
+   "word": "kendi",
+   "start": 39.08,
+   "end": 39.4
+  },
+  {
+   "word": "ellerinle",
+   "start": 39.4,
+   "end": 39.92
+  },
+  {
+   "word": "yaratırsın.",
+   "start": 39.92,
+   "end": 40.7
+  },
+  {
+   "word": "Tıpkı",
+   "start": 41.4,
+   "end": 41.86
+  },
+  {
+   "word": "terk",
+   "start": 41.86,
+   "end": 42.28
+  },
+  {
+   "word": "edilmekten",
+   "start": 42.28,
+   "end": 42.78
+  },
+  {
+   "word": "korkup",
+   "start": 42.78,
+   "end": 43.2
+  },
+  {
+   "word": "sürekli",
+   "start": 43.2,
+   "end": 43.68
+  },
+  {
+   "word": "şüphe",
+   "start": 43.68,
+   "end": 44.06
+  },
+  {
+   "word": "ve",
+   "start": 44.1,
+   "end": 44.2
+  },
+  {
+   "word": "baskı",
+   "start": 44.2,
+   "end": 44.58
+  },
+  {
+   "word": "kurarak",
+   "start": 44.58,
+   "end": 44.94
+  },
+  {
+   "word": "karşındakini",
+   "start": 44.94,
+   "end": 45.8
+  },
+  {
+   "word": "gerçekten",
+   "start": 45.94,
+   "end": 46.32
+  },
+  {
+   "word": "uzaklaştırmak",
+   "start": 46.32,
+   "end": 47.16
+  },
+  {
+   "word": "gibi.",
+   "start": 47.16,
+   "end": 47.6
+  },
+  {
+   "word": "Sen",
+   "start": 47.92,
+   "end": 48.08
+  },
+  {
+   "word": "de",
+   "start": 48.08,
+   "end": 48.22
+  },
+  {
+   "word": "hiç",
+   "start": 48.22,
+   "end": 48.58
+  },
+  {
+   "word": "korktuğun",
+   "start": 48.58,
+   "end": 49.08
+  },
+  {
+   "word": "bir",
+   "start": 49.08,
+   "end": 49.22
+  },
+  {
+   "word": "şeyi",
+   "start": 49.22,
+   "end": 49.38
+  },
+  {
+   "word": "kendi",
+   "start": 49.38,
+   "end": 49.76
+  },
+  {
+   "word": "elinle",
+   "start": 49.76,
+   "end": 50.1
+  },
+  {
+   "word": "büyüttün",
+   "start": 50.2,
+   "end": 50.58
+  },
+  {
+   "word": "mü?",
+   "start": 50.58,
+   "end": 50.92
+  },
+  {
+   "word": "Çünkü",
+   "start": 50.92,
+   "end": 51.3
+  },
+  {
+   "word": "zihnin",
+   "start": 51.3,
+   "end": 51.74
+  },
+  {
+   "word": "en",
+   "start": 51.98,
+   "end": 52.12
+  },
+  {
+   "word": "büyük",
+   "start": 52.12,
+   "end": 52.38
+  },
+  {
+   "word": "tuzağı",
+   "start": 52.38,
+   "end": 52.82
+  },
+  {
+   "word": "budur;",
+   "start": 52.82,
+   "end": 53.3
+  },
+  {
+   "word": "ve",
+   "start": 53.3,
+   "end": 53.6
+  },
+  {
+   "word": "işte",
+   "start": 53.6,
+   "end": 53.86
+  },
+  {
+   "word": "tam",
+   "start": 53.98,
+   "end": 54.24
+  },
+  {
+   "word": "da",
+   "start": 54.24,
+   "end": 54.38
+  },
+  {
+   "word": "bu",
+   "start": 54.38,
+   "end": 54.54
+  },
+  {
+   "word": "yüzden",
+   "start": 54.54,
+   "end": 54.92
+  },
+  {
+   "word": "1973'te...",
+   "start": 54.92,
+   "end": 56.4
+  }
+ ],
+ "duration": 56.607
+}

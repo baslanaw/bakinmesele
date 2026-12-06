@@ -1,0 +1,540 @@
+{
+ "words": [
+  {
+   "word": "İlişkide",
+   "start": 0.0,
+   "end": 0.56
+  },
+  {
+   "word": "seni",
+   "start": 0.56,
+   "end": 0.86
+  },
+  {
+   "word": "en",
+   "start": 0.86,
+   "end": 1.16
+  },
+  {
+   "word": "çok",
+   "start": 1.16,
+   "end": 1.38
+  },
+  {
+   "word": "suçladığı",
+   "start": 1.38,
+   "end": 1.94
+  },
+  {
+   "word": "şey,",
+   "start": 1.94,
+   "end": 2.38
+  },
+  {
+   "word": "çoğu",
+   "start": 2.38,
+   "end": 2.76
+  },
+  {
+   "word": "zaman",
+   "start": 2.76,
+   "end": 3.06
+  },
+  {
+   "word": "neden",
+   "start": 3.06,
+   "end": 3.46
+  },
+  {
+   "word": "kendi",
+   "start": 3.46,
+   "end": 3.9
+  },
+  {
+   "word": "gizlediği",
+   "start": 3.9,
+   "end": 4.36
+  },
+  {
+   "word": "şeydir?",
+   "start": 4.36,
+   "end": 4.9
+  },
+  {
+   "word": "Hiç",
+   "start": 5.14,
+   "end": 5.38
+  },
+  {
+   "word": "durduk",
+   "start": 5.38,
+   "end": 5.78
+  },
+  {
+   "word": "yere",
+   "start": 5.78,
+   "end": 5.98
+  },
+  {
+   "word": "sadakatsizlikle,",
+   "start": 5.98,
+   "end": 7.34
+  },
+  {
+   "word": "ilgisizlikle",
+   "start": 7.34,
+   "end": 8.26
+  },
+  {
+   "word": "ya",
+   "start": 8.26,
+   "end": 8.52
+  },
+  {
+   "word": "da",
+   "start": 8.52,
+   "end": 8.64
+  },
+  {
+   "word": "bencillikle",
+   "start": 8.64,
+   "end": 9.3
+  },
+  {
+   "word": "suçlandığın",
+   "start": 9.3,
+   "end": 9.92
+  },
+  {
+   "word": "oldu",
+   "start": 9.92,
+   "end": 10.14
+  },
+  {
+   "word": "mu?",
+   "start": 10.14,
+   "end": 10.42
+  },
+  {
+   "word": "\"Kesin",
+   "start": 10.6,
+   "end": 11.02
+  },
+  {
+   "word": "benden",
+   "start": 11.02,
+   "end": 11.32
+  },
+  {
+   "word": "bir",
+   "start": 11.32,
+   "end": 11.5
+  },
+  {
+   "word": "şey",
+   "start": 11.5,
+   "end": 11.64
+  },
+  {
+   "word": "saklıyorsun!\"",
+   "start": 11.64,
+   "end": 12.34
+  },
+  {
+   "word": "Bakın,",
+   "start": 12.68,
+   "end": 13.1
+  },
+  {
+   "word": "mesele",
+   "start": 13.1,
+   "end": 13.64
+  },
+  {
+   "word": "sadece",
+   "start": 13.64,
+   "end": 14.08
+  },
+  {
+   "word": "kıskançlık",
+   "start": 14.08,
+   "end": 14.74
+  },
+  {
+   "word": "değil.",
+   "start": 14.74,
+   "end": 15.34
+  },
+  {
+   "word": "Psikolojide",
+   "start": 15.34,
+   "end": 16.04
+  },
+  {
+   "word": "buna",
+   "start": 16.04,
+   "end": 16.28
+  },
+  {
+   "word": "\"yansıtma\"",
+   "start": 16.28,
+   "end": 17.0
+  },
+  {
+   "word": "denir.",
+   "start": 17.0,
+   "end": 17.48
+  },
+  {
+   "word": "Freud",
+   "start": 17.72,
+   "end": 18.0
+  },
+  {
+   "word": "bu",
+   "start": 18.0,
+   "end": 18.22
+  },
+  {
+   "word": "savunma",
+   "start": 18.22,
+   "end": 18.64
+  },
+  {
+   "word": "mekanizmasını",
+   "start": 18.64,
+   "end": 19.42
+  },
+  {
+   "word": "1894'te",
+   "start": 19.42,
+   "end": 20.88
+  },
+  {
+   "word": "tanımladı.",
+   "start": 20.88,
+   "end": 21.52
+  },
+  {
+   "word": "Zihin,",
+   "start": 21.76,
+   "end": 22.32
+  },
+  {
+   "word": "kendi",
+   "start": 22.32,
+   "end": 22.52
+  },
+  {
+   "word": "kabul",
+   "start": 22.52,
+   "end": 22.82
+  },
+  {
+   "word": "edemediği",
+   "start": 22.82,
+   "end": 23.4
+  },
+  {
+   "word": "kusuru",
+   "start": 23.4,
+   "end": 23.88
+  },
+  {
+   "word": "ya",
+   "start": 23.88,
+   "end": 24.2
+  },
+  {
+   "word": "da",
+   "start": 24.2,
+   "end": 24.34
+  },
+  {
+   "word": "gizli",
+   "start": 24.34,
+   "end": 24.78
+  },
+  {
+   "word": "niyeti",
+   "start": 24.78,
+   "end": 25.08
+  },
+  {
+   "word": "taşımakta",
+   "start": 25.08,
+   "end": 25.64
+  },
+  {
+   "word": "zorlanır.",
+   "start": 25.64,
+   "end": 26.3
+  },
+  {
+   "word": "Bastırmaya",
+   "start": 26.56,
+   "end": 27.18
+  },
+  {
+   "word": "çalıştıkça...",
+   "start": 27.18,
+   "end": 27.98
+  },
+  {
+   "word": "o",
+   "start": 27.98,
+   "end": 28.46
+  },
+  {
+   "word": "düşünce",
+   "start": 28.46,
+   "end": 28.98
+  },
+  {
+   "word": "zihnin",
+   "start": 28.98,
+   "end": 29.52
+  },
+  {
+   "word": "en",
+   "start": 29.52,
+   "end": 29.82
+  },
+  {
+   "word": "önüne",
+   "start": 29.82,
+   "end": 30.16
+  },
+  {
+   "word": "çıkar.",
+   "start": 30.16,
+   "end": 30.68
+  },
+  {
+   "word": "1997",
+   "start": 31.54,
+   "end": 31.68
+  },
+  {
+   "word": "tarihli",
+   "start": 31.68,
+   "end": 32.56
+  },
+  {
+   "word": "sosyal",
+   "start": 32.56,
+   "end": 33.0
+  },
+  {
+   "word": "psikoloji",
+   "start": 33.0,
+   "end": 33.52
+  },
+  {
+   "word": "deneyleri",
+   "start": 33.52,
+   "end": 33.98
+  },
+  {
+   "word": "şunu",
+   "start": 33.98,
+   "end": 34.22
+  },
+  {
+   "word": "kanıtladı:",
+   "start": 34.22,
+   "end": 34.9
+  },
+  {
+   "word": "Kendinde",
+   "start": 35.14,
+   "end": 35.54
+  },
+  {
+   "word": "bastırdığın",
+   "start": 35.54,
+   "end": 36.14
+  },
+  {
+   "word": "bir",
+   "start": 36.14,
+   "end": 36.28
+  },
+  {
+   "word": "özellik,",
+   "start": 36.28,
+   "end": 36.9
+  },
+  {
+   "word": "başkalarına",
+   "start": 36.9,
+   "end": 37.54
+  },
+  {
+   "word": "baktığın",
+   "start": 37.54,
+   "end": 37.98
+  },
+  {
+   "word": "filtreye",
+   "start": 37.98,
+   "end": 38.5
+  },
+  {
+   "word": "dönüşür.",
+   "start": 38.5,
+   "end": 39.14
+  },
+  {
+   "word": "Hatta",
+   "start": 39.22,
+   "end": 39.52
+  },
+  {
+   "word": "96",
+   "start": 39.52,
+   "end": 40.0
+  },
+  {
+   "word": "çiftle",
+   "start": 40.0,
+   "end": 40.46
+  },
+  {
+   "word": "yapılan",
+   "start": 40.46,
+   "end": 40.82
+  },
+  {
+   "word": "bir",
+   "start": 40.82,
+   "end": 40.94
+  },
+  {
+   "word": "araştırma,",
+   "start": 40.94,
+   "end": 41.66
+  },
+  {
+   "word": "başkalarına",
+   "start": 41.94,
+   "end": 42.34
+  },
+  {
+   "word": "ilgi",
+   "start": 42.34,
+   "end": 42.66
+  },
+  {
+   "word": "duyan",
+   "start": 42.66,
+   "end": 42.9
+  },
+  {
+   "word": "kişilerin,",
+   "start": 42.92,
+   "end": 43.48
+  },
+  {
+   "word": "partnerlerini",
+   "start": 43.48,
+   "end": 44.26
+  },
+  {
+   "word": "çok",
+   "start": 44.26,
+   "end": 44.5
+  },
+  {
+   "word": "daha",
+   "start": 44.5,
+   "end": 44.74
+  },
+  {
+   "word": "fazla",
+   "start": 44.74,
+   "end": 45.06
+  },
+  {
+   "word": "suçladığını",
+   "start": 45.06,
+   "end": 45.74
+  },
+  {
+   "word": "ve",
+   "start": 45.74,
+   "end": 46.1
+  },
+  {
+   "word": "öfkelendiğini",
+   "start": 46.1,
+   "end": 46.88
+  },
+  {
+   "word": "gösterdi.",
+   "start": 46.88,
+   "end": 47.6
+  },
+  {
+   "word": "Yani",
+   "start": 47.8,
+   "end": 48.54
+  },
+  {
+   "word": "o",
+   "start": 48.54,
+   "end": 48.96
+  },
+  {
+   "word": "parmak",
+   "start": 48.96,
+   "end": 49.38
+  },
+  {
+   "word": "seni",
+   "start": 49.38,
+   "end": 49.62
+  },
+  {
+   "word": "gösterirken,",
+   "start": 49.62,
+   "end": 50.38
+  },
+  {
+   "word": "projektör",
+   "start": 50.38,
+   "end": 51.1
+  },
+  {
+   "word": "aslında",
+   "start": 51.1,
+   "end": 51.5
+  },
+  {
+   "word": "kendi",
+   "start": 51.5,
+   "end": 51.88
+  },
+  {
+   "word": "içinden",
+   "start": 51.88,
+   "end": 52.3
+  },
+  {
+   "word": "çalışıyor.",
+   "start": 52.3,
+   "end": 53.0
+  },
+  {
+   "word": "Peki",
+   "start": 53.26,
+   "end": 53.48
+  },
+  {
+   "word": "sence...",
+   "start": 53.48,
+   "end": 54.34
+  }
+ ],
+ "duration": 54.361
+}

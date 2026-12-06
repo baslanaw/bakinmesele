@@ -1,0 +1,145 @@
+{
+  "schema_version": "2.0.0",
+  "validation_mode": "legacy",
+  "legacy": true,
+  "id": "legacy_taze-baslangic-2027",
+  "story_slug": "taze-baslangic-2027",
+  "konu": "Taze Başlangıç Etkisi & Sahte Umut Sendromu — 2027 Yılbaşı Özel",
+  "tarih": "2026-12-01",
+  "created_at": "2026-12-01T23:16:48.320Z",
+  "sequence_index": 14,
+  "format": "short",
+  "duration_sec": 58.85,
+  "seed": 438904290,
+  "brand_fixed": {
+    "channel_name": "Bakın, mesele...",
+    "handle": "@bakinmesele",
+    "font_family": "Segoe UI Black",
+    "animation_style": "yumurta-kafa 2D karakter kartı + 3D dünya",
+    "cover_style": "sabit @bakinmesele kapak mantığı",
+    "tone": "sade Türkçe"
+  },
+  "music": {
+    "track_id": "legacy_track_taze-baslangic-2027",
+    "tempo_bpm": 124,
+    "tonalite": "unknown",
+    "enstruman_ailesi": "unknown",
+    "license": {
+      "status": "original_procedural",
+      "commercial_use": true,
+      "attribution_required": false
+    }
+  },
+  "sfx_set": [],
+  "location": {
+    "id": "legacy_loc_taze-baslangic-2027",
+    "tanim": "unknown"
+  },
+  "characters": [
+    {
+      "id": "legacy_char_kerem",
+      "ad": "kerem",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_elif",
+      "ad": "elif",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_selin",
+      "ad": "selin",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_mert",
+      "ad": "mert",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_keremEski",
+      "ad": "keremEski",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_keremYeni",
+      "ad": "keremYeni",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    }
+  ],
+  "palette": "unknown",
+  "layout_preset_id": "unknown",
+  "mascot_position": "unknown",
+  "shot_profile": "unknown",
+  "subtitle_preset": "unknown",
+  "label_preset": "unknown",
+  "cta_text": "unknown",
+  "narrative_structure": "unknown",
+  "editing_rhythm": "unknown",
+  "skeleton_type": "unknown",
+  "term_reveal_point": "unknown",
+  "hook_type": "unknown",
+  "hook_text": "Yılbaşı kararlarının çoğu neden şubatı bile görmez?",
+  "outro_text": "kez küçük bir adımla başla ki, haftalar sonra yine sormayasın...",
+  "sources": [
+    {
+      "calisma_olay_adi": "Polivy, J., & Herman, C. P. (2002). If at first you don't succeed: False hopes of self-change. American Psychologist, 57(9), 677–689.",
+      "arastirmaci": "unknown",
+      "yil": 2002,
+      "dogrulama_durumu": "dogrulandi"
+    },
+    {
+      "calisma_olay_adi": "Dai, H., Milkman, K. L., & Riis, J. (2014). The Fresh Start Effect: Temporal Landmarks Motivate Aspirational Behavior. Management Science, 60(10), 2563–2582.",
+      "arastirmaci": "unknown",
+      "yil": 2014,
+      "dogrulama_durumu": "dogrulandi"
+    },
+    {
+      "calisma_olay_adi": "Norcross, J. C., Mrykalo, M. S., & Blagys, M. D. (2002). Auld lang syne: success predictors, change processes, and self-reported outcomes. Journal of Clinical Psychology, 58(4), 397–405.",
+      "arastirmaci": "unknown",
+      "yil": 2002,
+      "dogrulama_durumu": "dogrulandi"
+    },
+    {
+      "calisma_olay_adi": "Oscarsson, M., Carlbring, P., Andersson, G., & Rozental, A. (2020). A large-scale experiment on New Year's resolutions. PLOS ONE, 15(12), e0234097.",
+      "arastirmaci": "unknown",
+      "yil": 2020,
+      "dogrulama_durumu": "dogrulandi"
+    }
+  ],
+  "voiceover_source": "tts",
+  "human_voice_ratio": 0,
+  "voice": {
+    "source": "tts",
+    "prosody_markup": "unknown"
+  },
+  "real_person_images": [],
+  "ai_likeness_of_real_person": false,
+  "sensitive_topic": false,
+  "metadata": {
+    "title": "Taze Başlangıç Etkisi & Sahte Umut Sendromu — 2027 Yılbaşı Özel",
+    "description": "unknown",
+    "tags": [
+      "taze-baslangic-2027"
+    ],
+    "altered_or_synthetic_content": true
+  }
+}

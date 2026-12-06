@@ -1,0 +1,104 @@
+{
+  "schema_version": "2.0.0",
+  "validation_mode": "legacy",
+  "legacy": true,
+  "id": "legacy_eliza-etkisi",
+  "story_slug": "eliza-etkisi",
+  "konu": "1966 MIT ELIZA Deneyi & ELIZA Etkisi",
+  "tarih": "2026-12-01",
+  "created_at": "2026-12-01T22:58:48.381Z",
+  "sequence_index": 5,
+  "format": "short",
+  "duration_sec": 47.53,
+  "seed": 302671276,
+  "brand_fixed": {
+    "channel_name": "Bakın, mesele...",
+    "handle": "@bakinmesele",
+    "font_family": "Segoe UI Black",
+    "animation_style": "yumurta-kafa 2D karakter kartı + 3D dünya",
+    "cover_style": "sabit @bakinmesele kapak mantığı",
+    "tone": "sade Türkçe"
+  },
+  "music": {
+    "track_id": "legacy_track_eliza-etkisi",
+    "tempo_bpm": 116,
+    "tonalite": "unknown",
+    "enstruman_ailesi": "unknown",
+    "license": {
+      "status": "original_procedural",
+      "commercial_use": true,
+      "attribution_required": false
+    }
+  },
+  "sfx_set": [],
+  "location": {
+    "id": "legacy_loc_eliza-etkisi",
+    "tanim": "unknown"
+  },
+  "characters": [
+    {
+      "id": "legacy_char_mitKullanici",
+      "ad": "mitKullanici",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_profesor",
+      "ad": "profesor",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_sekreter",
+      "ad": "sekreter",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    },
+    {
+      "id": "legacy_char_modernGenc",
+      "ad": "modernGenc",
+      "yas": "unknown",
+      "kiyafet": "unknown",
+      "sac_yuz_ozelligi": "unknown",
+      "renk": "unknown"
+    }
+  ],
+  "palette": "unknown",
+  "layout_preset_id": "unknown",
+  "mascot_position": "unknown",
+  "shot_profile": "unknown",
+  "subtitle_preset": "unknown",
+  "label_preset": "unknown",
+  "cta_text": "unknown",
+  "narrative_structure": "unknown",
+  "editing_rhythm": "unknown",
+  "skeleton_type": "unknown",
+  "term_reveal_point": "unknown",
+  "hook_type": "unknown",
+  "hook_text": "1966'da insanlar ilkel bir bilgisayara sırlarını döktü.",
+  "outro_text": "insan aynı tuzağa düşüyor; değişen tek şey ekran, çünkü daha",
+  "sources": [],
+  "voiceover_source": "tts",
+  "human_voice_ratio": 0,
+  "voice": {
+    "source": "tts",
+    "prosody_markup": "unknown"
+  },
+  "real_person_images": [],
+  "ai_likeness_of_real_person": false,
+  "sensitive_topic": false,
+  "metadata": {
+    "title": "1966 MIT ELIZA Deneyi & ELIZA Etkisi",
+    "description": "unknown",
+    "tags": [
+      "eliza-etkisi"
+    ],
+    "altered_or_synthetic_content": true
+  }
+}

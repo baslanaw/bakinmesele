@@ -1,0 +1,85 @@
+{
+ "DUR": 49.51,
+ "cues": [
+  {
+   "t": 0.04,
+   "type": "hit",
+   "dur": 0.55
+  },
+  {
+   "t": 4.46,
+   "type": "whoosh",
+   "dur": 0.44
+  },
+  {
+   "t": 8.74,
+   "type": "vault_lock",
+   "dur": 0.85
+  },
+  {
+   "t": 9.64,
+   "type": "tick_days",
+   "dur": 1.55
+  },
+  {
+   "t": 11.479999999999999,
+   "type": "whoosh",
+   "dur": 0.44
+  },
+  {
+   "t": 11.69,
+   "type": "siren",
+   "dur": 2.8
+  },
+  {
+   "t": 15.139999999999999,
+   "type": "whoosh",
+   "dur": 0.44
+  },
+  {
+   "t": 16.9,
+   "type": "cloth",
+   "dur": 0.65
+  },
+  {
+   "t": 21.32,
+   "type": "whoosh",
+   "dur": 0.44
+  },
+  {
+   "t": 21.4,
+   "type": "phone_ring",
+   "dur": 0.95
+  },
+  {
+   "t": 24.29,
+   "type": "pop_card",
+   "dur": 0.45
+  },
+  {
+   "t": 26.48,
+   "type": "whoosh",
+   "dur": 0.44
+  },
+  {
+   "t": 32.96,
+   "type": "shimmer",
+   "dur": 0.95
+  },
+  {
+   "t": 36.72,
+   "type": "whoosh",
+   "dur": 0.44
+  },
+  {
+   "t": 41.68,
+   "type": "shimmer",
+   "dur": 0.8
+  },
+  {
+   "t": 47.92,
+   "type": "whoosh",
+   "dur": 0.44
+  }
+ ]
+}

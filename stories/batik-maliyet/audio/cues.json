@@ -1,0 +1,115 @@
+{
+ "DUR": 47.5,
+ "cues": [
+  {
+   "t": 0.12,
+   "type": "remote_click",
+   "dur": 0.32
+  },
+  {
+   "t": 6.37,
+   "type": "clock_tick",
+   "dur": 2.3
+  },
+  {
+   "t": 8.899999999999999,
+   "type": "whoosh",
+   "dur": 0.48
+  },
+  {
+   "t": 10.79,
+   "type": "paper_flip",
+   "dur": 0.55
+  },
+  {
+   "t": 13.18,
+   "type": "whoosh",
+   "dur": 0.48
+  },
+  {
+   "t": 14.68,
+   "type": "stamp",
+   "dur": 0.45
+  },
+  {
+   "t": 17.78,
+   "type": "ticket_pop",
+   "dur": 0.42
+  },
+  {
+   "t": 18.86,
+   "type": "ticket_pop",
+   "dur": 0.42
+  },
+  {
+   "t": 19.82,
+   "type": "whoosh",
+   "dur": 0.48
+  },
+  {
+   "t": 20.32,
+   "type": "ski_wind",
+   "dur": 2.2
+  },
+  {
+   "t": 23.94,
+   "type": "curious_pop",
+   "dur": 0.48
+  },
+  {
+   "t": 26.299999999999997,
+   "type": "snow_steps",
+   "dur": 2.1
+  },
+  {
+   "t": 27.11,
+   "type": "counter_boom",
+   "dur": 0.85
+  },
+  {
+   "t": 30.82,
+   "type": "whoosh",
+   "dur": 0.46
+  },
+  {
+   "t": 31.37,
+   "type": "scale_creak",
+   "dur": 1.25
+  },
+  {
+   "t": 32.94,
+   "type": "coin_drop",
+   "dur": 0.65
+  },
+  {
+   "t": 35.660000000000004,
+   "type": "shimmer",
+   "dur": 1.05
+  },
+  {
+   "t": 37.620000000000005,
+   "type": "whoosh",
+   "dur": 0.46
+  },
+  {
+   "t": 40.46,
+   "type": "heart_crack",
+   "dur": 0.58
+  },
+  {
+   "t": 41.36,
+   "type": "paper_stack",
+   "dur": 0.55
+  },
+  {
+   "t": 45.12,
+   "type": "ember_whoosh",
+   "dur": 0.72
+  },
+  {
+   "t": 45.49,
+   "type": "whoosh",
+   "dur": 0.46
+  }
+ ]
+}

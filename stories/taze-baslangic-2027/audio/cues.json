@@ -1,0 +1,105 @@
+{
+ "DUR": 58.85,
+ "cues": [
+  {
+   "t": 0.03,
+   "type": "bell_spark",
+   "dur": 0.55
+  },
+  {
+   "t": 3.388,
+   "type": "confetti_pop",
+   "dur": 0.75
+  },
+  {
+   "t": 5.565,
+   "type": "party_horn",
+   "dur": 0.85
+  },
+  {
+   "t": 5.948,
+   "type": "whoosh",
+   "dur": 0.48
+  },
+  {
+   "t": 10.588000000000001,
+   "type": "card_pop",
+   "dur": 0.35
+  },
+  {
+   "t": 11.915000000000001,
+   "type": "card_pop2",
+   "dur": 0.35
+  },
+  {
+   "t": 12.838000000000001,
+   "type": "card_pop3",
+   "dur": 0.42
+  },
+  {
+   "t": 13.622,
+   "type": "whoosh",
+   "dur": 0.48
+  },
+  {
+   "t": 19.654,
+   "type": "shimmer",
+   "dur": 0.95
+  },
+  {
+   "t": 22.333,
+   "type": "whoosh",
+   "dur": 0.48
+  },
+  {
+   "t": 30.354,
+   "type": "board_in",
+   "dur": 0.55
+  },
+  {
+   "t": 32.477,
+   "type": "balloon_fill",
+   "dur": 2.8
+  },
+  {
+   "t": 40.051,
+   "type": "balloon_pop",
+   "dur": 0.65
+  },
+  {
+   "t": 41.028,
+   "type": "whoosh",
+   "dur": 0.48
+  },
+  {
+   "t": 41.658,
+   "type": "cal_flip",
+   "dur": 0.65
+  },
+  {
+   "t": 42.946,
+   "type": "tower_crash",
+   "dur": 1.15
+  },
+  {
+   "t": 45.3,
+   "type": "curious_pop",
+   "dur": 0.55
+  },
+  {
+   "t": 48.294999999999995,
+   "type": "whoosh",
+   "dur": 0.48
+  },
+  {
+   "t": 51.997,
+   "type": "win_chime",
+   "dur": 0.9
+  },
+  {
+   "t": 53.379999999999995,
+   "type": "whoosh",
+   "dur": 0.48
+  }
+ ]
+}

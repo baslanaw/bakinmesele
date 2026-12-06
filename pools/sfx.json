@@ -1,0 +1,58 @@
+{
+  "version": "1.0.0",
+  "description": "Bakın, mesele... kanalı için ticari kullanıma açık prosedürel SFX havuzu (geçiş, vurgu, ortam).",
+  "license_default": {
+    "status": "original_procedural",
+    "commercial_use": true,
+    "attribution_required": false,
+    "source": "internal_numpy_synth (engine/audio/mix.py)"
+  },
+  "transitions": [
+    { "id": "sfx_tr_whip_air", "tur": "gecis", "ad": "Hızlı Hava Geçişi", "synth_type": "whoosh", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_tr_silk_sweep", "tur": "gecis", "ad": "Yumuşak İpek Süpürme", "synth_type": "rise", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_tr_paper_turn", "tur": "gecis", "ad": "Sayfa Çevirme", "synth_type": "pen", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_tr_shutter_snap", "tur": "gecis", "ad": "Kısa Deklanşör / Kepenk", "synth_type": "shutters", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_tr_low_thump_cut", "tur": "gecis", "ad": "Bas Darbe Kesmesi", "synth_type": "cut", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_tr_glass_shimmer", "tur": "gecis", "ad": "Cam Parıltı Geçişi", "synth_type": "shimmer", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_tr_wood_slide", "tur": "gecis", "ad": "Ahşap Kaydırma", "synth_type": "scrape", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_tr_reverse_swell", "tur": "gecis", "ad": "Ters Yükseliş Nefesi", "synth_type": "rise", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_tr_film_flick", "tur": "gecis", "ad": "Film Şeridi Tıkırtısı", "synth_type": "shutters", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_tr_wind_gust", "tur": "gecis", "ad": "Ani Rüzgar Esintisi", "synth_type": "wind", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_tr_curtain_draw", "tur": "gecis", "ad": "Perde Çekme", "synth_type": "stir", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_tr_deep_drop", "tur": "gecis", "ad": "Derin Bas Düşüş", "synth_type": "boom", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } }
+  ],
+  "accents": [
+    { "id": "sfx_ac_lock_click", "tur": "vurgu", "ad": "Kilit Tıkırtısı", "synth_type": "lock", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_ac_soft_boom", "tur": "vurgu", "ad": "Derin Vurgu", "synth_type": "boom", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_ac_chime_ping", "tur": "vurgu", "ad": "Zil İşareti", "synth_type": "shimmer", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_ac_pen_scratch", "tur": "vurgu", "ad": "Kalem Çizgisi", "synth_type": "pen", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_ac_pop_bubble", "tur": "vurgu", "ad": "Baloncuk Belirme", "synth_type": "simmer", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_ac_wood_tap", "tur": "vurgu", "ad": "Masa Tıklaması", "synth_type": "shutters", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_ac_metal_ring", "tur": "vurgu", "ad": "İnce Metal Çınlama", "synth_type": "lock", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_ac_chalk_stroke", "tur": "vurgu", "ad": "Tebeşir Sürtünmesi", "synth_type": "scrape", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_ac_low_pulse", "tur": "vurgu", "ad": "Nabız Atımı", "synth_type": "cut", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_ac_spark_bell", "tur": "vurgu", "ad": "Fikir Kıvılcımı", "synth_type": "shimmer", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_ac_card_snap", "tur": "vurgu", "ad": "Kart Yerleşme", "synth_type": "shutters", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_ac_stamp_thud", "tur": "vurgu", "ad": "Mühür Darbesi", "synth_type": "boom", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_ac_clock_tick", "tur": "vurgu", "ad": "Saat Tiki", "synth_type": "cut", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_ac_string_pluck", "tur": "vurgu", "ad": "Tel Çekme", "synth_type": "shimmer", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_ac_brush_swipe", "tur": "vurgu", "ad": "Fırça Çekişi", "synth_type": "whoosh", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } }
+  ],
+  "ambiences": [
+    { "id": "sfx_am_warm_lamps", "tur": "ortam", "ad": "Sıcak Lamba Uğultusu", "synth_type": "lamps", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_am_soft_wind", "tur": "ortam", "ad": "Hafif Dış Esinti", "synth_type": "wind", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_am_cafe_murmur", "tur": "ortam", "ad": "Uzak Kafe Mırıltısı", "synth_type": "stir", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_am_library_hush", "tur": "ortam", "ad": "Kütüphane Sükuneti", "synth_type": "lamps", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_am_simmer_pot", "tur": "ortam", "ad": "Mutfak Fokurtusu", "synth_type": "simmer", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_am_office_hum", "tur": "ortam", "ad": "Ofis Klima Uğultusu", "synth_type": "lamps", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_am_train_rhythm", "tur": "ortam", "ad": "Ray Ritim Akışı", "synth_type": "stir", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_am_park_breeze", "tur": "ortam", "ad": "Park Yaprak Hışırtısı", "synth_type": "wind", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_am_rain_window", "tur": "ortam", "ad": "Camda Hafif Yağmur", "synth_type": "simmer", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_am_hall_echo", "tur": "ortam", "ad": "Geniş Salon Havası", "synth_type": "wind", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_am_paper_desk", "tur": "ortam", "ad": "Çalışma Masası Hışırtısı", "synth_type": "pen", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_am_sea_deck", "tur": "ortam", "ad": "Vapur Deniz Sesi", "synth_type": "stir", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_am_cinema_air", "tur": "ortam", "ad": "Salon Havalandırma Tonu", "synth_type": "lamps", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_am_street_far", "tur": "ortam", "ad": "Uzak Cadde Uğultusu", "synth_type": "wind", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } },
+    { "id": "sfx_am_lab_quiet", "tur": "ortam", "ad": "Laboratuvar Sessizliği", "synth_type": "lamps", "license": { "status": "original_procedural", "commercial_use": true, "attribution_required": false } }
+  ]
+}

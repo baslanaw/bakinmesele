@@ -1,0 +1,510 @@
+{
+ "words": [
+  {
+   "word": "Bir",
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "word": "psikolog,",
+   "start": 0.22,
+   "end": 1.02
+  },
+  {
+   "word": "çiftlerin",
+   "start": 1.02,
+   "end": 1.46
+  },
+  {
+   "word": "sadece",
+   "start": 1.46,
+   "end": 1.84
+  },
+  {
+   "word": "15",
+   "start": 1.84,
+   "end": 2.4
+  },
+  {
+   "word": "dakikalık",
+   "start": 2.4,
+   "end": 3.0
+  },
+  {
+   "word": "tartışmasını",
+   "start": 3.0,
+   "end": 3.7
+  },
+  {
+   "word": "izleyip",
+   "start": 3.7,
+   "end": 4.14
+  },
+  {
+   "word": "ayrılacaklarını",
+   "start": 4.14,
+   "end": 5.06
+  },
+  {
+   "word": "%90",
+   "start": 5.06,
+   "end": 5.82
+  },
+  {
+   "word": "doğrulukla",
+   "start": 5.82,
+   "end": 6.44
+  },
+  {
+   "word": "nasıl",
+   "start": 6.44,
+   "end": 6.7
+  },
+  {
+   "word": "bildi?",
+   "start": 6.7,
+   "end": 7.24
+  },
+  {
+   "word": "90'larda",
+   "start": 7.68,
+   "end": 8.38
+  },
+  {
+   "word": "John",
+   "start": 8.38,
+   "end": 8.7
+  },
+  {
+   "word": "Gottman,",
+   "start": 8.7,
+   "end": 9.44
+  },
+  {
+   "word": "\"Aşk",
+   "start": 9.44,
+   "end": 9.76
+  },
+  {
+   "word": "Laboratuvarı\"ndaki",
+   "start": 9.76,
+   "end": 10.6
+  },
+  {
+   "word": "binlerce",
+   "start": 10.6,
+   "end": 11.32
+  },
+  {
+   "word": "saatlik",
+   "start": 11.32,
+   "end": 11.76
+  },
+  {
+   "word": "gözlemde",
+   "start": 11.76,
+   "end": 12.36
+  },
+  {
+   "word": "ayrılığı",
+   "start": 12.36,
+   "end": 12.98
+  },
+  {
+   "word": "getiren",
+   "start": 12.98,
+   "end": 13.42
+  },
+  {
+   "word": "dört",
+   "start": 13.42,
+   "end": 13.72
+  },
+  {
+   "word": "kalıp",
+   "start": 13.72,
+   "end": 14.1
+  },
+  {
+   "word": "tespit",
+   "start": 14.1,
+   "end": 14.56
+  },
+  {
+   "word": "etti:",
+   "start": 14.56,
+   "end": 14.98
+  },
+  {
+   "word": "\"Dört",
+   "start": 15.34,
+   "end": 15.5
+  },
+  {
+   "word": "Atlı\".",
+   "start": 15.5,
+   "end": 16.28
+  },
+  {
+   "word": "Birincisi,",
+   "start": 16.44,
+   "end": 16.98
+  },
+  {
+   "word": "eleştiri.",
+   "start": 16.98,
+   "end": 18.06
+  },
+  {
+   "word": "Eylemi",
+   "start": 18.2,
+   "end": 18.54
+  },
+  {
+   "word": "değil,",
+   "start": 18.54,
+   "end": 18.96
+  },
+  {
+   "word": "karakteri",
+   "start": 18.96,
+   "end": 19.46
+  },
+  {
+   "word": "vurmak:",
+   "start": 19.46,
+   "end": 19.98
+  },
+  {
+   "word": "\"Sen",
+   "start": 20.2,
+   "end": 20.42
+  },
+  {
+   "word": "zaten",
+   "start": 20.42,
+   "end": 20.78
+  },
+  {
+   "word": "hep",
+   "start": 20.78,
+   "end": 21.02
+  },
+  {
+   "word": "böylesin!\"",
+   "start": 21.02,
+   "end": 21.72
+  },
+  {
+   "word": "İkincisi",
+   "start": 21.94,
+   "end": 22.56
+  },
+  {
+   "word": "ve",
+   "start": 22.56,
+   "end": 22.74
+  },
+  {
+   "word": "en",
+   "start": 22.74,
+   "end": 23.02
+  },
+  {
+   "word": "tehlikelisi,",
+   "start": 23.02,
+   "end": 23.84
+  },
+  {
+   "word": "küçümseme.",
+   "start": 24.12,
+   "end": 25.02
+  },
+  {
+   "word": "Göz",
+   "start": 25.12,
+   "end": 25.4
+  },
+  {
+   "word": "devirmek,",
+   "start": 25.4,
+   "end": 26.1
+  },
+  {
+   "word": "alay",
+   "start": 26.1,
+   "end": 26.4
+  },
+  {
+   "word": "etmek,",
+   "start": 26.4,
+   "end": 26.96
+  },
+  {
+   "word": "üstten",
+   "start": 26.96,
+   "end": 27.4
+  },
+  {
+   "word": "bakmak.",
+   "start": 27.4,
+   "end": 27.96
+  },
+  {
+   "word": "Ayrılığın",
+   "start": 28.16,
+   "end": 28.7
+  },
+  {
+   "word": "bir",
+   "start": 28.7,
+   "end": 28.94
+  },
+  {
+   "word": "numaralı",
+   "start": 28.94,
+   "end": 29.38
+  },
+  {
+   "word": "habercisi",
+   "start": 29.38,
+   "end": 29.92
+  },
+  {
+   "word": "bu.",
+   "start": 29.92,
+   "end": 30.22
+  },
+  {
+   "word": "Üçüncüsü,",
+   "start": 30.52,
+   "end": 31.3
+  },
+  {
+   "word": "savunmacılık.",
+   "start": 31.3,
+   "end": 32.14
+  },
+  {
+   "word": "Sorumluluk",
+   "start": 32.36,
+   "end": 32.9
+  },
+  {
+   "word": "yerine",
+   "start": 32.9,
+   "end": 33.22
+  },
+  {
+   "word": "karşı",
+   "start": 33.22,
+   "end": 33.58
+  },
+  {
+   "word": "saldırı:",
+   "start": 33.58,
+   "end": 34.18
+  },
+  {
+   "word": "\"Benim",
+   "start": 34.42,
+   "end": 34.62
+  },
+  {
+   "word": "suçum",
+   "start": 34.62,
+   "end": 34.96
+  },
+  {
+   "word": "değil,",
+   "start": 34.96,
+   "end": 35.36
+  },
+  {
+   "word": "sen",
+   "start": 35.36,
+   "end": 35.56
+  },
+  {
+   "word": "başlattın!\"",
+   "start": 35.56,
+   "end": 36.28
+  },
+  {
+   "word": "Dördüncüsü,",
+   "start": 37.4,
+   "end": 38.34
+  },
+  {
+   "word": "duvar",
+   "start": 38.34,
+   "end": 38.6
+  },
+  {
+   "word": "örme.",
+   "start": 38.6,
+   "end": 39.18
+  },
+  {
+   "word": "Tamamen",
+   "start": 39.3,
+   "end": 39.86
+  },
+  {
+   "word": "susup",
+   "start": 39.86,
+   "end": 40.24
+  },
+  {
+   "word": "iletişimi",
+   "start": 40.24,
+   "end": 40.78
+  },
+  {
+   "word": "kapatmak.",
+   "start": 40.78,
+   "end": 41.48
+  },
+  {
+   "word": "Bakın,",
+   "start": 41.64,
+   "end": 42.3
+  },
+  {
+   "word": "mesele",
+   "start": 42.3,
+   "end": 42.58
+  },
+  {
+   "word": "hiç",
+   "start": 42.58,
+   "end": 42.82
+  },
+  {
+   "word": "kavga",
+   "start": 42.82,
+   "end": 43.2
+  },
+  {
+   "word": "etmemek",
+   "start": 43.2,
+   "end": 43.62
+  },
+  {
+   "word": "değil;",
+   "start": 43.62,
+   "end": 44.06
+  },
+  {
+   "word": "tartışırken",
+   "start": 44.28,
+   "end": 44.96
+  },
+  {
+   "word": "karşındakini",
+   "start": 44.96,
+   "end": 45.68
+  },
+  {
+   "word": "küçümsemek",
+   "start": 45.68,
+   "end": 46.38
+  },
+  {
+   "word": "ve",
+   "start": 46.38,
+   "end": 46.7
+  },
+  {
+   "word": "iletişimi",
+   "start": 46.7,
+   "end": 47.3
+  },
+  {
+   "word": "tamamen",
+   "start": 47.3,
+   "end": 47.88
+  },
+  {
+   "word": "kapatmak.",
+   "start": 47.88,
+   "end": 48.56
+  },
+  {
+   "word": "Sence",
+   "start": 48.78,
+   "end": 49.18
+  },
+  {
+   "word": "bu",
+   "start": 49.18,
+   "end": 49.48
+  },
+  {
+   "word": "dördünden",
+   "start": 49.48,
+   "end": 50.04
+  },
+  {
+   "word": "en",
+   "start": 50.04,
+   "end": 50.4
+  },
+  {
+   "word": "yıkıcısı",
+   "start": 50.4,
+   "end": 50.86
+  },
+  {
+   "word": "hangisi?",
+   "start": 50.86,
+   "end": 51.5
+  },
+  {
+   "word": "İşte",
+   "start": 51.64,
+   "end": 51.96
+  },
+  {
+   "word": "bunu",
+   "start": 51.96,
+   "end": 52.26
+  },
+  {
+   "word": "çözdüğü",
+   "start": 52.26,
+   "end": 52.78
+  },
+  {
+   "word": "için",
+   "start": 52.78,
+   "end": 52.98
+  },
+  {
+   "word": "herkes",
+   "start": 52.98,
+   "end": 53.46
+  },
+  {
+   "word": "hâlâ",
+   "start": 53.46,
+   "end": 53.98
+  },
+  {
+   "word": "aynı",
+   "start": 53.98,
+   "end": 54.36
+  },
+  {
+   "word": "soruyu",
+   "start": 54.36,
+   "end": 54.7
+  },
+  {
+   "word": "soruyor:",
+   "start": 54.7,
+   "end": 55.22
+  }
+ ],
+ "duration": 55.327
+}

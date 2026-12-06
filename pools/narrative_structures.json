@@ -1,0 +1,228 @@
+{
+  "version": "2.0.0",
+  "description": "Bakın, mesele... kanalı için 12 kısa + 5 uzun anlatım yapısı, iskelet türleri, terim açılış noktaları, hook türleri ve kamera/kurgu ritmi profilleri.",
+  "structures": [
+    {
+      "id": "gercek_deney_hikayesi",
+      "ad": "Gerçek Bir Deney Hikâyesi",
+      "aciklama": "Doğrulanmış bir bilimsel deneyi sahne sahne canlandırıp günlük hayattaki etkisine bağlar."
+    },
+    {
+      "id": "gunluk_hayat_mini_sahne",
+      "ad": "Günlük Hayattan Mini Sahne",
+      "aciklama": "Sıradan bir diyalog veya an üzerinden psikolojik mekanizmayı ortaya çıkarır."
+    },
+    {
+      "id": "soru_cevap",
+      "ad": "Soru-Cevap",
+      "aciklama": "İzleyicinin zihnindeki net bir soruyu alıp kanıtlarla adım adım yanıtlar."
+    },
+    {
+      "id": "mit_vs_gercek",
+      "ad": "Mit vs Gerçek",
+      "aciklama": "Yaygın bir yanlış inanışı doğrudan kırıp bilimsel karşılığını gösterir."
+    },
+    {
+      "id": "bunu_yasadin_mi",
+      "ad": "\"Bunu Yaşadın mı?\" Senaryosu",
+      "aciklama": "İzleyicinin muhtemelen deneyimlediği bir anı tarif ederek mekanizmayı adlandırır."
+    },
+    {
+      "id": "tarihi_olay_anlatimi",
+      "ad": "Tarihi Olay Üzerinden Anlatım",
+      "aciklama": "Tarihte yaşanmış gerçek bir olayı ve arkasındaki insan davranışını anlatır."
+    },
+    {
+      "id": "karsilastirma_tepki",
+      "ad": "Karşılaştırma (Yanlış Tepki vs Doğru Tepki)",
+      "aciklama": "Aynı duruma verilen iki farklı tepkiyi yan yana koyarak farkı görünür kılar."
+    },
+    {
+      "id": "sok_bilgi_geri_sarma",
+      "ad": "Tek Cümlelik Şok Bilgi ile Başlayıp Geri Sarma",
+      "aciklama": "Çarpıcı sonuçla açılıp o noktaya nasıl gelindiğini adım adım geriye sararak çözer."
+    },
+    {
+      "id": "once_hikaye_sonra_isim",
+      "ad": "Önce Hikâye, Sonra İsim (Terim Sonda)",
+      "aciklama": "Başta hiçbir terim vermeden olayı yaşatır, psikolojik kavramın adını videonun sonunda açıklar."
+    },
+    {
+      "id": "tek_sahne_vaka",
+      "ad": "Tek Sahne Vaka Anlatımı",
+      "aciklama": "Kesme atlamadan tek bir mekan içinde zamanla değişen detaylar üzerinden vakayı anlatır."
+    },
+    {
+      "id": "yanlis_inanis_curutme",
+      "ad": "Yanlış İnanış ile Açılıp Çürütme",
+      "aciklama": "Herkesin doğru sandığı bir varsayımla açılıp çalışma verileriyle adım adım tersini kanıtlar."
+    },
+    {
+      "id": "tek_soru_iki_cevap",
+      "ad": "Tek Soruya İki Farklı Cevap Karşılaştırması",
+      "aciklama": "Aynı soruya iki farklı insanın verdiği yanıt üzerinden altta yatan bilişsel farkı gösterir."
+    }
+  ],
+  "long_structures": [
+    {
+      "id": "long_vaka_incelemesi",
+      "ad": "Derinlemesine Vaka İncelemesi",
+      "aciklama": "Gerçek bir vakayı bağlam, aktörler, psikolojik mekanizma ve pratik korunma adımlarıyla bölüm bölüm inceler."
+    },
+    {
+      "id": "long_mit_vs_gercek_serisi",
+      "ad": "Mit vs Gerçek Serisi",
+      "aciklama": "Bir kavram etrafındaki 3-4 yaygın yanılgıyı tek tek deney kanıtlarıyla çürütür."
+    },
+    {
+      "id": "long_yanlis_dogru_tepki",
+      "ad": "Yanlış Tepki / Doğru Tepki Karşılaştırması",
+      "aciklama": "Günlük hayattan birden fazla senaryoda refleks tepkilerle sağlıklı sınır tepkilerini karşılaştırır."
+    },
+    {
+      "id": "long_deney_hikayesi",
+      "ad": "Aşamalı Deney Hikâyesi ve Günümüz Yansıması",
+      "aciklama": "Tarihi/bilimsel bir deneyin kurulumunu, beklenmedik sonucunu ve bugünkü dijital/sosyal karşılıklarını anlatır."
+    },
+    {
+      "id": "long_tarihsel_evrim",
+      "ad": "Tarihi Olaydan Modern Psikolojiye",
+      "aciklama": "Tarihsel bir kırılma olayını önce olay örgüsüyle, sonra modern psikoloji bulgularıyla çözer."
+    }
+  ],
+  "skeleton_types": [
+    {
+      "id": "hook_terim_mekanizma_kapanis",
+      "ad": "Klasik: Hook → Terim → Mekanizma → Kapanış"
+    },
+    {
+      "id": "hikaye_cozulme_terim_sonda",
+      "ad": "Ters Piramit: Sahne/Hikâye → Çözülme → Terim Sonda"
+    },
+    {
+      "id": "yanlis_yargi_kanit_uygulama",
+      "ad": "Çürütme: Yanlış İnanış → Kanıt → Günlük Uygulama"
+    },
+    {
+      "id": "soru_iki_yol_sentez",
+      "ad": "Karşılaştırma: Tek Soru → İki Farklı Yol → Sentez"
+    },
+    {
+      "id": "tek_sahne_gozlem_yansitma",
+      "ad": "Vaka: Tek Sahne Gözlem → Kırılma → İzleyiciye Yansıtma"
+    }
+  ],
+  "term_reveal_points": ["acilis", "ortada", "sonda"],
+  "hook_types": [
+    { "id": "soru", "ad": "Doğrudan Soru" },
+    { "id": "sok_bilgi", "ad": "Tek Cümlelik Şok Bilgi" },
+    { "id": "mini_sahne", "ad": "Günlük Hayat Mini Sahne" },
+    { "id": "yanlis_inanis", "ad": "Yaygın Yanlış İnanış" },
+    { "id": "sayi_zaman_vurgusu", "ad": "Çarpıcı Sayı / Zaman Vurgusu" },
+    { "id": "tarihi_an", "ad": "Tarihî Bir An / Olay Açılışı" }
+  ],
+  "editing_rhythms": [
+    {
+      "id": "rhythm_whip_tempo",
+      "ad": "Hızlı Whip-Pan Akışı",
+      "kesme_sikligi_sn": 3.2,
+      "zoom_stili": "yavas_yaklasma_ve_hizli_whip",
+      "gecis_turu": "whip_pan",
+      "tempo_egrisi": "hizli_baslangic_sik_gecis"
+    },
+    {
+      "id": "rhythm_steady_glide",
+      "ad": "Sürekli Kayma ve Yumuşak İtme",
+      "kesme_sikligi_sn": 4.2,
+      "zoom_stili": "surekli_drift_push_in",
+      "gecis_turu": "glide_pan",
+      "tempo_egrisi": "dengeli_yukselis"
+    },
+    {
+      "id": "rhythm_punch_zoom",
+      "ad": "Vurgulu Mikro Zoom Ritimli",
+      "kesme_sikligi_sn": 3.0,
+      "zoom_stili": "kelime_vurgulu_mikro_zoom",
+      "gecis_turu": "reverse_whip_in",
+      "tempo_egrisi": "staccato_doruk"
+    },
+    {
+      "id": "rhythm_split_contrast",
+      "ad": "Karşılaştırma Açı Değişimi",
+      "kesme_sikligi_sn": 3.5,
+      "zoom_stili": "iki_yuz_arasi_salinim",
+      "gecis_turu": "snap_pan",
+      "tempo_egrisi": "ikili_ritim"
+    },
+    {
+      "id": "rhythm_rewind_arc",
+      "ad": "Geri Sarma ve Katmanlı Açılış",
+      "kesme_sikligi_sn": 3.4,
+      "zoom_stili": "hizli_geri_cekilme_ve_yakinlasma",
+      "gecis_turu": "rewind_whip",
+      "tempo_egrisi": "doruk_basi_sonra_cozum"
+    },
+    {
+      "id": "rhythm_orbit_focus",
+      "ad": "Yörünge Kaydırma Odaklı",
+      "kesme_sikligi_sn": 4.0,
+      "zoom_stili": "hafif_yanal_kayma_truck",
+      "gecis_turu": "smooth_dolly",
+      "tempo_egrisi": "merak_artisi"
+    },
+    {
+      "id": "rhythm_scene_hop",
+      "ad": "Sık Mekan Atlama",
+      "kesme_sikligi_sn": 2.8,
+      "zoom_stili": "dinamik_dolly_in",
+      "gecis_turu": "whip_zoom",
+      "tempo_egrisi": "yuksek_tempo"
+    },
+    {
+      "id": "rhythm_story_breath",
+      "ad": "Nefesli Hikâye Kurgusu",
+      "kesme_sikligi_sn": 4.5,
+      "zoom_stili": "duygusal_yakin_plan_gecisi",
+      "gecis_turu": "cross_glide",
+      "tempo_egrisi": "sakin_giris_guclu_doruk"
+    }
+  ],
+  "long_editing_rhythms": [
+    {
+      "id": "long_rhythm_calm_doc",
+      "ad": "Sakin Belgesel Akışı",
+      "kesme_sikligi_sn": 14.0,
+      "scene_duration_target_sec": { "min": 10, "max": 18 },
+      "zoom_stili": "yavas_surekli_itme_ve_yanal_kayma",
+      "gecis_turu": "smooth_dolly",
+      "tempo_egrisi": "sakin_nefesli_derinlesen"
+    },
+    {
+      "id": "long_rhythm_chapter_glide",
+      "ad": "Bölüm Aralıklı Yumuşak Kayma",
+      "kesme_sikligi_sn": 16.0,
+      "scene_duration_target_sec": { "min": 12, "max": 20 },
+      "zoom_stili": "yavas_pan_ve_genis_kapanis",
+      "gecis_turu": "cross_glide",
+      "tempo_egrisi": "dengeli_uzun_anlati"
+    },
+    {
+      "id": "long_rhythm_case_study",
+      "ad": "Vaka İnceleme Ritmi",
+      "kesme_sikligi_sn": 12.5,
+      "scene_duration_target_sec": { "min": 10, "max": 16 },
+      "zoom_stili": "orta_plandan_yakin_plana_yavas_gecis",
+      "gecis_turu": "glide_pan",
+      "tempo_egrisi": "analitik_tirmans"
+    },
+    {
+      "id": "long_rhythm_contrast_arc",
+      "ad": "Uzun Karşılaştırma Akışı",
+      "kesme_sikligi_sn": 15.0,
+      "scene_duration_target_sec": { "min": 11, "max": 19 },
+      "zoom_stili": "iki_sahne_arasi_sakin_salinim",
+      "gecis_turu": "smooth_dolly",
+      "tempo_egrisi": "bolumlu_analiz"
+    }
+  ]
+}

@@ -1,0 +1,330 @@
+{
+  "version": "1.0.0",
+  "updated_at": "2026-12-06T11:25:38.930Z",
+  "topics": [
+    {
+      "konu": "Batık Maliyet Yanılgısı (Sunk Cost Fallacy — Arkes & Blumer, 1985)",
+      "durum": "islendi",
+      "video_id": "legacy_batik-maliyet",
+      "story_slug": "batik-maliyet",
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    },
+    {
+      "konu": "1518 Strasbourg Dans Vebası (Duygusal Bulaşma / Kitlesel Stres)",
+      "durum": "islendi",
+      "video_id": "legacy_dans-vebasi",
+      "story_slug": "dans-vebasi",
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    },
+    {
+      "konu": "Dunning-Kruger Etkisi (1995 McArthur Wheeler + 1999 Cornell Üniversitesi Deneyi)",
+      "durum": "islendi",
+      "video_id": "legacy_dunning-kruger",
+      "story_slug": "dunning-kruger",
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    },
+    {
+      "konu": "2014 Virginia Üniversitesi Elektrik Şoku Deneyi & Sıkıntıdan Kaçınma",
+      "durum": "islendi",
+      "video_id": "legacy_elektrik-soku-deneyi",
+      "story_slug": "elektrik-soku-deneyi",
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    },
+    {
+      "konu": "1966 MIT ELIZA Deneyi & ELIZA Etkisi",
+      "durum": "islendi",
+      "video_id": "legacy_eliza-etkisi",
+      "story_slug": "eliza-etkisi",
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    },
+    {
+      "konu": "Gottman'ın \"Dört Atlısı\" (1990'lar Aşk Laboratuvarı — John Gottman)",
+      "durum": "islendi",
+      "video_id": "legacy_gottman-dort-atlisi",
+      "story_slug": "gottman-dort-atlisi",
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    },
+    {
+      "konu": "Hoovering — Geri Vakumlama Taktiği",
+      "durum": "islendi",
+      "video_id": "legacy_hoovering",
+      "story_slug": "hoovering",
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    },
+    {
+      "konu": "Delhi Kobra Ödülü & Kobra Etkisi (Cobra Effect)",
+      "durum": "islendi",
+      "video_id": "legacy_kobra-etkisi",
+      "story_slug": "kobra-etkisi",
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    },
+    {
+      "konu": "1943 Kurşunlu Uçaklar & Abraham Wald (Hayatta Kalma Yanılgısı)",
+      "durum": "islendi",
+      "video_id": "legacy_kursunlu-ucaklar",
+      "story_slug": "kursunlu-ucaklar",
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    },
+    {
+      "konu": "1966 Elliot Aronson Pratfall Etkisi (Kusurlu Olma Çekiciliği)",
+      "durum": "islendi",
+      "video_id": "legacy_pratfall-etkisi",
+      "story_slug": "pratfall-etkisi",
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    },
+    {
+      "konu": "Psikolojik Yansıtma (Projection)",
+      "durum": "islendi",
+      "video_id": "legacy_psikolojik-yansitma",
+      "story_slug": "psikolojik-yansitma",
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    },
+    {
+      "konu": "1847 El Yıkama Skandalı & Semmelweis Refleksi",
+      "durum": "islendi",
+      "video_id": "legacy_semmelweis-refleksi",
+      "story_slug": "semmelweis-refleksi",
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    },
+    {
+      "konu": "1973 Stockholm Banka Soygunu & Stockholm Sendromu",
+      "durum": "islendi",
+      "video_id": "legacy_stockholm-sendromu",
+      "story_slug": "stockholm-sendromu",
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    },
+    {
+      "konu": "Taze Başlangıç Etkisi & Sahte Umut Sendromu — 2027 Yılbaşı Özel",
+      "durum": "islendi",
+      "video_id": "legacy_taze-baslangic-2027",
+      "story_slug": "taze-baslangic-2027",
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    },
+    {
+      "konu": "1973 Tuvalet Kâğıdı Paniği & Kendini Gerçekleştiren Kehanet",
+      "durum": "islendi",
+      "video_id": "legacy_tuvalet-kagidi-panigi",
+      "story_slug": "tuvalet-kagidi-panigi",
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    },
+    {
+      "konu": "Gaslighting + Lovebombing",
+      "durum": "islendi",
+      "video_id": null,
+      "story_slug": null,
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    },
+    {
+      "konu": "DARVO",
+      "durum": "islendi",
+      "video_id": null,
+      "story_slug": null,
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    },
+    {
+      "konu": "İKEA Etkisi",
+      "durum": "islendi",
+      "video_id": null,
+      "story_slug": null,
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    },
+    {
+      "konu": "Diderot Etkisi",
+      "durum": "islendi",
+      "video_id": null,
+      "story_slug": null,
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    },
+    {
+      "konu": "Zeigarnik Etkisi",
+      "durum": "islendi",
+      "video_id": null,
+      "story_slug": null,
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    },
+    {
+      "konu": "Spotlight Etkisi",
+      "durum": "islendi",
+      "video_id": null,
+      "story_slug": null,
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    },
+    {
+      "konu": "Narsisizm",
+      "durum": "islendi",
+      "video_id": null,
+      "story_slug": null,
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    },
+    {
+      "konu": "Ben Franklin Etkisi",
+      "durum": "islendi",
+      "video_id": null,
+      "story_slug": null,
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    },
+    {
+      "konu": "Halo Etkisi",
+      "durum": "islendi",
+      "video_id": null,
+      "story_slug": null,
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    },
+    {
+      "konu": "Seyirci Etkisi",
+      "durum": "islendi",
+      "video_id": null,
+      "story_slug": null,
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    },
+    {
+      "konu": "Breadcrumbing",
+      "durum": "islendi",
+      "video_id": null,
+      "story_slug": null,
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    },
+    {
+      "konu": "Barnum (Forer) Etkisi",
+      "durum": "islendi",
+      "video_id": null,
+      "story_slug": null,
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    },
+    {
+      "konu": "Asch Uyum Deneyi (Sürü Psikolojisi)",
+      "durum": "islendi",
+      "video_id": null,
+      "story_slug": null,
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    },
+    {
+      "konu": "1518 Dans Vebası (Kitlesel Psikojenik Hastalık)",
+      "durum": "islendi",
+      "video_id": null,
+      "story_slug": null,
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    },
+    {
+      "konu": "1943 Kurşunlu Uçaklar & Abraham Wald (Hayatta Kalma Yanılgısı / Survivorship Bias)",
+      "durum": "islendi",
+      "video_id": null,
+      "story_slug": null,
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    },
+    {
+      "konu": "1973 Tuvalet Kâğıdı Paniği & Kendini Gerçekleştiren Kehanet (Self-Fulfilling Prophecy)",
+      "durum": "islendi",
+      "video_id": null,
+      "story_slug": null,
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    },
+    {
+      "konu": "Taze Başlangıç Etkisi & Sahte Umut Sendromu (Dai-Milkman-Riis 2014 + Polivy & Herman 2002) — 2027 Yılbaşı Özel",
+      "durum": "islendi",
+      "video_id": null,
+      "story_slug": null,
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    },
+    {
+      "konu": "1966 MIT ELIZA Deneyi & ELIZA Etkisi (Yapay Empati)",
+      "durum": "islendi",
+      "video_id": null,
+      "story_slug": null,
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    },
+    {
+      "konu": "Gottman'ın 4 Atlısı (İlişki Psikolojisi)",
+      "durum": "islendi",
+      "video_id": null,
+      "story_slug": null,
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    },
+    {
+      "konu": "Psikolojik Yansıtma (Projection — Klasik Psikanaliz & Modern Sosyal Psikoloji)",
+      "durum": "islendi",
+      "video_id": null,
+      "story_slug": null,
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    },
+    {
+      "konu": "2014 Virginia Üniversitesi Elektrik Şoku Deneyi & Sıkıntıdan Kaçınma (Sessizliğe Tahammülsüzlük)",
+      "durum": "islendi",
+      "video_id": null,
+      "story_slug": null,
+      "format": "short",
+      "legacy": true,
+      "derived_shorts": []
+    }
+  ]
+}
