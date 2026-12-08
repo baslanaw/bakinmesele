@@ -1,0 +1,20 @@
+{
+  "name": "goruldu-story",
+  "source": "stories/goruldu-v2/out/goruldu-v2_final.mp4",
+  "music": "stories/goruldu-v2/audio/music.wav",
+  "musicFrom": 446.0,
+  "logo": "stories/goruldu-v2/assets/kanal_logo.jpg",
+  "clipDur": 3.2,
+  "xfade": 0.25,
+  "beats": [
+    { "t": 9.6,   "cropX": 352, "lines": ["GÖRÜLDÜ ACISI", "SANDIĞIN DEĞİL"], "hi": [1] },
+    { "t": 90.2,  "cropX": 330, "lines": ["4 TEMEL İHTİYAÇ", "ANINDA SARSILIR"], "hi": [1] },
+    { "t": 152.6, "cropX": 330, "lines": ["BEYNİNDE ALARM", "ÇALIYOR"], "hi": [1] },
+    { "t": 352.4, "cropX": 352, "lines": ["KAÇMAK İÇİN", "TİKİ KAPATIYORUZ"], "hi": [1] },
+    { "t": 312.35, "cropX": 560, "lines": ["ASIL SEBEP NE?", "CEVABI VİDEODA"], "hi": [1] }
+  ],
+  "tag": "YENİ VİDEO",
+  "cta": "TAM VİDEOYU İZLE",
+  "sub": "8 dk • Deneyler ve çözüm",
+  "channel": "Bakın, mesele..."
+}
