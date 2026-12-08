@@ -13,8 +13,8 @@ let inst = null;
 export function setup(ctx) {
   inst = buildChapterScene(ctx, {
     wall: '#dfece6', sideWall: '#c6dcd2', floor: '#cfa97c', ceil: '#eff6f2',
-    accent: '#2c6b58', trim: '#4d78a6', board: '#f2ede4',
-    mascotX: -1.05, sideX: 1.05, seed: 303, sideExpr: 'smile', sideLook: LOOK.sideCh03,
+    accent: '#2c6b58', trim: '#4d78a6', boardTop: '#3a4a88', boardBot: '#56458a',
+    mascotX: -1.00, sideX: 1.00, seed: 303, sideExpr: 'smile', sideLook: LOOK.sideCh03,
   });
 }
 export function frame(tLocal, ctx) { return inst.frame(tLocal, ctx); }

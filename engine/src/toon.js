@@ -1043,6 +1043,7 @@ function drawMascot(toon, g, L, p) {
   const wMid = L.headW || 368;
   const wLow = L.bodyW || 384;
   const suitY = topY + 286;                          // kafa / ceket omuz sınırı
+  toon.headC = { y: topY + 150, rx: wMid / 2, ry: 150 };   // balon/etiket bağlantısı için kafa merkezi + yarıçap (tasarım alanı)
   const inkW = 10.5;
 
   // 1. Pantolon ve siyah klasik ayakkabılar (gövde arkasında)
@@ -1402,11 +1403,13 @@ export class Toon {
   //         hat, hatColor, beard, beardLen, mustache, hair, height, neutralShadow, armLock }
   constructor(look, scene) {
     this.look = look;
-    this.c = document.createElement('canvas'); this.c.width = CW * RES; this.c.height = CH * RES; this.g = this.c.getContext('2d');
+    // Yan pay (MX): uzanan kol/eldiven tuval kenarında KESİLMEZ (MASTER §17 "eller kesilmez"). Çizim koordinatları değişmez.
+    this.mx = look.body === 'mascot' ? 300 : 150;
+    this.c = document.createElement('canvas'); this.c.width = (CW + 2 * this.mx) * RES; this.c.height = CH * RES; this.g = this.c.getContext('2d');
     this.tex = new THREE.CanvasTexture(this.c); this.tex.colorSpace = THREE.SRGBColorSpace; this.tex.anisotropy = 8;
     const H = look.height || 1.72, px = H / (SOLE - 84);
     this.px = px;
-    const geo = new THREE.PlaneGeometry(CW * px, CH * px); geo.translate(0, (CH / 2 - (CH - SOLE - TOP)) * px, 0);
+    const geo = new THREE.PlaneGeometry((CW + 2 * this.mx) * px, CH * px); geo.translate(0, (CH / 2 - (CH - SOLE - TOP)) * px, 0);
     this.mat = new THREE.MeshBasicMaterial({ map: this.tex, transparent: true, depthWrite: true, alphaTest: .02, side: THREE.DoubleSide });
     this.mesh = new THREE.Mesh(geo, this.mat); this.mesh.layers.set(1);
     // MASTER-KURALLAR §4.4: Zemin gölgesi sabit, yumuşak ve nötr (mor parıltı / glow yok)
@@ -1465,7 +1468,7 @@ export class Toon {
     const key = JSON.stringify(p, (k, v) => typeof v === 'number' ? Math.round(v * 40) / 40 : v);
     if (key === this.key) return; this.key = key;
     const g = this.g, L = this.look;
-    g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, CW * RES, CH * RES); g.setTransform(RES, 0, 0, RES, 0, TOP * RES);
+    g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, this.c.width, this.c.height); g.setTransform(RES, 0, 0, RES, this.mx * RES, TOP * RES);
     const cx = CW / 2, lit = p.lit ?? -1;
     g.translate(cx, SOLE); if (p.flip) g.scale(-1, 1); g.rotate((p.lean || 0) * D2R); g.translate(-cx, -SOLE);
     if (L.body === 'mascot') {
@@ -1476,6 +1479,7 @@ export class Toon {
     const hw = L.headW || 276, hh = L.headH || 258;     // 3.5 heads tall
     const seated = !!p.seated;                           // Global oturma pozu: gövde koltuğa oturur, dizler öne bükülür!
     const bob = (p.bob || 0) + (seated ? 115 : 0);
+    this.headC = { y: 200 + bob, rx: hw / 2, ry: hh / 2 };   // balon/etiket bağlantısı: gerçek kafa merkezi (oturunca aşağı iner)
     const sit = L.body === 'sit', dress = L.body === 'dress', tunic = L.body === 'tunic', robe = L.body === 'robe' || dress || sit;
     const bodyTop = 306 + bob;
     const bodyBot = seated

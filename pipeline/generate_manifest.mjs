@@ -223,6 +223,7 @@ function buildProductionLog({ manifest, logDir, sourcesFileNote = '' }) {
       `- **Anlatım Yapısı:** ${manifest.narrative_structure_label || manifest.narrative_structure}`,
       `- **İskelet / Terim Açılışı:** ${manifest.skeleton_type} / ${manifest.term_reveal_point}`,
       `- **Hook Türü:** ${manifest.hook_type}`,
+      `- **Anlatı Türü:** ${manifest.narrative_type}`,
       `- **Yerleşim:** ${manifest.layout_preset_id} (${manifest.mascot_position}, ${manifest.shot_profile})`,
       `- **Kurgu Ritmi:** ${manifest.editing_rhythm?.ad || manifest.editing_rhythm?.id || ''}`,
       `- **Seslendirme:** ${voiceHint}`,
@@ -590,6 +591,19 @@ export function generateManifest(options = {}) {
   );
   const pickedHookType = pickOne(rng, hookTypePool.length > 0 ? hookTypePool : (nd.hook_types || []));
 
+  // Bölüm 14.1: anlatı türü rotasyonu (ardışık aynı yok, son 6'da en az 3 farklı tür)
+  const NT_WINDOW = 6;
+  const ntAll = nd.narrative_types || [];
+  const ntRecent = history.slice(-(NT_WINDOW - 1)).map((m) => m.narrative_type).filter(isKnownValue);
+  const ntLast = ntRecent.length > 0 ? ntRecent[ntRecent.length - 1] : null;
+  let ntPool = ntAll.filter((t) => t.id !== ntLast);
+  // Son 5'te yalnızca 2 tür varsa, yeni (kullanılmamış) türü zorla
+  if (new Set(ntRecent).size < 2 && ntRecent.length >= NT_WINDOW - 1) {
+    const fresh = ntPool.filter((t) => !ntRecent.includes(t.id));
+    if (fresh.length > 0) ntPool = fresh;
+  }
+  const pickedNarrativeType = pickOne(rng, ntPool.length > 0 ? ntPool : ntAll);
+
   const recentTerms = history
     .slice(-(TERM_REVEAL_WINDOW - 1))
     .map((m) => m.term_reveal_point)
@@ -765,6 +779,7 @@ export function generateManifest(options = {}) {
     skeleton_type: pickedSkeleton.id,
     term_reveal_point: pickedTermReveal,
     hook_type: pickedHookType.id,
+    narrative_type: pickedNarrativeType ? pickedNarrativeType.id : undefined,
     uses_signature_phrase: Boolean(usesSignaturePhrase),
     signature_phrase_allowed: !recentSignatureUsed,
     hook_text: hookText || `${konu}: İlk anda fark edilmeyen detay ne?`,

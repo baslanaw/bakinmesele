@@ -7,13 +7,22 @@ from transformers import pipeline
 
 wav, script, out = sys.argv[1], sys.argv[2], sys.argv[3]
 lang = sys.argv[4] if len(sys.argv) > 4 else 'turkish'
-dev = 'cuda' if torch.cuda.is_available() else 'cpu'
-p = pipeline('automatic-speech-recognition', model='openai/whisper-large-v3-turbo', device=dev,
-             torch_dtype=torch.float16 if dev == 'cuda' else torch.float32)
-y, _ = librosa.load(wav, sr=16000)
-r = p({'raw': y, 'sampling_rate': 16000}, return_timestamps='word', chunk_length_s=30,
-      generate_kwargs={'language': lang})
-heard = [{'w': c['text'].strip(), 's': c['timestamp'][0], 'e': c['timestamp'][1]} for c in r['chunks'] if c['text'].strip()]
+import os
+if os.environ.get('KELIME_BACKEND') == 'faster':
+    # Hızlı yol (CPU/int8): KELIME_BACKEND=faster [KELIME_MODEL=small|medium|large-v3-turbo]
+    from faster_whisper import WhisperModel
+    model = WhisperModel(os.environ.get('KELIME_MODEL', 'small'), device='cpu', compute_type='int8')
+    y = librosa.load(wav, sr=16000)[0]
+    segs, _ = model.transcribe(y, language='tr' if lang == 'turkish' else lang, word_timestamps=True, vad_filter=False, beam_size=1)
+    heard = [{'w': w.word.strip(), 's': w.start, 'e': w.end} for sg in segs for w in sg.words if w.word.strip()]
+else:
+    dev = 'cuda' if torch.cuda.is_available() else ('mps' if torch.backends.mps.is_available() else 'cpu')
+    p = pipeline('automatic-speech-recognition', model='openai/whisper-large-v3-turbo', device=dev,
+                 torch_dtype=torch.float16 if dev in ('cuda', 'mps') else torch.float32)
+    y, _ = librosa.load(wav, sr=16000)
+    r = p({'raw': y, 'sampling_rate': 16000}, return_timestamps='word', chunk_length_s=30,
+          generate_kwargs={'language': lang})
+    heard = [{'w': c['text'].strip(), 's': c['timestamp'][0], 'e': c['timestamp'][1]} for c in r['chunks'] if c['text'].strip()]
 
 def norm(w): return re.sub(r"[^\wçğıöşüâîû]", '', w.lower().replace('İ', 'i').replace('I', 'ı'))
 words = open(script, encoding='utf-8').read().split()

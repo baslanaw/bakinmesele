@@ -11,7 +11,7 @@ import { deriveShortsFromLong } from './derive_shorts.mjs';
 import { deriveCarouselFromLong } from './derive_carousel.mjs';
 import { generateVarietyReport, formatVarietyReport } from './report_variety.mjs';
 import { computeChapterHash, writeChapterHash, shouldSkipChapter } from './chapter_cache.mjs';
-import { fovForSameHorizontal, fovForFormat, scaleX, safeZone, clampBoxToSafeZone } from '../engine/src/aspect.js';
+import { fovForSameHorizontal, fovForFormat, scaleX, charScaleForFormat, camForFormat, projectCharBounds, safeZone, clampBoxToSafeZone } from '../engine/src/aspect.js';
 
 let passed = 0;
 let failed = 0;
@@ -440,6 +440,32 @@ try {
     assert.ok(clamped.x >= zLong.left && clamped.y + clamped.h <= zLong.bottom);
   });
 
+  test('Dikey kadraj doluluğu: karakter grubu yüksekliği >= %35, genişlik >= %70, taşma yok', () => {
+    const baseCam = { t: 0, pos: [0, 1.48, 5.4], look: [0, 1.15, -0.4], fov: 44, drift: 0.10 };
+    const mScaleShort = charScaleForFormat(0.84, 'short');
+    const sScaleShort = charScaleForFormat(0.86, 'short');
+    assert.ok(mScaleShort >= 0.84 * 1.3 && mScaleShort <= 0.84 * 1.5, 'Dikey karakter ölçeği ~1.3-1.5x olmalı');
+
+    const shortChars = [
+      { x: scaleX(0.98, 'short'), y: 0, z: -0.25, halfW: 0.39 * mScaleShort, height: 1.52 * mScaleShort },
+      { x: scaleX(-0.98, 'short'), y: 0, z: -0.55, halfW: 0.39 * sScaleShort, height: 1.68 * sScaleShort },
+    ];
+    const bShort = projectCharBounds(shortChars, baseCam, 'short');
+    assert.equal(bShort.anyClipped, false, `Dikey kadrajda karakter taşmamalı: ${JSON.stringify(bShort)}`);
+    assert.ok(bShort.heightFill >= 0.35, `Dikey karakter grubu yüksekliği >= %35 olmalı (mevcut: ${(bShort.heightFill * 100).toFixed(1)}%)`);
+    assert.ok(bShort.widthFill >= 0.70, `Dikey karakter grubu genişliği >= %70 olmalı (mevcut: ${(bShort.widthFill * 100).toFixed(1)}%)`);
+    assert.ok(bShort.minV >= 0.24 && bShort.maxV <= 0.80, `Karakter grubu ~%30-%75 bandında olmalı (${bShort.minV}..${bShort.maxV})`);
+
+    // Yatay kadrajın bozulmadığını doğrula
+    const longChars = [
+      { x: scaleX(1.05, 'long'), y: 0, z: -0.25, halfW: 0.34 * 0.84, height: 1.52 * 0.84 },
+      { x: scaleX(-1.05, 'long'), y: 0, z: -0.55, halfW: 0.34 * 0.86, height: 1.68 * 0.86 },
+    ];
+    const bLong = projectCharBounds(longChars, baseCam, 'long');
+    assert.equal(bLong.anyClipped, false, 'Yatay kadrajda karakter taşmamalı');
+    assert.equal(charScaleForFormat(0.84, 'long'), 0.84, 'Yatay karakter ölçeği değişmemeli');
+  });
+
   test('derive_shorts.mjs: boş hook, >9 kelime hook ve legacy benzer hook reddi', () => {
     const longPath = path.join(tmpManifests, 'video_long_v2_01.json');
     const badDir = path.join(tmpRoot, 'derive_neg');
@@ -504,7 +530,7 @@ try {
     assert.ok(Number(probe) >= 1.9, `0.65s duraklama korunmalıydı, çıkan süre: ${probe}s`);
   });
 
-  test('engine/audio/mix.py: uzun video silence_beat ducking + salt TTS uyarısı', () => {
+  test('engine/audio/mix.py: uzun video silence_beat ducking (salt TTS uyarısız)', () => {
     const pyBin = fs.existsSync(path.join(ROOT_DIR, '.venv/bin/python')) ? path.join(ROOT_DIR, '.venv/bin/python') : 'python3';
     const longMixDir = path.join(tmpRoot, 'long_mix_story');
     fs.mkdirSync(path.join(longMixDir, 'audio'), { recursive: true });
@@ -522,7 +548,7 @@ try {
     }));
     const proc = spawnSync(pyBin, ['engine/audio/mix.py', longMixDir, '--manifest', longDemoM], { cwd: ROOT_DIR, encoding: 'utf8' });
     assert.equal(proc.status, 0, `mix.py uzun video hatası: ${proc.stderr}`);
-    assert.ok(proc.stderr.includes('UYARI:'), 'Tamamen TTS uzun video için uyarı basılmalı');
+    assert.ok(!proc.stderr.includes('UYARI:'), `Tamamen TTS uzun video için uyarı basılmamalı, gelen: ${proc.stderr}`);
     assert.ok(fs.existsSync(path.join(longMixDir, 'audio', 'mix.wav')));
   });
 

@@ -112,14 +112,36 @@
       "ad": "Vaka: Tek Sahne Gözlem → Kırılma → İzleyiciye Yansıtma"
     }
   ],
-  "term_reveal_points": ["acilis", "ortada", "sonda"],
+  "term_reveal_points": [
+    "acilis",
+    "ortada",
+    "sonda"
+  ],
   "hook_types": [
-    { "id": "soru", "ad": "Doğrudan Soru" },
-    { "id": "sok_bilgi", "ad": "Tek Cümlelik Şok Bilgi" },
-    { "id": "mini_sahne", "ad": "Günlük Hayat Mini Sahne" },
-    { "id": "yanlis_inanis", "ad": "Yaygın Yanlış İnanış" },
-    { "id": "sayi_zaman_vurgusu", "ad": "Çarpıcı Sayı / Zaman Vurgusu" },
-    { "id": "tarihi_an", "ad": "Tarihî Bir An / Olay Açılışı" }
+    {
+      "id": "soru",
+      "ad": "Doğrudan Soru"
+    },
+    {
+      "id": "sok_bilgi",
+      "ad": "Tek Cümlelik Şok Bilgi"
+    },
+    {
+      "id": "mini_sahne",
+      "ad": "Günlük Hayat Mini Sahne"
+    },
+    {
+      "id": "yanlis_inanis",
+      "ad": "Yaygın Yanlış İnanış"
+    },
+    {
+      "id": "sayi_zaman_vurgusu",
+      "ad": "Çarpıcı Sayı / Zaman Vurgusu"
+    },
+    {
+      "id": "tarihi_an",
+      "ad": "Tarihî Bir An / Olay Açılışı"
+    }
   ],
   "editing_rhythms": [
     {
@@ -192,7 +214,10 @@
       "id": "long_rhythm_calm_doc",
       "ad": "Sakin Belgesel Akışı",
       "kesme_sikligi_sn": 14.0,
-      "scene_duration_target_sec": { "min": 10, "max": 18 },
+      "scene_duration_target_sec": {
+        "min": 10,
+        "max": 18
+      },
       "zoom_stili": "yavas_surekli_itme_ve_yanal_kayma",
       "gecis_turu": "smooth_dolly",
       "tempo_egrisi": "sakin_nefesli_derinlesen"
@@ -201,7 +226,10 @@
       "id": "long_rhythm_chapter_glide",
       "ad": "Bölüm Aralıklı Yumuşak Kayma",
       "kesme_sikligi_sn": 16.0,
-      "scene_duration_target_sec": { "min": 12, "max": 20 },
+      "scene_duration_target_sec": {
+        "min": 12,
+        "max": 20
+      },
       "zoom_stili": "yavas_pan_ve_genis_kapanis",
       "gecis_turu": "cross_glide",
       "tempo_egrisi": "dengeli_uzun_anlati"
@@ -210,7 +238,10 @@
       "id": "long_rhythm_case_study",
       "ad": "Vaka İnceleme Ritmi",
       "kesme_sikligi_sn": 12.5,
-      "scene_duration_target_sec": { "min": 10, "max": 16 },
+      "scene_duration_target_sec": {
+        "min": 10,
+        "max": 16
+      },
       "zoom_stili": "orta_plandan_yakin_plana_yavas_gecis",
       "gecis_turu": "glide_pan",
       "tempo_egrisi": "analitik_tirmans"
@@ -219,10 +250,39 @@
       "id": "long_rhythm_contrast_arc",
       "ad": "Uzun Karşılaştırma Akışı",
       "kesme_sikligi_sn": 15.0,
-      "scene_duration_target_sec": { "min": 11, "max": 19 },
+      "scene_duration_target_sec": {
+        "min": 11,
+        "max": 19
+      },
       "zoom_stili": "iki_sahne_arasi_sakin_salinim",
       "gecis_turu": "smooth_dolly",
       "tempo_egrisi": "bolumlu_analiz"
+    }
+  ],
+  "narrative_types": [
+    {
+      "id": "vaka_hikayesi",
+      "ad": "Vaka Hikayesi (somut kişi/durum üzerinden kavram)"
+    },
+    {
+      "id": "mit_curutme",
+      "ad": "Mit Çürütme (Yanlış bildiğimiz...)"
+    },
+    {
+      "id": "deney_canlandirma",
+      "ad": "Deney Canlandırması (yıl + araştırmacı + bulgu)"
+    },
+    {
+      "id": "yanlis_anlasilan_kavram",
+      "ad": "Yanlış Anlaşılan Kavram (nerede kötüye kullanılıyor)"
+    },
+    {
+      "id": "tek_soru_net_cevap",
+      "ad": "Tek Soru - Net Cevap"
+    },
+    {
+      "id": "gunluk_cumle_alt_metni",
+      "ad": "Günlük Cümle Alt Metni"
     }
   ]
 }

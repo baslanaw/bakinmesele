@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-06T11:25:38.930Z",
+  "updated_at": "2026-12-06T12:17:00.000Z",
   "topics": [
     {
       "konu": "Batık Maliyet Yanılgısı (Sunk Cost Fallacy — Arkes & Blumer, 1985)",
@@ -325,6 +325,17 @@
       "format": "short",
       "legacy": true,
       "derived_shorts": []
+    },
+    {
+      "konu": "Festinger — When Prophecy Fails (bilişsel uyumsuzluk)",
+      "durum": "planlandi",
+      "video_id": "kehanet_pilot",
+      "story_slug": "kehanet-pilot",
+      "format": "long",
+      "legacy": false,
+      "derived_shorts": [
+        "kehanet_pilot_reel_ch03"
+      ]
     }
   ]
 }

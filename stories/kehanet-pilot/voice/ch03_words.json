@@ -1,0 +1,405 @@
+{
+ "words": [
+  {
+   "word": "Gece",
+   "start": 0.09,
+   "end": 0.39
+  },
+  {
+   "word": "yarısı",
+   "start": 0.39,
+   "end": 0.69
+  },
+  {
+   "word": "geldi.",
+   "start": 0.69,
+   "end": 1.39
+  },
+  {
+   "word": "Uçan",
+   "start": 1.39,
+   "end": 1.81
+  },
+  {
+   "word": "daire",
+   "start": 1.81,
+   "end": 2.11
+  },
+  {
+   "word": "gelmedi.",
+   "start": 2.11,
+   "end": 2.85
+  },
+  {
+   "word": "20",
+   "start": 3.03,
+   "end": 3.17
+  },
+  {
+   "word": "Aralık",
+   "start": 3.17,
+   "end": 3.57
+  },
+  {
+   "word": "gecesi",
+   "start": 3.57,
+   "end": 4.03
+  },
+  {
+   "word": "grup",
+   "start": 4.03,
+   "end": 4.29
+  },
+  {
+   "word": "bir",
+   "start": 4.29,
+   "end": 4.55
+  },
+  {
+   "word": "aradaydı.",
+   "start": 4.55,
+   "end": 5.21
+  },
+  {
+   "word": "Uzaylılara",
+   "start": 5.35,
+   "end": 5.91
+  },
+  {
+   "word": "engel",
+   "start": 5.91,
+   "end": 6.25
+  },
+  {
+   "word": "olmasın",
+   "start": 6.25,
+   "end": 6.69
+  },
+  {
+   "word": "diye,",
+   "start": 6.69,
+   "end": 6.89
+  },
+  {
+   "word": "üyeler",
+   "start": 6.89,
+   "end": 7.51
+  },
+  {
+   "word": "metal",
+   "start": 7.51,
+   "end": 7.79
+  },
+  {
+   "word": "eşyalarını",
+   "start": 7.79,
+   "end": 8.43
+  },
+  {
+   "word": "çıkarmıştı.",
+   "start": 8.43,
+   "end": 9.19
+  },
+  {
+   "word": "Gece",
+   "start": 9.41,
+   "end": 9.65
+  },
+  {
+   "word": "yarısını",
+   "start": 9.65,
+   "end": 10.07
+  },
+  {
+   "word": "beş",
+   "start": 10.07,
+   "end": 10.31
+  },
+  {
+   "word": "dakika",
+   "start": 10.31,
+   "end": 10.63
+  },
+  {
+   "word": "geçe,",
+   "start": 10.63,
+   "end": 11.21
+  },
+  {
+   "word": "odadaki",
+   "start": 11.21,
+   "end": 11.67
+  },
+  {
+   "word": "bir",
+   "start": 11.67,
+   "end": 11.83
+  },
+  {
+   "word": "saat",
+   "start": 11.83,
+   "end": 12.15
+  },
+  {
+   "word": "hâlâ",
+   "start": 12.15,
+   "end": 12.87
+  },
+  {
+   "word": "23.55'i",
+   "start": 12.87,
+   "end": 13.59
+  },
+  {
+   "word": "gösteriyordu.",
+   "start": 13.59,
+   "end": 14.47
+  },
+  {
+   "word": "Beş",
+   "start": 14.59,
+   "end": 14.79
+  },
+  {
+   "word": "dakika",
+   "start": 14.79,
+   "end": 15.07
+  },
+  {
+   "word": "sonra",
+   "start": 15.07,
+   "end": 15.51
+  },
+  {
+   "word": "ikinci",
+   "start": 15.51,
+   "end": 16.11
+  },
+  {
+   "word": "saat",
+   "start": 16.11,
+   "end": 16.43
+  },
+  {
+   "word": "on",
+   "start": 16.43,
+   "end": 16.71
+  },
+  {
+   "word": "ikiyi",
+   "start": 16.71,
+   "end": 16.99
+  },
+  {
+   "word": "çaldı.",
+   "start": 16.99,
+   "end": 17.53
+  },
+  {
+   "word": "Ziyaretçi",
+   "start": 17.69,
+   "end": 18.33
+  },
+  {
+   "word": "yine",
+   "start": 18.33,
+   "end": 18.59
+  },
+  {
+   "word": "gelmedi.",
+   "start": 18.59,
+   "end": 19.25
+  },
+  {
+   "word": "Dakikalar",
+   "start": 19.43,
+   "end": 19.99
+  },
+  {
+   "word": "geçti.",
+   "start": 19.99,
+   "end": 20.61
+  },
+  {
+   "word": "Saat",
+   "start": 20.85,
+   "end": 21.11
+  },
+  {
+   "word": "dörde",
+   "start": 21.11,
+   "end": 21.47
+  },
+  {
+   "word": "gelirken",
+   "start": 21.47,
+   "end": 21.97
+  },
+  {
+   "word": "Dorothy",
+   "start": 21.97,
+   "end": 22.35
+  },
+  {
+   "word": "Martin",
+   "start": 22.35,
+   "end": 22.85
+  },
+  {
+   "word": "ağlamaya",
+   "start": 22.85,
+   "end": 23.39
+  },
+  {
+   "word": "başlamıştı.",
+   "start": 23.39,
+   "end": 24.15
+  },
+  {
+   "word": "Sessizlik",
+   "start": 24.33,
+   "end": 24.97
+  },
+  {
+   "word": "odayı",
+   "start": 24.97,
+   "end": 25.47
+  },
+  {
+   "word": "ağırlaştırmıştı.",
+   "start": 25.47,
+   "end": 26.61
+  },
+  {
+   "word": "Ve",
+   "start": 26.79,
+   "end": 26.91
+  },
+  {
+   "word": "tam",
+   "start": 26.91,
+   "end": 27.19
+  },
+  {
+   "word": "o",
+   "start": 27.19,
+   "end": 27.37
+  },
+  {
+   "word": "anda,",
+   "start": 27.37,
+   "end": 27.61
+  },
+  {
+   "word": "04.45'te",
+   "start": 27.61,
+   "end": 29.09
+  },
+  {
+   "word": "yeni",
+   "start": 29.09,
+   "end": 29.41
+  },
+  {
+   "word": "bir",
+   "start": 29.41,
+   "end": 29.55
+  },
+  {
+   "word": "mesaj",
+   "start": 29.55,
+   "end": 29.95
+  },
+  {
+   "word": "geldi:",
+   "start": 29.95,
+   "end": 30.43
+  },
+  {
+   "word": "Grubun",
+   "start": 30.63,
+   "end": 31.05
+  },
+  {
+   "word": "o",
+   "start": 31.05,
+   "end": 31.27
+  },
+  {
+   "word": "gece",
+   "start": 31.27,
+   "end": 31.49
+  },
+  {
+   "word": "yaydığı",
+   "start": 31.49,
+   "end": 31.95
+  },
+  {
+   "word": "ışık,",
+   "start": 31.95,
+   "end": 32.33
+  },
+  {
+   "word": "dünyayı",
+   "start": 32.33,
+   "end": 32.95
+  },
+  {
+   "word": "kurtarmıştı.",
+   "start": 32.95,
+   "end": 33.85
+  },
+  {
+   "word": "Dünya",
+   "start": 34.01,
+   "end": 34.35
+  },
+  {
+   "word": "bitmemişti.",
+   "start": 34.35,
+   "end": 35.25
+  },
+  {
+   "word": "Ama",
+   "start": 35.45,
+   "end": 35.61
+  },
+  {
+   "word": "grup",
+   "start": 35.61,
+   "end": 35.95
+  },
+  {
+   "word": "da",
+   "start": 35.95,
+   "end": 36.11
+  },
+  {
+   "word": "vazgeçmedi.",
+   "start": 36.11,
+   "end": 36.93
+  },
+  {
+   "word": "Hem",
+   "start": 37.13,
+   "end": 37.25
+  },
+  {
+   "word": "de",
+   "start": 37.25,
+   "end": 37.37
+  },
+  {
+   "word": "tam",
+   "start": 37.37,
+   "end": 37.65
+  },
+  {
+   "word": "tersine.",
+   "start": 37.65,
+   "end": 38.37
+  }
+ ],
+ "duration": 38.39
+}

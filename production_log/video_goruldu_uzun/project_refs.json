@@ -1,0 +1,12 @@
+{
+  "video_id": "goruldu_uzun",
+  "story_slug": "goruldu-story",
+  "manifest_path": "manifests/video_goruldu_uzun.json",
+  "story_file": "stories/goruldu-story/story.js",
+  "voice_file": "stories/goruldu-uzun/voice/voice.wav",
+  "audio_mix": "stories/goruldu-story/audio/mix.wav",
+  "final_video": "stories/goruldu-story/out/goruldu-story.mp4",
+  "srt_file": null,
+  "updated_at": "2026-12-06T19:16:54.976Z",
+  "rendered_at": "2026-12-07T17:22:13.425Z"
+}

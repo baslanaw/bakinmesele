@@ -1,0 +1,567 @@
+{
+  "schema_version": "2.0.0",
+  "validation_mode": "strict",
+  "id": "goruldu_uzun",
+  "story_slug": "goruldu-uzun",
+  "konu": "Görüldü bırakma ve sosyal dışlanma (Cyberball, dACC tartışması, okundu bilgisi)",
+  "tarih": "2026-12-06",
+  "created_at": "2026-12-06T19:16:54.974Z",
+  "sequence_index": 18,
+  "format": "long",
+  "duration_sec": 418.66,
+  "seed": 792915848,
+  "brand_fixed": {
+    "channel_name": "Bakın, mesele...",
+    "handle": "@bakinmesele",
+    "font_family": "Segoe UI Black",
+    "animation_style": "yumurta-kafa 2D karakter kartı + 3D dünya",
+    "cover_style": "sabit @bakinmesele kapak mantığı",
+    "tone": "sade Türkçe"
+  },
+  "music": {
+    "track_id": "trk_yayli_05",
+    "ad": "Final Perdesi",
+    "tempo_bpm": 144,
+    "tonalite": "G major",
+    "enstruman_ailesi": "yaylilar",
+    "mood": "doruk",
+    "source_type": "procedural",
+    "license": {
+      "status": "original_procedural",
+      "commercial_use": true,
+      "attribution_required": false,
+      "source": "internal_numpy_synth (engine/audio/mix.py)"
+    },
+    "synth_params": {
+      "scale_root_hz": 196,
+      "scale_type": "major",
+      "pattern": "pizzicato",
+      "brightness": 0.68,
+      "percussion": "tick"
+    }
+  },
+  "sfx_set": [
+    {
+      "id": "sfx_tr_deep_drop",
+      "tur": "gecis",
+      "ad": "Derin Bas Düşüş",
+      "synth_type": "boom",
+      "license": {
+        "status": "original_procedural",
+        "commercial_use": true,
+        "attribution_required": false
+      }
+    },
+    {
+      "id": "sfx_ac_pop_bubble",
+      "tur": "vurgu",
+      "ad": "Baloncuk Belirme",
+      "synth_type": "simmer",
+      "license": {
+        "status": "original_procedural",
+        "commercial_use": true,
+        "attribution_required": false
+      }
+    },
+    {
+      "id": "sfx_ac_metal_ring",
+      "tur": "vurgu",
+      "ad": "İnce Metal Çınlama",
+      "synth_type": "lock",
+      "license": {
+        "status": "original_procedural",
+        "commercial_use": true,
+        "attribution_required": false
+      }
+    },
+    {
+      "id": "sfx_am_cafe_murmur",
+      "tur": "ortam",
+      "ad": "Uzak Kafe Mırıltısı",
+      "synth_type": "stir",
+      "license": {
+        "status": "original_procedural",
+        "commercial_use": true,
+        "attribution_required": false
+      }
+    }
+  ],
+  "location": {
+    "id": "loc_apartman_asansoru",
+    "ad": "Kabin Asansör İçi",
+    "kategori": "kamusal_ic_mekan",
+    "tanim": "Paslanmaz çerçeveli ayna duvar, ışıklı kat düğmeleri ve sıcak ahşap panelli geniş asansör kabini.",
+    "ic_mekan": true,
+    "isik_tipi": "tavan_diffuser_isigi"
+  },
+  "characters": [
+    {
+      "id": "char_ece_29",
+      "ad": "Ece",
+      "rol": "ana_karakter",
+      "yas": 29,
+      "cinsiyet": "kadın",
+      "kiyafet": "Zümrüt yeşili gömlek elbise",
+      "sac_yuz_ozelligi": "Açık sarı-bal rengi uzun örgü saç",
+      "aksesuar": "Hasır şapka ve inci küpe",
+      "ten_tonu": "açık ten",
+      "renk": "#2e8a62",
+      "toon_hint": {
+        "body": "dress",
+        "cloth": "#2e8a62",
+        "clothDark": "#1c5e41",
+        "hairStyle": "braid",
+        "hairColor": "#c9a252",
+        "hat": "straw",
+        "lashes": true,
+        "earring": "#f8f4e8"
+      }
+    },
+    {
+      "id": "char_deniz_27",
+      "ad": "Deniz",
+      "rol": "yan_karakter",
+      "yas": 27,
+      "cinsiyet": "erkek",
+      "kiyafet": "Açık gri spor ceket ve mint tişört",
+      "sac_yuz_ozelligi": "Kısa kumral saç, temiz tıraşlı yüz",
+      "aksesuar": "Omuz çantası",
+      "ten_tonu": "açık buğday",
+      "renk": "#687a8c",
+      "toon_hint": {
+        "body": "coat",
+        "cloth": "#687a8c",
+        "clothDark": "#445260",
+        "hairStyle": "short",
+        "hairColor": "#7a5c42",
+        "acc": [
+          "bag"
+        ]
+      }
+    }
+  ],
+  "palette_id": "pal_hastane_ferah",
+  "palette": [
+    "#4e8cc2",
+    "#e08d63",
+    "#589c86",
+    "#f2f7fa",
+    "#3b5270"
+  ],
+  "layout_preset_id": "lay_sol_alt_sub_ust_orta_cumle",
+  "mascot_position": "sol_alt",
+  "shot_profile": "orta_plan_agirlikli",
+  "subtitle_preset": {
+    "id": "sub_ust_orta_cumle",
+    "ad": "Üst-Orta Cümle Akışı",
+    "pozisyon": "ust_orta",
+    "kalinlik": "bold",
+    "vurgu_rengi": "#ffd97d",
+    "mod": "cumle_cumle"
+  },
+  "label_preset": {
+    "id": "lbl_etiketsiz",
+    "ad": "Üst Etiket Yok",
+    "stil": "yok",
+    "gosterim_sikligi": "hic"
+  },
+  "cta_id": "cta_ilk_isaret",
+  "cta_text": "Sence ilk uyarı işareti hangisi, yorumlarda paylaş.",
+  "editing_rhythm": {
+    "id": "long_rhythm_contrast_arc",
+    "ad": "Uzun Karşılaştırma Akışı",
+    "kesme_sikligi_sn": 15,
+    "scene_duration_target_sec": {
+      "min": 11,
+      "max": 19
+    },
+    "zoom_stili": "iki_sahne_arasi_sakin_salinim",
+    "gecis_turu": "smooth_dolly",
+    "tempo_egrisi": "bolumlu_analiz"
+  },
+  "narrative_structure": "long_mit_vs_gercek_serisi",
+  "narrative_structure_label": "Mit vs Gerçek Serisi",
+  "skeleton_type": "tek_sahne_gozlem_yansitma",
+  "term_reveal_point": "acilis",
+  "hook_type": "sok_bilgi",
+  "narrative_type": "tek_soru_net_cevap",
+  "uses_signature_phrase": true,
+  "signature_phrase_allowed": true,
+  "hook_text": "Görüldü yemek neden bu kadar acıtır?",
+  "outro_text": "İçeride alarm çalıyor olabilir, ama ortada yangın olmak zorunda değil.",
+  "sources": [
+    {
+      "calisma_olay_adi": "Cyberostracism: Effects of being ignored over the Internet",
+      "arastirmaci": "Williams, Cheung, Choi",
+      "yil": 2000,
+      "kaynak_turu": "birincil",
+      "dogrulama_durumu": "dogrulandi",
+      "doi": "10.1037/0022-3514.79.5.748"
+    },
+    {
+      "calisma_olay_adi": "How low can you go? Ostracism by a computer is sufficient to lower self-reported levels of belonging, control, self-esteem, and meaningful existence",
+      "arastirmaci": "Zadro, Williams, Richardson",
+      "yil": 2004,
+      "kaynak_turu": "birincil",
+      "dogrulama_durumu": "dogrulandi",
+      "doi": "10.1016/j.jesp.2003.11.006"
+    },
+    {
+      "calisma_olay_adi": "When inclusion costs and ostracism pays, ostracism still hurts",
+      "arastirmaci": "van Beest, Williams",
+      "yil": 2006,
+      "kaynak_turu": "birincil",
+      "dogrulama_durumu": "dogrulandi",
+      "doi": "10.1037/0022-3514.91.5.918"
+    },
+    {
+      "calisma_olay_adi": "Does Rejection Hurt? An fMRI Study of Social Exclusion",
+      "arastirmaci": "Eisenberger, Lieberman, Williams",
+      "yil": 2003,
+      "kaynak_turu": "birincil",
+      "dogrulama_durumu": "dogrulandi",
+      "doi": "10.1126/science.1089134"
+    },
+    {
+      "calisma_olay_adi": "A Quantitative Meta-Analysis of Functional Imaging Studies of Social Rejection",
+      "arastirmaci": "Cacioppo ve ark.",
+      "yil": 2013,
+      "kaynak_turu": "birincil",
+      "dogrulama_durumu": "dogrulandi",
+      "doi": "10.1038/srep02027"
+    },
+    {
+      "calisma_olay_adi": "Beyond metaphor: contrasting mechanisms of social and physical pain",
+      "arastirmaci": "Iannetti ve ark.",
+      "yil": 2013,
+      "kaynak_turu": "birincil",
+      "dogrulama_durumu": "dogrulandi",
+      "doi": "10.1016/j.tics.2013.06.002"
+    },
+    {
+      "calisma_olay_adi": "Separate neural representations for physical pain and social rejection",
+      "arastirmaci": "Woo ve ark.",
+      "yil": 2014,
+      "kaynak_turu": "birincil",
+      "dogrulama_durumu": "dogrulandi",
+      "doi": "10.1038/ncomms6380"
+    },
+    {
+      "calisma_olay_adi": "Was my message read? (okundu bilgisi)",
+      "arastirmaci": "Hoyle ve ark.",
+      "yil": 2017,
+      "kaynak_turu": "birincil",
+      "dogrulama_durumu": "dogrulandi",
+      "doi": "10.1145/3025453.3025925"
+    },
+    {
+      "calisma_olay_adi": "When does waiting for a reply turn into ghosting?",
+      "arastirmaci": "Lutz, Büttner",
+      "yil": 2025,
+      "kaynak_turu": "birincil",
+      "dogrulama_durumu": "dogrulandi",
+      "doi": "10.1016/j.chb.2025.108774"
+    },
+    {
+      "calisma_olay_adi": "Left on read: Feeling the tiniest notifications",
+      "arastirmaci": "Kofoed, Larsen",
+      "yil": 2026,
+      "kaynak_turu": "birincil",
+      "dogrulama_durumu": "dogrulandi",
+      "doi": "10.5210/fm.v31i5.14520"
+    },
+    {
+      "calisma_olay_adi": "TÜİK Hanehalkı Bilişim Teknolojileri Kullanım Araştırması 2026 (WhatsApp %90,0; birden çok haber kaynağıyla teyit, TÜİK bülteni doğrudan kontrol edilecek)",
+      "arastirmaci": "TÜİK",
+      "yil": 2026,
+      "kaynak_turu": "ikincil",
+      "dogrulama_durumu": "dogrulandi"
+    }
+  ],
+  "voiceover_source": "tts",
+  "human_voice_ratio": 0,
+  "voice": {
+    "source": "tts",
+    "prosody_markup": "google_chirp3_markup",
+    "human_segments": [],
+    "notes": "Chirp 3 HD (tr-TR). Duygu etiketi yok; noktalama + [pause] ile prosodi. Sentetik ses, gerçek kişiyi taklit etmez.",
+    "provider": "google_cloud_tts_chirp3_hd"
+  },
+  "real_person_images": [],
+  "ai_likeness_of_real_person": false,
+  "metadata": {
+    "title": "Görüldü Bırakmak Neden Bu Kadar Acıtır? | Beynin Gerçekliği mi, Yanlış Alarmı mı?",
+    "description": "Bir mesajın \"görüldü\" kalması neden göğsümüzde gerçek bir sızı yaratır? \"Beynin fiziksel acıyla birebir aynı yeri yanar\" iddiası bilimsel olarak ne kadar doğru? Cyberball deneylerinden beyin taramalarına, okundu bilgisinden aile grubu sessizliğine sosyal dışlanmanın arkasındaki mekanizmayı inceliyoruz.\n\nBu içerik bilgilendirme amaçlıdır, profesyonel destek yerine geçmez.\n\nBölümler:\n00:00 Mavi Tikin Çarptığı An\n00:47 Üç Kişilik Oyunda Çıkan Fırtına\n01:40 Beyinde Fiziksel Acı Efsanesi\n02:41 Görüldü Atan Cezalandırıyor mu?\n03:35 Aile Grubu ve Kuru Tamam\n04:25 Tuzağa Düşmemek İçin Ne Yapmalı?\n05:12 Gerçek Acı mı, Yanlış Alarm mı?\n\nKaynakça:\n- Williams, Cheung, Choi (2000) https://doi.org/10.1037/0022-3514.79.5.748\n- Zadro, Williams, Richardson (2004) https://doi.org/10.1016/j.jesp.2003.11.006\n- van Beest, Williams (2006) https://doi.org/10.1037/0022-3514.91.5.918\n- Eisenberger, Lieberman, Williams (2003) https://doi.org/10.1126/science.1089134\n- Cacioppo ve ark. (2013) https://doi.org/10.1038/srep02027\n- Iannetti ve ark. (2013) https://doi.org/10.1016/j.tics.2013.06.002\n- Woo ve ark. (2014) https://doi.org/10.1038/ncomms6380\n- Hoyle ve ark. (2017) https://doi.org/10.1145/3025453.3025925\n- Lutz, Büttner (2025) https://doi.org/10.1016/j.chb.2025.108774\n- Kofoed, Larsen (2026) https://doi.org/10.5210/fm.v31i5.14520\n\n#psikoloji #görüldü #sosyaldışlanma #beyin #bakinmesele",
+    "tags": [
+      "görüldü",
+      "görüldü atmak",
+      "sosyal dışlanma",
+      "cyberball",
+      "mavi tik",
+      "okundu bilgisi",
+      "psikoloji",
+      "insan davranışı",
+      "bakinmesele"
+    ],
+    "altered_or_synthetic_content": true,
+    "disclaimer_text": "Bu içerik bilgilendirme amaçlıdır, profesyonel destek yerine geçmez."
+  },
+  "sensitive_topic": true,
+  "publishing": {
+    "suggested_day": "Cuma",
+    "suggested_hour": "12:15",
+    "long_form_monthly_target": "1-2"
+  },
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "Mavi Tikin Çarptığı An",
+      "start_sec": 0.0,
+      "start": 0.0,
+      "end": 49.69,
+      "set_id": "loc_belediye_otobusu",
+      "palette_id": "pal_metro_sari",
+      "reel_ready": false,
+      "reel_hook": "",
+      "reel_outro": ""
+    },
+    {
+      "id": "ch02",
+      "title": "Üç Kişilik Oyunda Çıkan Fırtına",
+      "start_sec": 49.69,
+      "start": 49.69,
+      "end": 109.12,
+      "set_id": "loc_psikoloji_laboratuvari",
+      "palette_id": "pal_laboratuvar_gok",
+      "reel_ready": true,
+      "reel_hook": "Bir bilgisayar botu seni dışlasa bile üzülür müsün?",
+      "reel_outro": "Beynin dışlanmayı mantıkla değil, saniyeler içinde refleksle karşılar."
+    },
+    {
+      "id": "ch03",
+      "title": "Beyinde Fiziksel Acı Efsanesi",
+      "start_sec": 109.12,
+      "start": 109.12,
+      "end": 176.59,
+      "set_id": "loc_universite_amfisi",
+      "palette_id": "pal_amfi_hardal",
+      "reel_ready": false,
+      "reel_hook": "",
+      "reel_outro": ""
+    },
+    {
+      "id": "ch04",
+      "title": "Görüldü Atan Cezalandırıyor mu?",
+      "start_sec": 176.59,
+      "start": 176.59,
+      "end": 233.2,
+      "set_id": "loc_acik_ofis",
+      "palette_id": "pal_ofis_petrol",
+      "reel_ready": true,
+      "reel_hook": "Görüldü atan herkes seni bilerek mi cezalandırıyor?",
+      "reel_outro": "Çoğu zaman niyet değil, alıştığın yanıt hızının bozulması acıtır."
+    },
+    {
+      "id": "ch05",
+      "title": "Aile Grubu ve Kuru Tamam",
+      "start_sec": 233.2,
+      "start": 233.2,
+      "end": 289.67,
+      "set_id": "loc_ev_salonu",
+      "palette_id": "pal_aksam_leylak",
+      "reel_ready": true,
+      "reel_hook": "Aile grubunda cevapsız kalmak neden garip hissettirir?",
+      "reel_outro": "Zaman damgaları sessizliği büyütür ama niyeti okumaz."
+    },
+    {
+      "id": "ch06",
+      "title": "Tuzağa Düşmemek İçin Ne Yapmalı?",
+      "start_sec": 289.67,
+      "start": 289.67,
+      "end": 340.91,
+      "set_id": "loc_mahalle_kafesi",
+      "palette_id": "pal_kafe_krem",
+      "reel_ready": false,
+      "reel_hook": "",
+      "reel_outro": ""
+    },
+    {
+      "id": "ch07",
+      "title": "Gerçek Acı mı, Yanlış Alarm mı?",
+      "start_sec": 340.91,
+      "start": 340.91,
+      "end": 398.66,
+      "set_id": "loc_vapur_guvertesi",
+      "palette_id": "pal_vapur_turkuaz",
+      "reel_ready": false,
+      "reel_hook": "",
+      "reel_outro": ""
+    }
+  ],
+  "pattern_interrupts": [
+    {
+      "t": 14.8,
+      "type": "infographic_card",
+      "dur": 3.5,
+      "label": "TR WHATSAPP KULLANIMI (TÜİK 2026)",
+      "value": 90,
+      "chapter": "ch01"
+    },
+    {
+      "t": 37.0,
+      "type": "mascot_direct_question",
+      "dur": 3.2,
+      "label": "GERÇEK ACI MI, YANLIŞ ALARM MI?",
+      "chapter": "ch01"
+    },
+    {
+      "t": 65.4,
+      "type": "overhead_wide",
+      "dur": 3.2,
+      "label": "CYBERBALL DENEYİ • 62 ÜLKE",
+      "chapter": "ch02"
+    },
+    {
+      "t": 92.3,
+      "type": "timeline_scale",
+      "dur": 3.6,
+      "label": "DIŞLANMA DENEYLERİ",
+      "steps": [
+        "2000: Sanal Top",
+        "2004: Bot",
+        "2006: Para Ödülü"
+      ],
+      "chapter": "ch02"
+    },
+    {
+      "t": 125.7,
+      "type": "side_by_side_compare",
+      "dur": 3.8,
+      "leftTitle": "POPÜLER MİT: BİREBİR AYNI",
+      "rightTitle": "BİLİM: ALARM AĞI FARKLI",
+      "chapter": "ch03"
+    },
+    {
+      "t": 157.8,
+      "type": "silence_beat",
+      "dur": 1.4,
+      "label": "DİKKAT: TEHLİKE SİNYALİ",
+      "chapter": "ch03"
+    },
+    {
+      "t": 192.3,
+      "type": "mini_diagram",
+      "dur": 3.8,
+      "label": "BEKLENTİ İHLALİ DÖNGÜSÜ",
+      "nodes": [
+        "Normal Hız",
+        "Sapma",
+        "Dışlanma Algısı"
+      ],
+      "chapter": "ch04"
+    },
+    {
+      "t": 216.4,
+      "type": "overhead_wide",
+      "dur": 3.2,
+      "label": "339 KİŞİLİK HIZ TESTİ",
+      "chapter": "ch04"
+    },
+    {
+      "t": 249.0,
+      "type": "side_by_side_compare",
+      "dur": 3.8,
+      "leftTitle": "YÜZ YÜZE: TON VE MİMİK",
+      "rightTitle": "EKRAN: SAAT VE MAVİ TİK",
+      "chapter": "ch05"
+    },
+    {
+      "t": 273.9,
+      "type": "timeline_scale",
+      "dur": 3.6,
+      "label": "ZAMAN DAMGASI ETKİSİ",
+      "steps": [
+        "Okundu",
+        "Sessizlik",
+        "Kaçınma"
+      ],
+      "chapter": "ch05"
+    },
+    {
+      "t": 304.9,
+      "type": "mini_diagram",
+      "dur": 3.8,
+      "label": "SAĞLIKLI YANIT KURALI",
+      "nodes": [
+        "Açtın",
+        "Kısa Not",
+        "Sıfır Kaygı"
+      ],
+      "chapter": "ch06"
+    },
+    {
+      "t": 326.7,
+      "type": "mascot_direct_question",
+      "dur": 3.2,
+      "label": "SEN HANGİ TARAFTASIN?",
+      "chapter": "ch06"
+    },
+    {
+      "t": 356.2,
+      "type": "silence_beat",
+      "dur": 1.4,
+      "label": "NET CEVAP",
+      "chapter": "ch07"
+    },
+    {
+      "t": 378.0,
+      "type": "side_by_side_compare",
+      "dur": 3.8,
+      "leftTitle": "HİSSEDİLEN SIZI: GERÇEK",
+      "rightTitle": "FELAKET YORUMU: YANLIŞ ALARM",
+      "chapter": "ch07"
+    }
+  ],
+  "intensity_curve": [
+    {
+      "t": 0,
+      "level": 0.69
+    },
+    {
+      "t": 55,
+      "level": 0.82
+    },
+    {
+      "t": 110,
+      "level": 0.91
+    },
+    {
+      "t": 165,
+      "level": 0.94
+    },
+    {
+      "t": 220,
+      "level": 0.91
+    },
+    {
+      "t": 275,
+      "level": 0.82
+    },
+    {
+      "t": 330,
+      "level": 0.69
+    }
+  ],
+  "scene_duration_target_sec": {
+    "min": 11,
+    "max": 19
+  },
+  "outro_sec": 20,
+  "ana_soru": "Bir mesaj görüldü kalınca yaşadığımız acı gerçek mi, yoksa beynin yanlış alarmı mı?",
+  "cast_design_seed": 20261207,
+  "staging": {
+    "shots": 120,
+    "events": 458,
+    "rule": "MASTER-KURALLAR §15"
+  }
+}

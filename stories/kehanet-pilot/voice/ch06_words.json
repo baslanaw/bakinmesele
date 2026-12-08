@@ -1,0 +1,500 @@
+{
+ "words": [
+  {
+   "word": "Peki",
+   "start": 0.1,
+   "end": 0.34
+  },
+  {
+   "word": "ikinci",
+   "start": 0.34,
+   "end": 0.88
+  },
+  {
+   "word": "bölümde",
+   "start": 0.88,
+   "end": 1.28
+  },
+  {
+   "word": "aklınızda",
+   "start": 1.28,
+   "end": 1.88
+  },
+  {
+   "word": "tutmanızı",
+   "start": 1.88,
+   "end": 2.4
+  },
+  {
+   "word": "istediğim",
+   "start": 2.4,
+   "end": 2.9
+  },
+  {
+   "word": "o",
+   "start": 2.9,
+   "end": 3.1
+  },
+  {
+   "word": "ayrıntı?",
+   "start": 3.1,
+   "end": 3.92
+  },
+  {
+   "word": "Gizli",
+   "start": 3.92,
+   "end": 4.36
+  },
+  {
+   "word": "gözlemciler.",
+   "start": 4.36,
+   "end": 5.2
+  },
+  {
+   "word": "Eleştirmenlere",
+   "start": 5.4,
+   "end": 6.16
+  },
+  {
+   "word": "göre",
+   "start": 6.16,
+   "end": 6.38
+  },
+  {
+   "word": "bu",
+   "start": 6.38,
+   "end": 6.72
+  },
+  {
+   "word": "küçük",
+   "start": 6.72,
+   "end": 7.02
+  },
+  {
+   "word": "grubun",
+   "start": 7.02,
+   "end": 7.46
+  },
+  {
+   "word": "neredeyse",
+   "start": 7.46,
+   "end": 8.12
+  },
+  {
+   "word": "üçte",
+   "start": 8.12,
+   "end": 8.46
+  },
+  {
+   "word": "biri",
+   "start": 8.46,
+   "end": 8.68
+  },
+  {
+   "word": "aslında",
+   "start": 8.68,
+   "end": 9.26
+  },
+  {
+   "word": "gözlemciydi.",
+   "start": 9.26,
+   "end": 10.2
+  },
+  {
+   "word": "Yani",
+   "start": 10.38,
+   "end": 10.6
+  },
+  {
+   "word": "grubun",
+   "start": 10.6,
+   "end": 11.08
+  },
+  {
+   "word": "\"Yalnız",
+   "start": 11.08,
+   "end": 11.64
+  },
+  {
+   "word": "değiliz.\"",
+   "start": 11.64,
+   "end": 12.08
+  },
+  {
+   "word": "hissini",
+   "start": 12.08,
+   "end": 12.44
+  },
+  {
+   "word": "besleyenlerin",
+   "start": 12.44,
+   "end": 13.12
+  },
+  {
+   "word": "bir",
+   "start": 13.12,
+   "end": 13.34
+  },
+  {
+   "word": "kısmı,",
+   "start": 13.34,
+   "end": 13.78
+  },
+  {
+   "word": "onları",
+   "start": 13.78,
+   "end": 14.32
+  },
+  {
+   "word": "inceleyen",
+   "start": 14.32,
+   "end": 14.9
+  },
+  {
+   "word": "insanlardı.",
+   "start": 14.9,
+   "end": 15.68
+  },
+  {
+   "word": "2025'te",
+   "start": 15.86,
+   "end": 16.86
+  },
+  {
+   "word": "Festinger'in",
+   "start": 16.86,
+   "end": 17.58
+  },
+  {
+   "word": "arşivdeki",
+   "start": 17.58,
+   "end": 18.16
+  },
+  {
+   "word": "notları",
+   "start": 18.16,
+   "end": 18.54
+  },
+  {
+   "word": "açıldı.",
+   "start": 18.54,
+   "end": 19.14
+  },
+  {
+   "word": "Bazı",
+   "start": 19.24,
+   "end": 19.54
+  },
+  {
+   "word": "araştırmacılar",
+   "start": 19.54,
+   "end": 20.3
+  },
+  {
+   "word": "bu",
+   "start": 20.3,
+   "end": 20.48
+  },
+  {
+   "word": "notlara",
+   "start": 20.48,
+   "end": 20.86
+  },
+  {
+   "word": "bakarak,",
+   "start": 20.86,
+   "end": 21.32
+  },
+  {
+   "word": "ekibin",
+   "start": 21.32,
+   "end": 21.9
+  },
+  {
+   "word": "grubu",
+   "start": 21.9,
+   "end": 22.28
+  },
+  {
+   "word": "sanıldığından",
+   "start": 22.28,
+   "end": 23.02
+  },
+  {
+   "word": "çok",
+   "start": 23.02,
+   "end": 23.26
+  },
+  {
+   "word": "daha",
+   "start": 23.26,
+   "end": 23.5
+  },
+  {
+   "word": "fazla",
+   "start": 23.5,
+   "end": 23.84
+  },
+  {
+   "word": "etkilediğini",
+   "start": 23.84,
+   "end": 24.42
+  },
+  {
+   "word": "öne",
+   "start": 24.42,
+   "end": 24.64
+  },
+  {
+   "word": "sürdü.",
+   "start": 24.64,
+   "end": 25.06
+  },
+  {
+   "word": "Başkaları",
+   "start": 25.24,
+   "end": 25.74
+  },
+  {
+   "word": "bu",
+   "start": 25.74,
+   "end": 25.92
+  },
+  {
+   "word": "iddiayı",
+   "start": 25.92,
+   "end": 26.4
+  },
+  {
+   "word": "abartılı",
+   "start": 26.4,
+   "end": 26.92
+  },
+  {
+   "word": "buluyor.",
+   "start": 26.92,
+   "end": 27.66
+  },
+  {
+   "word": "Tartışma",
+   "start": 27.66,
+   "end": 28.14
+  },
+  {
+   "word": "sürüyor.",
+   "start": 28.14,
+   "end": 28.66
+  },
+  {
+   "word": "Ama",
+   "start": 28.9,
+   "end": 29.08
+  },
+  {
+   "word": "bilişsel",
+   "start": 29.08,
+   "end": 29.62
+  },
+  {
+   "word": "uyumsuzluk,",
+   "start": 29.62,
+   "end": 30.28
+  },
+  {
+   "word": "bu",
+   "start": 30.28,
+   "end": 30.6
+  },
+  {
+   "word": "tek",
+   "start": 30.6,
+   "end": 30.86
+  },
+  {
+   "word": "hikâyeden",
+   "start": 30.86,
+   "end": 31.4
+  },
+  {
+   "word": "çok",
+   "start": 31.4,
+   "end": 31.7
+  },
+  {
+   "word": "daha",
+   "start": 31.7,
+   "end": 31.96
+  },
+  {
+   "word": "fazla",
+   "start": 31.96,
+   "end": 32.32
+  },
+  {
+   "word": "deneyle",
+   "start": 32.32,
+   "end": 32.74
+  },
+  {
+   "word": "desteklendi.",
+   "start": 32.74,
+   "end": 33.52
+  },
+  {
+   "word": "Yani",
+   "start": 33.74,
+   "end": 33.96
+  },
+  {
+   "word": "cevap",
+   "start": 33.94,
+   "end": 34.36
+  },
+  {
+   "word": "şu:",
+   "start": 34.36,
+   "end": 34.74
+  },
+  {
+   "word": "İnsan",
+   "start": 34.74,
+   "end": 35.16
+  },
+  {
+   "word": "kanıtı",
+   "start": 35.16,
+   "end": 35.64
+  },
+  {
+   "word": "görünce",
+   "start": 35.64,
+   "end": 36.1
+  },
+  {
+   "word": "hemen",
+   "start": 36.1,
+   "end": 36.5
+  },
+  {
+   "word": "vazgeçmez.",
+   "start": 36.5,
+   "end": 37.42
+  },
+  {
+   "word": "Çünkü",
+   "start": 37.6,
+   "end": 37.82
+  },
+  {
+   "word": "vazgeçmek,",
+   "start": 37.82,
+   "end": 38.6
+  },
+  {
+   "word": "sadece",
+   "start": 38.6,
+   "end": 39.08
+  },
+  {
+   "word": "bir",
+   "start": 39.08,
+   "end": 39.36
+  },
+  {
+   "word": "fikri",
+   "start": 39.36,
+   "end": 39.72
+  },
+  {
+   "word": "değil,",
+   "start": 39.72,
+   "end": 40.18
+  },
+  {
+   "word": "o",
+   "start": 40.18,
+   "end": 40.42
+  },
+  {
+   "word": "fikre",
+   "start": 40.42,
+   "end": 40.76
+  },
+  {
+   "word": "verdiği",
+   "start": 40.76,
+   "end": 41.22
+  },
+  {
+   "word": "her",
+   "start": 41.22,
+   "end": 41.52
+  },
+  {
+   "word": "şeyi",
+   "start": 41.52,
+   "end": 41.76
+  },
+  {
+   "word": "kaybetmek",
+   "start": 41.76,
+   "end": 42.36
+  },
+  {
+   "word": "demektir.",
+   "start": 42.36,
+   "end": 42.96
+  },
+  {
+   "word": "Bu",
+   "start": 43.1,
+   "end": 43.24
+  },
+  {
+   "word": "yüzden",
+   "start": 43.24,
+   "end": 43.58
+  },
+  {
+   "word": "bazen",
+   "start": 43.58,
+   "end": 44.22
+  },
+  {
+   "word": "en",
+   "start": 44.22,
+   "end": 44.5
+  },
+  {
+   "word": "yüksek",
+   "start": 44.5,
+   "end": 44.86
+  },
+  {
+   "word": "sesle",
+   "start": 44.86,
+   "end": 45.18
+  },
+  {
+   "word": "konuşanlar,",
+   "start": 45.18,
+   "end": 45.84
+  },
+  {
+   "word": "en",
+   "start": 45.84,
+   "end": 46.28
+  },
+  {
+   "word": "çok",
+   "start": 46.28,
+   "end": 46.48
+  },
+  {
+   "word": "yanılanlardır.",
+   "start": 46.48,
+   "end": 47.44
+  }
+ ],
+ "duration": 47.52
+}

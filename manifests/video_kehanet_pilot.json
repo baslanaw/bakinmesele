@@ -1,0 +1,434 @@
+{
+  "schema_version": "2.0.0",
+  "validation_mode": "pilot",
+  "pilot": true,
+  "id": "kehanet_pilot",
+  "story_slug": "kehanet-pilot",
+  "konu": "Festinger — When Prophecy Fails (bilişsel uyumsuzluk)",
+  "ana_soru": "Yanıldığını kanıtlarla görünce insan neden vazgeçmek yerine daha sıkı sarılabilir?",
+  "tarih": "2026-12-06",
+  "created_at": "2026-12-06T12:29:50.023Z",
+  "sequence_index": 16,
+  "format": "long",
+  "duration_sec": 270.73,
+  "seed": 448854499,
+  "brand_fixed": {
+    "channel_name": "Bakın, mesele...",
+    "handle": "@bakinmesele",
+    "font_family": "Segoe UI Black",
+    "animation_style": "yumurta-kafa 2D karakter kartı + 3D dünya",
+    "cover_style": "sabit @bakinmesele kapak mantığı",
+    "tone": "sade Türkçe"
+  },
+  "music": {
+    "track_id": "trk_epiano_03",
+    "ad": "Metro Hattı",
+    "tempo_bpm": 114,
+    "tonalite": "Eb major",
+    "enstruman_ailesi": "elektrik_piyano",
+    "mood": "modern",
+    "source_type": "procedural",
+    "license": {
+      "status": "original_procedural",
+      "commercial_use": true,
+      "attribution_required": false,
+      "source": "internal_numpy_synth (engine/audio/mix.py)"
+    },
+    "synth_params": {
+      "scale_root_hz": 155.56,
+      "scale_type": "major",
+      "pattern": "chords",
+      "brightness": 0.6,
+      "percussion": "electronic"
+    }
+  },
+  "sfx_set": [
+    {
+      "id": "sfx_tr_wind_gust",
+      "tur": "gecis",
+      "ad": "Ani Rüzgar Esintisi",
+      "synth_type": "wind",
+      "license": {
+        "status": "original_procedural",
+        "commercial_use": true,
+        "attribution_required": false
+      }
+    },
+    {
+      "id": "sfx_ac_spark_bell",
+      "tur": "vurgu",
+      "ad": "Fikir Kıvılcımı",
+      "synth_type": "shimmer",
+      "license": {
+        "status": "original_procedural",
+        "commercial_use": true,
+        "attribution_required": false
+      }
+    },
+    {
+      "id": "sfx_ac_stamp_thud",
+      "tur": "vurgu",
+      "ad": "Mühür Darbesi",
+      "synth_type": "boom",
+      "license": {
+        "status": "original_procedural",
+        "commercial_use": true,
+        "attribution_required": false
+      }
+    },
+    {
+      "id": "sfx_am_soft_wind",
+      "tur": "ortam",
+      "ad": "Hafif Dış Esinti",
+      "synth_type": "wind",
+      "license": {
+        "status": "original_procedural",
+        "commercial_use": true,
+        "attribution_required": false
+      }
+    }
+  ],
+  "location": {
+    "id": "loc_hastane_bekleme",
+    "ad": "Hastane Bekleme Salonu",
+    "kategori": "kamusal_ic_mekan",
+    "tanim": "Sıralı mavi bekleme koltukları, sıra numarası ekranı, danışma bankosu ve ferah koridor ışıklarıyla klinik bekleme alanı.",
+    "ic_mekan": true,
+    "isik_tipi": "yumusak_tavan_paneli"
+  },
+  "characters": [
+    {
+      "id": "char_cem_58",
+      "ad": "Cem",
+      "rol": "ana_karakter",
+      "yas": 58,
+      "cinsiyet": "erkek",
+      "kiyafet": "Koyu orman yeşili ceket ve krem gömlek",
+      "sac_yuz_ozelligi": "Gümüş kırlaşmış kısa saç, kalın bıyık",
+      "aksesuar": "Gözlük ve cep mendili",
+      "ten_tonu": "orta buğday",
+      "renk": "#315e4b",
+      "toon_hint": {
+        "body": "coat",
+        "cloth": "#315e4b",
+        "clothDark": "#1e3d30",
+        "hairStyle": "short",
+        "hairColor": "#9aa0aa",
+        "mustache": true,
+        "glasses": "#302832",
+        "pocket": true
+      }
+    },
+    {
+      "id": "char_burcu_23",
+      "ad": "Burcu",
+      "rol": "yan_karakter",
+      "yas": 23,
+      "cinsiyet": "kadın",
+      "kiyafet": "Sarı-krem kareli elbise ve yeşil hırka",
+      "sac_yuz_ozelligi": "İki yandan örgülü kumral saç",
+      "aksesuar": "Kurdele toka ve küçük omuz çantası",
+      "ten_tonu": "sıcak buğday",
+      "renk": "#c9a642",
+      "toon_hint": {
+        "body": "dress",
+        "cloth": "#c9a642",
+        "clothDark": "#917528",
+        "hairStyle": "braid",
+        "hairColor": "#6e4e34",
+        "ribbon": "#3b8a62",
+        "lashes": true,
+        "acc": [
+          "bag"
+        ]
+      }
+    }
+  ],
+  "palette_id": "pal_metro_sari",
+  "palette": [
+    "#e6b23c",
+    "#2e4675",
+    "#d16258",
+    "#eef2f6",
+    "#2b3656"
+  ],
+  "layout_preset_id": "lay_yari_boy_yakin_sub_orta_bold_beyaz",
+  "mascot_position": "yari_boy_yakin",
+  "shot_profile": "orta_plan_agirlikli",
+  "subtitle_preset": {
+    "id": "sub_orta_bold_beyaz",
+    "ad": "Orta Bant Bold Turkuaz Vurgu",
+    "pozisyon": "orta",
+    "kalinlik": "bold",
+    "vurgu_rengi": "#5ce1e6",
+    "mod": "kelime_kelime"
+  },
+  "label_preset": {
+    "id": "lbl_her_sahnede_hap",
+    "ad": "Her Sahnede İnce Hap Etiket",
+    "stil": "yuvarlatilmis_hap",
+    "gosterim_sikligi": "her_sahnede"
+  },
+  "cta_id": "cta_bir_kelime",
+  "cta_text": "Bu davranışı tek kelimeyle özetlesen ne derdin?",
+  "editing_rhythm": {
+    "id": "long_rhythm_case_study",
+    "ad": "Vaka İnceleme Ritmi",
+    "kesme_sikligi_sn": 12.5,
+    "scene_duration_target_sec": {
+      "min": 10,
+      "max": 16
+    },
+    "zoom_stili": "orta_plandan_yakin_plana_yavas_gecis",
+    "gecis_turu": "glide_pan",
+    "tempo_egrisi": "analitik_tirmans"
+  },
+  "narrative_structure": "long_tarihsel_evrim",
+  "narrative_structure_label": "Tarihi Olaydan Modern Psikolojiye",
+  "skeleton_type": "hikaye_cozulme_terim_sonda",
+  "term_reveal_point": "sonda",
+  "hook_type": "mini_sahne",
+  "uses_signature_phrase": false,
+  "signature_phrase_allowed": true,
+  "hook_text": "Dünya 21 Aralık 1954'te bitecekti.",
+  "outro_text": "Bazen en yüksek sesle konuşanlar, en çok yanılanlardır.",
+  "sources": [
+    {
+      "calisma_olay_adi": "When Prophecy Fails (Wikipedia özeti)",
+      "arastirmaci": "Leon Festinger, Henry Riecken, Stanley Schachter",
+      "yil": 1956,
+      "kaynak_turu": "ikincil",
+      "dogrulama_durumu": "dogrulandi"
+    },
+    {
+      "calisma_olay_adi": "Leon Festinger & Cognitive Dissonance (Britannica)",
+      "arastirmaci": "Leon Festinger",
+      "yil": 1956,
+      "kaynak_turu": "ikincil",
+      "dogrulama_durumu": "dogrulandi"
+    },
+    {
+      "calisma_olay_adi": "When Prophecy Fails (Birincil kitap taraması)",
+      "arastirmaci": "Leon Festinger, Henry Riecken, Stanley Schachter",
+      "yil": 1956,
+      "kaynak_turu": "birincil",
+      "dogrulama_durumu": "kismi"
+    }
+  ],
+  "voiceover_source": "tts",
+  "human_voice_ratio": 0,
+  "voice": {
+    "source": "tts",
+    "prosody_markup": "elevenlabs_tags",
+    "human_segments": [],
+    "notes": "Duraklama, vurgu ve tempo değişimleri için etiket kullanılmalı."
+  },
+  "real_person_images": [],
+  "ai_likeness_of_real_person": false,
+  "metadata": {
+    "title": "Dünyanın Sonu Gelmedi: Kehanet Çökünce Neden Daha Sıkı Sarıldılar?",
+    "description": "Ana soru: Yanıldığını kanıtlarla görünce insan neden vazgeçmek yerine daha sıkı sarılabilir? 1954'te Dorothy Martin ve grubunu içeriden gözlemleyen Festinger, Riecken ve Schachter'ın hikâyesi ve bilişsel uyumsuzluk. Bu içerik bilgilendirme amaçlıdır, profesyonel destek yerine geçmez.\n\nBölümler:\n00:00 Kehanet\n00:46 Sızma\n01:30 Gece\n02:10 Sabah\n02:54 Uyumsuzluk\n03:43 Notlar",
+    "tags": [
+      "Festinger — When Prophecy Fails (bilişsel uyumsuzluk)",
+      "bilişsel uyumsuzluk",
+      "psikoloji",
+      "insan davranışı"
+    ],
+    "altered_or_synthetic_content": true,
+    "disclaimer_text": "Bu içerik bilgilendirme amaçlıdır, profesyonel destek yerine geçmez."
+  },
+  "sensitive_topic": true,
+  "publishing": {
+    "suggested_day": "Perşembe",
+    "suggested_hour": "14:40",
+    "long_form_monthly_target": "1-2"
+  },
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "Kehanet",
+      "start_sec": 0.0,
+      "start": 0.0,
+      "end": 46.96,
+      "set_id": "loc_ev_salonu",
+      "palette_id": "pal_gece_kehribar"
+    },
+    {
+      "id": "ch02",
+      "title": "Sızma",
+      "start_sec": 46.96,
+      "start": 46.96,
+      "end": 90.43,
+      "set_id": "loc_psikoloji_laboratuvari",
+      "palette_id": "pal_amfi_hardal"
+    },
+    {
+      "id": "ch03",
+      "title": "Gece",
+      "start_sec": 90.43,
+      "start": 90.43,
+      "end": 130.47,
+      "set_id": "loc_hastane_bekleme",
+      "palette_id": "pal_sinema_bordo"
+    },
+    {
+      "id": "ch04",
+      "title": "Sabah",
+      "start_sec": 130.47,
+      "start": 130.47,
+      "end": 174.55,
+      "set_id": "loc_aksamustu_sokak",
+      "palette_id": "pal_sabah_nane"
+    },
+    {
+      "id": "ch05",
+      "title": "Uyumsuzluk",
+      "start_sec": 174.55,
+      "start": 174.55,
+      "end": 223.21,
+      "set_id": "loc_universite_amfisi",
+      "palette_id": "pal_laboratuvar_gok"
+    },
+    {
+      "id": "ch06",
+      "title": "Notlar",
+      "start_sec": 223.21,
+      "start": 223.21,
+      "end": 270.73,
+      "set_id": "loc_halk_kutuphanesi",
+      "palette_id": "pal_kutuphane_zumrut"
+    }
+  ],
+  "pattern_interrupts": [
+    {
+      "t": 21.36,
+      "type": "timeline_scale",
+      "dur": 3.6,
+      "chapter": "ch01",
+      "anchor_word": "daire"
+    },
+    {
+      "t": 55.08,
+      "type": "mascot_direct_question",
+      "dur": 3.9,
+      "chapter": "ch02",
+      "anchor_word": "düşündü:"
+    },
+    {
+      "t": 71.19,
+      "type": "overhead_wide",
+      "dur": 3.5,
+      "chapter": "ch02",
+      "anchor_word": "banyoda,"
+    },
+    {
+      "t": 103.3,
+      "type": "side_by_side_compare",
+      "dur": 4.6,
+      "chapter": "ch03",
+      "anchor_word": "23.55'i"
+    },
+    {
+      "t": 110.74,
+      "type": "silence_beat",
+      "dur": 1.25,
+      "chapter": "ch03",
+      "anchor_word": "geçti.",
+      "duration_sec": 1.25
+    },
+    {
+      "t": 135.65,
+      "type": "mascot_direct_question",
+      "dur": 3.9,
+      "chapter": "ch04",
+      "anchor_word": "çalmaya"
+    },
+    {
+      "t": 146.67,
+      "type": "overhead_wide",
+      "dur": 3.5,
+      "chapter": "ch04",
+      "anchor_word": "ilahiler"
+    },
+    {
+      "t": 163.73,
+      "type": "infographic_card",
+      "dur": 3.8,
+      "chapter": "ch04",
+      "anchor_word": "Kanıt"
+    },
+    {
+      "t": 181.19,
+      "type": "mini_diagram",
+      "dur": 4.2,
+      "chapter": "ch05",
+      "anchor_word": "iki"
+    },
+    {
+      "t": 206.73,
+      "type": "infographic_card",
+      "dur": 3.5,
+      "chapter": "ch05",
+      "anchor_word": "Haklıydık"
+    },
+    {
+      "t": 214.63,
+      "type": "mascot_direct_question",
+      "dur": 3.6,
+      "chapter": "ch05",
+      "anchor_word": "Tanıdık"
+    },
+    {
+      "t": 227.42,
+      "type": "overhead_wide",
+      "dur": 3.4,
+      "chapter": "ch06",
+      "anchor_word": "gözlemciler."
+    },
+    {
+      "t": 238.97,
+      "type": "timeline_scale",
+      "dur": 4.0,
+      "chapter": "ch06",
+      "anchor_word": "2025'te"
+    },
+    {
+      "t": 266.1,
+      "type": "silence_beat",
+      "dur": 1.0,
+      "chapter": "ch06",
+      "anchor_word": "yüzden",
+      "duration_sec": 1.0
+    }
+  ],
+  "intensity_curve": [
+    {
+      "t": 0,
+      "level": 0.68
+    },
+    {
+      "t": 46.96,
+      "level": 0.8
+    },
+    {
+      "t": 90.43,
+      "level": 0.9
+    },
+    {
+      "t": 174.55,
+      "level": 0.95
+    },
+    {
+      "t": 223.21,
+      "level": 0.85
+    },
+    {
+      "t": 256.7,
+      "level": 0.9
+    }
+  ],
+  "scene_duration_target_sec": {
+    "min": 8,
+    "max": 20
+  }
+}

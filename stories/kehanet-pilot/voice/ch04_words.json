@@ -1,0 +1,460 @@
+{
+ "words": [
+  {
+   "word": "Ertesi",
+   "start": 0.0,
+   "end": 0.46
+  },
+  {
+   "word": "sabah",
+   "start": 0.46,
+   "end": 0.82
+  },
+  {
+   "word": "telefonlar",
+   "start": 0.82,
+   "end": 1.48
+  },
+  {
+   "word": "çalmaya",
+   "start": 1.48,
+   "end": 1.84
+  },
+  {
+   "word": "başladı.",
+   "start": 1.84,
+   "end": 2.42
+  },
+  {
+   "word": "Ama",
+   "start": 2.7,
+   "end": 2.84
+  },
+  {
+   "word": "bu",
+   "start": 2.84,
+   "end": 3.08
+  },
+  {
+   "word": "kez",
+   "start": 3.08,
+   "end": 3.36
+  },
+  {
+   "word": "arayan",
+   "start": 3.36,
+   "end": 3.84
+  },
+  {
+   "word": "gruptu.",
+   "start": 3.84,
+   "end": 4.42
+  },
+  {
+   "word": "Kehanetten",
+   "start": 4.64,
+   "end": 5.1
+  },
+  {
+   "word": "önce",
+   "start": 5.1,
+   "end": 5.4
+  },
+  {
+   "word": "basına",
+   "start": 5.4,
+   "end": 5.82
+  },
+  {
+   "word": "pek",
+   "start": 5.82,
+   "end": 6.08
+  },
+  {
+   "word": "yüz",
+   "start": 6.08,
+   "end": 6.26
+  },
+  {
+   "word": "vermeyen",
+   "start": 6.26,
+   "end": 6.74
+  },
+  {
+   "word": "bu",
+   "start": 6.74,
+   "end": 6.9
+  },
+  {
+   "word": "insanlar,",
+   "start": 6.9,
+   "end": 7.36
+  },
+  {
+   "word": "şimdi",
+   "start": 7.36,
+   "end": 7.98
+  },
+  {
+   "word": "gazeteleri",
+   "start": 7.98,
+   "end": 8.58
+  },
+  {
+   "word": "tek",
+   "start": 8.58,
+   "end": 8.92
+  },
+  {
+   "word": "tek",
+   "start": 8.92,
+   "end": 9.1
+  },
+  {
+   "word": "arıyordu.",
+   "start": 9.1,
+   "end": 9.78
+  },
+  {
+   "word": "Dünyayı",
+   "start": 10.0,
+   "end": 10.38
+  },
+  {
+   "word": "kurtardıklarını",
+   "start": 10.38,
+   "end": 11.14
+  },
+  {
+   "word": "herkese",
+   "start": 11.14,
+   "end": 11.72
+  },
+  {
+   "word": "anlatmak",
+   "start": 11.72,
+   "end": 12.18
+  },
+  {
+   "word": "istiyorlardı.",
+   "start": 12.18,
+   "end": 12.98
+  },
+  {
+   "word": "Birkaç",
+   "start": 13.16,
+   "end": 13.56
+  },
+  {
+   "word": "gün",
+   "start": 13.56,
+   "end": 13.7
+  },
+  {
+   "word": "sonra,",
+   "start": 13.7,
+   "end": 14.1
+  },
+  {
+   "word": "Noel",
+   "start": 14.1,
+   "end": 14.62
+  },
+  {
+   "word": "arifesinde,",
+   "start": 14.62,
+   "end": 15.26
+  },
+  {
+   "word": "evin",
+   "start": 15.26,
+   "end": 15.86
+  },
+  {
+   "word": "önüne",
+   "start": 15.86,
+   "end": 16.12
+  },
+  {
+   "word": "çıkıp",
+   "start": 16.12,
+   "end": 16.48
+  },
+  {
+   "word": "ilahiler",
+   "start": 16.48,
+   "end": 17.02
+  },
+  {
+   "word": "söylediler.",
+   "start": 17.02,
+   "end": 17.76
+  },
+  {
+   "word": "Yeni",
+   "start": 17.96,
+   "end": 18.2
+  },
+  {
+   "word": "bir",
+   "start": 18.2,
+   "end": 18.34
+  },
+  {
+   "word": "ziyaret",
+   "start": 18.34,
+   "end": 18.76
+  },
+  {
+   "word": "bekliyorlardı.",
+   "start": 18.76,
+   "end": 19.62
+  },
+  {
+   "word": "Kaldırımda",
+   "start": 19.82,
+   "end": 20.36
+  },
+  {
+   "word": "kalabalık",
+   "start": 20.36,
+   "end": 20.9
+  },
+  {
+   "word": "bir",
+   "start": 20.9,
+   "end": 21.04
+  },
+  {
+   "word": "meraklı",
+   "start": 21.04,
+   "end": 21.48
+  },
+  {
+   "word": "topluluğu",
+   "start": 21.48,
+   "end": 21.94
+  },
+  {
+   "word": "birikti,",
+   "start": 21.94,
+   "end": 22.42
+  },
+  {
+   "word": "sonunda",
+   "start": 22.7,
+   "end": 23.04
+  },
+  {
+   "word": "polis",
+   "start": 23.04,
+   "end": 23.38
+  },
+  {
+   "word": "çağrıldı.",
+   "start": 23.38,
+   "end": 23.98
+  },
+  {
+   "word": "Gelen",
+   "start": 24.2,
+   "end": 24.5
+  },
+  {
+   "word": "yine",
+   "start": 24.5,
+   "end": 24.9
+  },
+  {
+   "word": "bir",
+   "start": 24.9,
+   "end": 25.08
+  },
+  {
+   "word": "uzay",
+   "start": 25.08,
+   "end": 25.4
+  },
+  {
+   "word": "gemisi",
+   "start": 25.4,
+   "end": 25.76
+  },
+  {
+   "word": "değildi.",
+   "start": 25.76,
+   "end": 26.32
+  },
+  {
+   "word": "Kısa",
+   "start": 26.5,
+   "end": 26.72
+  },
+  {
+   "word": "süre",
+   "start": 26.72,
+   "end": 26.96
+  },
+  {
+   "word": "sonra",
+   "start": 26.96,
+   "end": 27.28
+  },
+  {
+   "word": "Dorothy",
+   "start": 27.28,
+   "end": 27.72
+  },
+  {
+   "word": "Martin",
+   "start": 27.72,
+   "end": 28.12
+  },
+  {
+   "word": "hakkında",
+   "start": 28.12,
+   "end": 28.56
+  },
+  {
+   "word": "yasal",
+   "start": 28.56,
+   "end": 29.0
+  },
+  {
+   "word": "sorunlar",
+   "start": 29.0,
+   "end": 29.46
+  },
+  {
+   "word": "başladı",
+   "start": 29.46,
+   "end": 29.9
+  },
+  {
+   "word": "ve",
+   "start": 29.9,
+   "end": 30.26
+  },
+  {
+   "word": "Chicago'dan",
+   "start": 30.26,
+   "end": 30.98
+  },
+  {
+   "word": "ayrıldı.",
+   "start": 30.98,
+   "end": 31.52
+  },
+  {
+   "word": "Ama",
+   "start": 31.68,
+   "end": 31.86
+  },
+  {
+   "word": "asıl",
+   "start": 31.86,
+   "end": 32.34
+  },
+  {
+   "word": "tuhaf",
+   "start": 32.34,
+   "end": 32.7
+  },
+  {
+   "word": "olan",
+   "start": 32.7,
+   "end": 32.9
+  },
+  {
+   "word": "şu:",
+   "start": 32.9,
+   "end": 33.48
+  },
+  {
+   "word": "Kanıt",
+   "start": 33.48,
+   "end": 33.86
+  },
+  {
+   "word": "ortadaydı.",
+   "start": 33.86,
+   "end": 34.58
+  },
+  {
+   "word": "Saat",
+   "start": 34.8,
+   "end": 35.1
+  },
+  {
+   "word": "çalmış,",
+   "start": 35.1,
+   "end": 35.86
+  },
+  {
+   "word": "sel",
+   "start": 35.86,
+   "end": 36.12
+  },
+  {
+   "word": "gelmemiş,",
+   "start": 36.12,
+   "end": 37.04
+  },
+  {
+   "word": "daire",
+   "start": 37.04,
+   "end": 37.36
+  },
+  {
+   "word": "inmemişti.",
+   "start": 37.36,
+   "end": 38.18
+  },
+  {
+   "word": "Peki",
+   "start": 38.36,
+   "end": 38.58
+  },
+  {
+   "word": "neden",
+   "start": 38.58,
+   "end": 39.06
+  },
+  {
+   "word": "vazgeçmek",
+   "start": 39.06,
+   "end": 39.76
+  },
+  {
+   "word": "yerine",
+   "start": 39.76,
+   "end": 40.12
+  },
+  {
+   "word": "daha",
+   "start": 40.12,
+   "end": 40.42
+  },
+  {
+   "word": "yüksek",
+   "start": 40.42,
+   "end": 40.84
+  },
+  {
+   "word": "sesle",
+   "start": 40.84,
+   "end": 41.12
+  },
+  {
+   "word": "konuşmaya",
+   "start": 41.12,
+   "end": 41.58
+  },
+  {
+   "word": "başladılar?",
+   "start": 41.58,
+   "end": 42.32
+  }
+ ],
+ "duration": 42.43
+}

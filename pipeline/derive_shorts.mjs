@@ -192,6 +192,7 @@ export function deriveShortsFromLong({
     const targetDur = trimSuggestion ? trimSuggestion.target_dur_sec : Math.round(rawDur);
 
     const shortId = `${parent.id}_reel_${ch.id || `ch${String(idx).padStart(2, '0')}`}`;
+    const isPilotParent = parent.validation_mode === 'pilot' || parent.pilot === true;
     const { manifest, manifestPath, logPath } = generateManifest({
       id: shortId,
       konu: `${parent.konu} — ${ch.title}`,
@@ -218,10 +219,16 @@ export function deriveShortsFromLong({
       logDir,
     });
 
+    if (isPilotParent) {
+      manifest.pilot = true;
+      manifest.validation_mode = 'pilot';
+      fs.writeFileSync(manifestPath, JSON.stringify(manifest, null, 2), 'utf-8');
+    }
+
     const validation = validateManifest(manifestPath, {
       manifestsDir,
       logDir,
-      mode: 'strict',
+      mode: isPilotParent ? 'pilot' : 'strict',
       topicRegistryPath,
     });
     if (!validation.ok) {

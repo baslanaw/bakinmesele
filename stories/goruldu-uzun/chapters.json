@@ -1,0 +1,118 @@
+{
+  "title": "Görüldü Bırakmak Neden Bu Kadar Acıtır?",
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "1. Mavi Tikin Çarptığı An",
+      "start": 0.0,
+      "end": 49.69,
+      "set_id": "loc_belediye_otobusu",
+      "palette_id": "pal_metro_sari",
+      "reel_ready": false,
+      "reel_hook": "",
+      "reel_outro": "",
+      "summary_line": "Rakamlar bunun gündelik bir alışkanlık olduğunu söylüyor ama içimizde kopan fırtına hiç sıradan değil.",
+      "pattern_interrupts": []
+    },
+    {
+      "id": "ch02",
+      "title": "2. Üç Kişilik Oyunda Çıkan Fırtına",
+      "start": 49.69,
+      "end": 109.12,
+      "set_id": "loc_psikoloji_laboratuvari",
+      "palette_id": "pal_laboratuvar_gok",
+      "reel_ready": true,
+      "reel_hook": "Bir bilgisayar botu seni dışlasa bile üzülür müsün?",
+      "reel_outro": "Beynin dışlanmayı mantıkla değil, saniyeler içinde refleksle karşılar.",
+      "summary_line": "Mantığın oyun dese bile, dışlanma anında dört temel ihtiyacın otomatik alarm verir.",
+      "pattern_interrupts": []
+    },
+    {
+      "id": "ch03",
+      "title": "3. Beyinde Fiziksel Acı Efsanesi",
+      "start": 109.12,
+      "end": 176.59,
+      "set_id": "loc_universite_amfisi",
+      "palette_id": "pal_amfi_hardal",
+      "reel_ready": false,
+      "reel_hook": "",
+      "reel_outro": "",
+      "summary_line": "Beyin kırılan kemik devresini değil, alarm ağını çalıştırır.",
+      "pattern_interrupts": []
+    },
+    {
+      "id": "ch04",
+      "title": "4. Görüldü Atan Cezalandırıyor mu?",
+      "start": 176.59,
+      "end": 233.2,
+      "set_id": "loc_acik_ofis",
+      "palette_id": "pal_ofis_petrol",
+      "reel_ready": true,
+      "reel_hook": "Görüldü atan herkes seni bilerek mi cezalandırıyor?",
+      "reel_outro": "Çoğu zaman niyet değil, alıştığın yanıt hızının bozulması acıtır.",
+      "summary_line": "Çoğu görüldü anı kasıtlı bir ceza değil, bozulan hız beklentisinin yarattığı bir yorum hatasıdır.",
+      "pattern_interrupts": []
+    },
+    {
+      "id": "ch05",
+      "title": "5. Aile Grubu ve Kuru Tamam",
+      "start": 233.2,
+      "end": 289.67,
+      "set_id": "loc_ev_salonu",
+      "palette_id": "pal_aksam_leylak",
+      "reel_ready": true,
+      "reel_hook": "Aile grubunda cevapsız kalmak neden garip hissettirir?",
+      "reel_outro": "Zaman damgaları sessizliği büyütür ama niyeti okumaz.",
+      "summary_line": "Dijital sessizlik mimikleri sildiği için, boşluğu senin kaygı senaryon doldurur.",
+      "pattern_interrupts": []
+    },
+    {
+      "id": "ch06",
+      "title": "6. Tuzağa Düşmemek İçin Ne Yapmalı?",
+      "start": 289.67,
+      "end": 340.91,
+      "set_id": "loc_mahalle_kafesi",
+      "palette_id": "pal_kafe_krem",
+      "reel_ready": false,
+      "reel_hook": "",
+      "reel_outro": "",
+      "summary_line": "Belirsizliği yönetmek, başkasının niyetini tahmin etmeye çalışmaktan çok daha az enerji yakar.",
+      "pattern_interrupts": []
+    },
+    {
+      "id": "ch07",
+      "title": "7. Gerçek Acı mı, Yanlış Alarm mı?",
+      "start": 340.91,
+      "end": 398.66,
+      "set_id": "loc_vapur_guvertesi",
+      "palette_id": "pal_vapur_turkuaz",
+      "reel_ready": false,
+      "reel_hook": "",
+      "reel_outro": "",
+      "summary_line": "Sinyal gerçektir, fakat dijital sessizliğe yüklediğimiz felaket anlamı çoğu zaman beynin yanlış alarmıdır.",
+      "pattern_interrupts": []
+    },
+    {
+      "id": "outro",
+      "title": "Sıradaki Mesele",
+      "start": 398.66,
+      "end": 418.66,
+      "set_id": "loc_ev_salonu",
+      "palette_id": "pal_kafe_krem",
+      "reel_ready": false,
+      "reel_hook": "",
+      "reel_outro": "",
+      "summary_line": "Outro / bitiş ekranı",
+      "outro": {
+        "question": "Görüldü kalınca seni belirsizlik mi, kasıt şüphesi mi daha çok geriyor?",
+        "slotA_label": "BUNDAN DEVAM ET",
+        "slotB_label": "BİR DE BUNA BAK",
+        "subscribe_text": "Yeni meseleler için",
+        "handle": "@bakinmesele",
+        "captions": false,
+        "show_placeholder": true
+      },
+      "pattern_interrupts": []
+    }
+  ]
+}

@@ -127,7 +127,7 @@ async function renderWindowToMp4({ page, meta, from, to, outMp4, audioPath, audi
     '-c:v', 'libx264', '-preset', 'slow', '-crf', String(args.crf || 16), '-pix_fmt', 'yuv420p', '-movflags', '+faststart', silent], { stdio: ['pipe', 'inherit', 'inherit'] });
   const t1 = Date.now();
   for (let i = 0; i < N; i++) {
-    const t = i / FPS;
+    const t = from + i / FPS;   // --from penceresi gerçek zamandan başlar
     const url = await page.evaluate(t => { window.render(t); return document.getElementById('out').toDataURL('image/png'); }, t);
     const buf = Buffer.from(url.slice(url.indexOf(',') + 1), 'base64');
     if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r));
@@ -158,7 +158,7 @@ async function renderWindowToMp4({ page, meta, from, to, outMp4, audioPath, audi
   }
 
   if (effectiveAudio && fs.existsSync(effectiveAudio)) {
-    execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', silent, '-ss', String(audioOffset), '-t', String(to - from), '-i', effectiveAudio, '-map', '0:v:0', '-map', '1:a:0', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '256k', '-shortest', outMp4]);
+    execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', silent, '-ss', String(audioOffset), '-t', String(to - from), '-i', effectiveAudio, '-map', '0:v:0', '-map', '1:a:0', '-c:v', 'copy', '-af', 'apad', '-c:a', 'aac', '-b:a', '256k', '-t', String(N / FPS), outMp4]);  // ses kısaysa sessizlikle doldur: video (outro kuyruğu) asla kırpılmaz
     fs.unlinkSync(silent);
   } else {
     fs.renameSync(silent, outMp4);
@@ -321,7 +321,7 @@ try {
     page.on('pageerror', e => console.log('PAGEERROR', e.message));
     page.on('console', m => { if (m.type() === 'error' || m.type() === 'warning') console.log('CONSOLE', m.text()); });
     await page.setViewport({ width: viewW, height: viewH });
-    await page.goto(`http://127.0.0.1:${port}/engine/index.html?story=${story}&capture=1&scale=${scale}&format=${videoFormat}${manifestQuery}`, { waitUntil: 'load' });
+    await page.goto(`http://127.0.0.1:${port}/engine/index.html?story=${story}&capture=1&scale=${scale}&format=${videoFormat}${args.nocap ? '&nocap=1' : ''}${manifestQuery}`, { waitUntil: 'load' });
     await page.waitForFunction(() => window.__ready, { timeout: 120000 });
     const meta = await page.evaluate(() => window.__meta);
     fs.mkdirSync(path.join(SD, 'audio'), { recursive: true });

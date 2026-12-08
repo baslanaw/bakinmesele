@@ -7,6 +7,13 @@ Bu dosya `kodlaciz/yumurta-stili` reposundaki kuralların ÜZERİNDEDİR.
 - Çelişmeyen repo kuralları aynen geçerlidir. Bu dosya onları tamamlar.
 - Videolar şimdilik **sadece Türkçe**dir (anlatım, altyazı, ekran yazıları).
 
+### 0.1 REFERANS STİL — EN ÖNCELİKLİ KURAL (Aralık 2026, kullanıcı onayı)
+- **Uzun video referansı: `stories/goruldu-v2/` ("Görüldü Bırakmak Neden Bu Kadar Acıtır?", final: `stories/goruldu-v2/out/goruldu-v2_final.mp4`).** Bundan sonraki TÜM videolar (uzun ve reel) bu videonun stiliyle ve formatıyla kurulur.
+- Değişen: konu, sahneler, mekânlar, karakterler (her videoda yeni). Değişmeyen: stil ve format — elle kurulmuş detaylı 3B oda zonları + toon billboard karakterler, yakın ve hareketli kamera, anlatılan her şeyin oynanması (§15), maskot sunucu + lip-sync, kelimeye kilitli pill rozet/liste/insert grafikleri, dinamik balonlar, telefon POV + gerçek uygulama kalitesinde ekranlar, prosedürel konuya özel müzik (`audio/score.py`), §17.9 outro.
+- **Reel'ler:** aynı stil ve dünya; tek fark ekranda daha fazla yazı (anahtar kelime/vurgu yazıları) olmasıdır. Dikey kadraja uyarla, stilden sapma.
+- Yeni video başlarken kod iskeleti olarak `stories/goruldu-v2/chapters/` (stage3.js, props3.js, gfx3.js, lib.js) ve `story.js` kopyalanıp uyarlanır; jenerik `stage.js` şablonları kullanılmaz.
+- Bu kural §13–17 dahil tüm bölümlerin üstündedir; çelişkide bu geçerlidir.
+
 ---
 
 ## 1. ÇALIŞMA AKIŞI (her yeni konuda sırayla)
@@ -296,7 +303,7 @@ YouTube'un "özgün olmayan / seri üretim" (inauthentic content) politikasına 
 - **Uzun Video Öncelikli Akış ve Türetme:** Uzun video (4–8 dk, zorunlu `chapters` + açıklama zaman damgaları, 8–20 sn sahne süresi; detaylar Bölüm 13'te) ana üründür. `pipeline/derive_shorts.mjs` ile 2–3 özgün hook/kapanışlı kısa video (`reel_ready=true` bölümlerden) ve `pipeline/derive_carousel.mjs` ile 6–7 slayt carousel konuyu yeniden araştırmadan türetilir.
 - **Gerçek Kişi Görseli Kuralı:** Varsayılan olarak gerçek kişi fotoğrafı yerine kaynak kartı/illüstrasyon kullanılır; yapay zekâyla gerçek kişiye benzetilmiş görsel üretilmez. Zorunluysa `real_person_images` alanında `kaynak_url`, `lisans` ve `izin_durumu` zorunludur.
 - **Hassas Konu Güvenliği (Kural 10):** Psikoloji/manipülasyon içeriklerinde teşhis/etiketleme yasaktır; bilgilendirme notu (`profesyonel destek yerine geçmez`) zorunludur.
-- **Ses ve Yapay İçerik Şeffaflığı (Kural 8, 9 & F):** `voiceover_source` (`tts|human|mixed`) ve `human_voice_ratio` zorunludur; TTS için SSML/etiket prosodisi şarttır, `mix.py` insan sesi bölümlerini ducking ve seviye dengesiyle karıştırır; `altered_or_synthetic_content` açıkça işaretlenir.
+- **Ses ve Yapay İçerik Şeffaflığı (Kural 8, 9 & F):** `voiceover_source` varsayılan olarak `tts` (ElevenLabs) olabilir; `human` / `mixed` isteğe bağlıdır (`human_voice_ratio` uyumlu tutulur). TTS için SSML/etiket prosodisi şarttır, `mix.py` isteğe bağlı insan sesi bölümlerini ducking ve seviye dengesiyle karıştırabilir; `altered_or_synthetic_content` açıkça işaretlenir.
 - **Üretim Kaydı, Çeşitlilik Raporu & İnsan Kontrol Listesi (Kural 12, 14 & G):** `production_log/video_<id>/` içinde taslaklar, araştırma notları, manifest, proje referansları ve 6 maddelik `checklist.md` saklanır. `node pipeline/report_variety.mjs` ile öz-denetim yapılır; `node pipeline/checklist.mjs verify-publish <id>` ve `ONAY` olmadan yayın yapılmaz.
 
 ---
@@ -328,7 +335,6 @@ YouTube'un "özgün olmayan / seri üretim" (inauthentic content) politikasına 
    - İki desen kırıcı arasındaki süre **≤ 35 sn** olmalıdır; aynı tür arka arkaya gelemez.
 3. **Ses & Bölüm Geçişi:**
    - `mix.py` bölüm bazlı enerji/müzik parametreleri ve bölüm geçişlerinde yumuşak müzik değişimi uygular; `silence_beat` anlarında müziği kısar (ducking).
-   - En az bir bölümde insan sesi kaydı (`mixed` / `human`) önerilir (salt TTS ise uyarı verilir).
 4. **Uzun Video Son Kontrol Listesi (§8 Eki):**
    - [ ] Toplam süre **240–480 sn** aralığında; `atempo ≤ ×1.1` ve duraklamalar korundu
    - [ ] Bölüm sayısı **6–8**, her bölüm **40–70 sn**; bölümler arası merak köprüsü kuruldu, cevap sonda
@@ -340,3 +346,240 @@ YouTube'un "özgün olmayan / seri üretim" (inauthentic content) politikasına 
 
 
 
+
+---
+
+## 14. ŞABLON ÇEŞİTLENDİRME VE GERÇEK KATMAN (YPP / özgünlük stratejisi, Aralık 2026)
+Amaç: YouTube'un "özgün olmayan içerik" incelemesinde kanalın "tek şablondan seri üretim" görünmesini engellemek. Bölüm 12'deki teknik kapılara **ek** olarak geçerlidir; çelişirse Bölüm 12'nin sayısal pencereleri korunur, bu bölüm içerik/yapı kuralı ekler. Not: Bölüm 2–3'teki "hook + loop + 30–55 sn" kalıbı Shorts için geçerli kalır; çeşitlendirme **format ve anlatı türü** düzeyinde yapılır (bkz. Çelişki Notu).
+
+### 14.1 Anlatı türü rotasyonu
+- Her video şu türlerden birine atanır ve **ardışık iki video aynı türde olamaz**; son 6 videoda en az 3 farklı tür bulunur:
+  1. **Vaka hikayesi** (somut kişi/durum üzerinden kavram)
+  2. **Mit çürütme** ("Yanlış bildiğimiz…")
+  3. **Deney canlandırması** (yıl + araştırmacı + bulgu)
+  4. **Yanlış anlaşılan kavram** (kavram nerede kötüye kullanılıyor)
+  5. **Tek soru – net cevap** (soruyla açılır, cevapla biter)
+  6. **Günlük cümle alt metni** ("Ben senin iyiliğin için…")
+- Tür, manifestte `narrative_type` alanında tutulur (validate_manifest'e eklenecek).
+
+### 14.2 Gerçek katman (her videoda zorunlu)
+- Konuyla ilgili **yıl, araştırmacı/kurum ve temel bulgu** videoda en az bir kez geçer; kaynak `dogrulandi` değilse video yapılmaz.
+- Açıklamada **kaynakça** (en az 1–2 kaynak linki) bulunur.
+- Mümkünse kamu malı arşiv görseli, gerçek veri grafiği veya kaynak kartı sahneye girer (Bölüm 12 Gerçek Kişi Görseli Kuralı geçerli).
+- **Kendi yorum/sentez katmanı:** "Peki tuzağa düşmemek için ne yapılır / nerede yanlış anlaşılıyor?" sorusunu yanıtlayan **10–15 sn** özgün bakış açısı. Salt tanım okuyan video yapılmaz.
+- Türkiye'ye yerel mikro-durum ile açılış/örnek (WhatsApp "görüldü", taksit, kargo bedava sınırı, ofis/metrobüs diyaloğu vb.) tercih edilir.
+
+### 14.3 Ses
+- Bölüm 12'deki `voiceover_source` kuralı korunur, ek olarak: **uzun videolarda hedef `human` veya `mixed`** (kullanıcının kendi sesi). Saf `tts` yalnızca Shorts'ta ve ardışık en fazla 3 videoda kullanılır.
+- Standart/robotik TTS tonu yasak; doğal tempolu anlatım şarttır.
+- **Ses sağlayıcısı (Aralık 2026 kararı):** Kullanıcı kendi sesini kaydetmeyecek; ElevenLabs ücretsiz kredisi yetmediği için seslendirme **Google Cloud TTS Chirp 3: HD** (`tools/google_tts.py`, ses: `Charon`/`Sadaltager`/`Kore`/`Gacrux`) ile yapılır. Chirp 3 HD ElevenLabs tarzı duygu etiketlerini (`[whispers]` vb.) desteklemez; vurgu ve duygu **noktalama, kısa cümle ve `[pause short]/[pause]/[pause long]`** ile verilir. Yabancı isimler ve sayılar seslendirme metninde **Türkçe fonetik/yazıyla** yazılır (`voice/chNN_google.txt`), altyazı/hizalama scripti özgün yazımla tutulur (`chNN_script.txt`); kelime zamanları `tools/kelime_saat.py` (Whisper) ile çıkarılır.
+
+### 14.4 Format dağılımı
+- Aylık uzun video hedefi **en az 2** (Bölüm 2'deki "1–2" alt sınırı yükseltildi); uzun video tercihen 6–12 dk (`chapters` kuralları Bölüm 13'te). Shorts'lar mümkün olduğunca uzun videodan türetilir.
+- Platform başına içerik türü:
+  - **YouTube uzun:** derin analiz, deney hikayeleri
+  - **YouTube Shorts:** uzun videonun tek kavramlık kesiti
+  - **Instagram Reels:** günlük hayat örnekli, kaydedilebilir kısa hikaye; **Carousel:** videonun infografik özeti
+  - **TikTok:** 35–60 sn hikaye, arama odaklı başlık
+  - **Facebook:** Reels + 3–5 dk video; aile/iş/harcama temaları
+  - **X:** deney özeti, 5–8'lik flood, tartışma açan tek cümle
+- Filigranlı yeniden yükleme yapılmaz; her platforma temiz dosya yüklenir (Meta aggregator filtresi).
+
+### 14.5 Hassas alan sınırı
+- Sağlık, finans, hukuk tavsiyesi verilmez; psikolojide teşhis/etiketleme yasaktır (Bölüm 12 Kural 10 geçerli). Kavramlar "bilgi" olarak anlatılır, birini veya bir ilişkiyi tanılama dili kullanılmaz.
+
+### 14.6 Kontrol listesi eki (§8'e ek)
+- [ ] `narrative_type` önceki videodan farklı, son 6'da ≥3 tür
+- [ ] Yıl + araştırmacı/kurum + bulgu videoda geçiyor, kaynakça açıklamada
+- [ ] 10–15 sn özgün yorum/sentez bölümü var
+- [ ] Yerel (TR) mikro-örnek kullanıldı
+- [ ] Ses kaynağı kuralı (14.3) sağlandı
+- [ ] Hassas alan sınırı (14.5) ihlal edilmedi
+
+### Çelişki Notu
+- Bölüm 2'deki "ayda en az 1–2 uzun video" → 14.4 ile **en az 2**'ye yükseltildi.
+- Bölüm 12'deki `voiceover_source: tts` varsayılanı uzun videoda 14.3 ile `human/mixed` hedefine çevrildi.
+- Bölüm 3'ün sabit hook→loop yapısı Shorts için korunur; uzun videoda Bölüm 13 geçerlidir.
+- Bölüm 5 ve 12'deki ElevenLabs etiket kuralı: uzun videoda ses sağlayıcısı Google Chirp 3 HD olduğundan 14.3'teki noktalama/`[pause]` yöntemi geçerlidir; manifestte `voice.prosody_markup: "google_chirp3_markup"`.
+
+## 15. SAHNELEME KURALLARI: "ANLATILAN NEYSE O YAŞANIR" (global, tüm videolar — kısa ve uzun, Aralık 2026)
+
+Bu bölüm, ekranda "tahta/TV/panel üstünde bilgi gösteren duran karakterler" yaklaşımını **yasaklar**. Bölüm 13'teki "bölüm başına tek set + desen kırıcı kartlar" yaklaşımının yerine geçer.
+
+### 15.1 Birebir sahneleme
+- Seste anlatılan **her cümle, o an ekranda yaşanır**: karakterler olayı oynar, mekân anlatılan yere göre değişir. Anlatıcı "otobüste mesaj attın" diyorsa otobüs görünür ve karakter mesaj atar; "ekranda iki mavi tik belirdi" diyorsa o tik telefonda belirir.
+- Hikâye **mekân mekân çizilir**. Hedef: 7 dakikalık uzun videoda **en az 70–100 çekim (mekân/açı değişimi) ve 150–200 olay** (karakter eylemi, nesne hareketi, tepki). Ortalama bir çekim en fazla 5 sn sürer; hiçbir çekim 8 sn'yi geçmez. Kısa videoda her 2–3 sn'de çekim.
+- Soyut kavramlar (alarm, beyin, güç dengesi) **somut sahneyle** gösterilir (çalan gerçek bir alarm, ofiste duran terazi, karakterin göğsünde kıpırdanma), tahtaya yazı yazarak değil.
+- Anlatıcı ne zaman anlatıyorsa değil, **olay ne zaman geçiyorsa** o karakter ekrandadır; anlatıcı maskot ayrı bir "konuşan kafa" olarak her çekimde bulunmak zorunda değildir.
+
+### 15.2 Maskot ve ağız senkronu
+- Maskot (veya sesi anlatan herhangi bir karakter) ekranda göründüğü her karede **ağzı sesle senkron** oynar (ses zarfı → ağız). Maskot ekranda olup ağzı sabit kalamaz. Maskotun görünümü sabittir (§4); sadece diğer karakterler değişir.
+- Anlatıcı ekranda değilken ağız oynayan karakter olamaz (ses başka bir karaktere ait gibi görünür).
+
+### 15.3 Ekran yazısı minimumu
+- İnsanlar altyazıya odaklanır; **altyazı dışındaki yazı minimumdur.** Duvar TV'si, tahta, panel, infografik kartı, etiket bandı varsayılan olarak **kullanılmaz**.
+- İzin verilenler: (a) kapanış/outro ve başlık kartı, (b) telefon/ekranın **gerçekten hikâyenin parçası** olduğu yakın plan (kısa mesaj, saat, "mavi tik" gibi, en çok 6 kelime), (c) hikâyede fiziksel olarak var olan tabela/levha (bir kafenin adı gibi), (d) tek bir kritik rakam/yıl (en çok 2–3 kez/video). Her çekimde ekranda altyazı dışı yazı toplamı **en çok 6 kelime**.
+- Kaynak, yıl, araştırmacı adı: sadece sesle ve açıklama metninde verilir.
+
+### 15.3b Desen kırıcı (§13) uyarlaması
+- Uzun videodaki "desen kırıcı" ihtiyacı yazı kartlarıyla değil **sahne/kamera/olay kırılmasıyla** karşılanır (yeni mekân, ani kamera kesmesi, beklenmedik olay, maskot doğrudan kameraya bakar, sessiz vurgu). Yazılı kart türleri (`infographic_card`, `side_by_side_compare`, `timeline_scale`, `mini_diagram`, `mascot_direct_question` etiketi) yalnız §15.3'teki istisnalarla kullanılır.
+
+### 15.4 Karakter çeşitliliği (video başına tamamen farklı)
+- **Her videoda oyuncu kadrosunun tasarımı baştan, tamamen farklı üretilir**: saç rengi/stili, giysi renkleri ve tipi, şapka/aksesuar, boy, yüz oranı, sakal/bıyık, kıyafet silueti. Önceki videoların kadrosuyla aynı kombinasyon tekrar kullanılmaz (üretim kaydına `cast_design_seed` ve oyuncu özeti yazılır).
+- Sadece **maskot** (marka karakteri) sabittir. Kadro, videonun konusuna uygun (yaş, meslek, ortam) tasarlanır.
+- Aynı videoda iki farklı oyuncu birbirine benzemez; hikâyedeki her kişi (anne, patron, araştırmacı, arkadaş) ayırt edilebilir tek bir özelliğe (renk/aksesuar/silüet) sahiptir.
+
+### 15.5 Kontrol listesi eki (§8'e ek)
+- [ ] Her cümlenin görüntüsü o cümlede anlatılanı birebir yaşatıyor
+- [ ] Uzun videoda ≥70 çekim / ≥150 olay; hiçbir çekim >8 sn değil
+- [ ] Maskot göründüğü her karede ses–ağız senkronu var
+- [ ] Altyazı dışı yazı: çekim başına ≤6 kelime, TV/tahta/panel yok
+- [ ] Kadro tasarımı önceki videolardan tamamen farklı (`cast_design_seed` kaydedildi)
+
+### Çelişki Notu (§15)
+- §13 "bölüm başına tek set + desen kırıcı kartlar" ve §7'deki etiket/kart kullanımı → §15.1, 15.3 ve 15.3b ile değiştirildi; `validate_manifest.mjs`'teki desen kırıcı tür çeşitliliği kuralı sahne/olay kırılmalarıyla karşılanır.
+
+
+---
+
+## 16. GLOBAL ÜRETİM ANAYASASI (kullanıcının kalıcı kuralları, Aralık 2026 — §7.2, §13, §15 ile çelişen yerde BU BÖLÜM geçerlidir)
+
+### 16.1 Maskot, karakter ve mekân
+- Maskot görünüyorsa ağzı sesle senkron oynar (ses zarfı `voice/env.json`). Sessizken kapalı.
+- Her videoda sahneler, mekânlar ve karakterler çeşitli ve **önceki videolarla tekrar etmez** (üretim kaydına `cast_design_seed` + mekân listesi yazılır). Sadece maskot sabit.
+- Karakterler anlatılırken "mal mal" gösterilmez: anlatıcı o an ne diyorsa ekranda onu yapan bir hikâye oynar (§15.1). Duran, sadece bakan karakter yok.
+- **Kalite çıtası = Kehanet videosu.** Odalar elle ve premium çizilir (renkli amaçlı ışık, hikâyeyi taşıyan nesneler, yakın kamera, duvar/tavan boşluğu yok). Basit kutu oda, düz ışık, boş duvar yasak. Her mekân Kehanet'teki gibi özel kurulur; 25 jenerik oda yerine daha az ama detaylı mekân.
+- Karakterler basık/ezik durmaz; oturma pozu §4.9'a uygun, gövde oranı bozulmaz.
+- Işınlanma, bozulma, bug, siyah/çizilmemiş alan, iç içe geçen geometri, titreşen çizim **yasak**. Teslimden önce kare kare kontrol edilir.
+- Kol/el: Kehanet'teki gibi kartın içinde çizilen kısa orantılı kollar; 3B kol yalnızca nesneye gerçekten dokunulan yerde (§4.3, SKILL.md).
+
+### 16.2 Altyazı ve ekran yazısı
+- **Videoya gömülü altyazı YOK** (§7.2 iptal). Türkçe ve İngilizce altyazı YouTube'a `.srt` olarak ayrı yüklenir; sese Türkçe + YouTube'da İngilizce otomatik dublaj konur. Motor varsayılanı `captions: false`.
+- **Ekran yazısı yasak DEĞİL, az kullanılır.** Kritik yerlerde güzel metinler kullanılır (isim, yıl, kavram, kısa vurgu); sık değil. Büyük, ekranı kaplayan dev yazı yok. (§15.3'teki 'çekim başına ≤6 kelime' sınırı korunur; tahta/TV/panel varsayılan olarak yok ama yazıyı tamamen yasaklama anlamına gelmez.)
+- **Başlık/bölüm göstergesi Kehanet stilinde:** kanal rengine uyumlu **yuvarlak/hap şekilli bir balon**, sağdan veya soldan kayarak girip çıkar, içinde kısa yazı. Dev ekran-ortası başlık kartı, uçan harf efekti, "uçma" animasyonu yasak. Bu tek bir **standart şablon** olarak motora oturtulur ve her videoda aynı kalır.
+
+### 16.3 Akış, ses ve geçişler
+- Bölüm başı/sonu belli olmaz: bir bölüm soruyla bitip aynı soruyla başlamaz; bölümler arası ses ve müzik akıp gider, anlatım kesintisiz bir hikâye gibi akar. Seslendirme metni yazılırken bölüm sınırları gözetilmez; hook tekrarı yok.
+- **Sahne geçişlerinde asla kırpma, ani kesme, siyah ekran, fade-to-black olmaz.** Geçiş fiziksel kamera hareketiyle (süzülme, itme, eşleşen kadraj) yapılır. Kullanıcı kendi çok hızlı reels geçiş efektini editörde ekleyebilir; motor bunun için siyah/boş kare üretmez, geçiş noktalarını `transitions.json`'a yazar.
+- Video sürekli hareketlidir: kamera zoom/itme/süzülme, olay, tepki. Hedef: izleyiciyi her saniye videoda tutmak.
+
+### 16.4 Outro (her video için özel, standart şablon)
+- Outro her videoda aynı olmaz: **videonun konusuyla bağlantılı** kurulur (konunun sahnesinden outro'ya geçiş).
+- Kanal fotoğrafı büyütülür; yanında **kanala abone ol** çağrısı. Outro'da ses susmaz: etkileşim çağrıları (yorum sorusu, bir sonraki videoya yönlendirme) sesle verilir.
+- Uçma efekti ve kötü ekran yazıları yok. Tek bir şablon oturtulur (konu bağlantısı + kanal fotoğrafı + abone çağrısı + sesli etkileşim).
+
+### 16.5 Müzik ve ses efekti
+- Her videonun konusuna ve olaylarına göre **kodla üretilen telifsiz arka plan müziği** (`mix.py`, numpy): konuya uygun melodi/mod/tempo (gizem, gerilim, hüzün, merak). Ses efektleri sahnedeki olaylara göre üretilir. Aynı müzik her videoda tekrar edilmez (`seed` + konu parametreleri).
+
+### 16.6 Kontrol listesi eki (§8'e ek)
+- [ ] Altyazı videoya gömülü değil; `.srt` TR+EN ayrı dosyalar hazır
+- [ ] Başlık balonu standart şablon (yuvarlak, kanal rengi, yandan kayar); dev başlık kartı yok
+- [ ] Hiçbir geçişte siyah/kırpma/kesme yok; kare kare kontrol edildi
+- [ ] Bölüm sonu/başı belli değil; soru tekrarı yok
+- [ ] Outro konuya bağlı, büyük kanal fotoğrafı + abone çağrısı + sesli etkileşim
+- [ ] Mekân/karakter/müzik önceki videolardan farklı; premium (Kehanet seviyesi) çizim; basık duruş, ışınlanma, bug, siyah alan yok
+
+### Çelişki Notu (§16)
+- §7.2 (gömülü altyazı), §13 "bölüm başlığı 3–4 sn" büyük kart, §3/§13 bölüm başında hook ve sonunda tek cümlelik sonuç, §15.1 "70–100 çekim" ve whip-pan geçişleri → §16 ile değiştirildi. Çekim sayısı kalite önceliğine göre azaltılabilir (daha az, daha detaylı).
+
+---
+
+## 17. ÇİZİM, OTURMA, BALON, OUTRO VE MÜZİK KALİTE KURALLARI (global, tüm videolar — Aralık 2026; §15–16 ile çelişirse BU BÖLÜM geçerli)
+
+### 17.1 Oturma ve eşya teması
+- Oturan her karakteri kalçası oturağın üstünde, dizleri bükük ve ayakları yere basacak biçimde gerçek oturma pozunda çiz.
+- Karakter kartını koltuk, sandalye, bank, kanepe veya yatağın oturma ön kenarının önüne yerleştir ve mobilyayı daima karakterin arkasında bırak.
+- Karakterin gövdesinin, kıyafetinin veya bacaklarının koltuk, bank, sandalye, kanepe ya da yatağın içine gömülmesine asla izin verme.
+- Oturma sahnesinde karakteri mobilyanın önünde ayakta durur gibi bırakma; kamera açısı değiştikçe oturma temasını ve derinlik sırasını koru.
+
+### 17.2 Eller/kollar
+- Maskot ve tüm karakterlerin ellerini, eldivenlerini ve kollarını hiçbir pozda, jestte veya kamera açısında kesik bırakma.
+- Uzanan kol ve eldivenlerin sınırda kırpılmaması için karakter çizim tuvaline her kenardan yeterli yan pay ekle.
+- Kesik el veya kırpılmış eldiven görülen sahneyi teslim etme; tuval payını artırıp sahneyi yeniden üret.
+- Kamera dönünce sahteliği ortaya çıkan dev 3B el gibi gerçek dışı ölçekli uzuv modelleri kullanma.
+- El veya nesne detayı gerektiğinde dev 3B model yerine gerçekçi ölçekte ayrı bir 2B yakın plan kartı (insert) kullan.
+
+### 17.3 Konuşma/düşünce balonları
+- Konuşma ve düşünce balonlarını dinamik konumlandır; kamera yaklaşıp kafa büyüdükçe balonu kafanın yanına veya üstüne kaydır.
+- Balonun hiçbir karede ekran dışına taşmasına veya karakterin kafasının üstüne binmesine izin verme.
+- Konuşma kuyruğunu ve düşünce noktalarını her karede karakterin kafasının kenarına net biçimde bağla.
+- Balon içindeki metni yatay ve dikey olarak tam ortala; hiçbir harfin balon çerçevesinden taşmasına izin verme.
+- Ekrandaki tüm soru ve kart yazılarını kutunun içine kenarlara dayanmadan rahat sığdır; taşma riskinde puntoyu küçült.
+
+### 17.4 Sıra ve senkron
+- Anlatımda sayılan kişi, kavram veya örnekleri ekranda sesle birebir aynı sırada getir (ör. "öğrenci de memur da" denince önce öğrenciyi, sonra memuru göster).
+- Anlatılan her ögeyi (ör. kalkan kaş, yumuşak ses, yarım gülümseme) kelimenin söylendiği anda ekranda doğrudan ilgili kişi üzerinde göster.
+- Liste halindeki tüm maddelerin görsel giriş zamanını doğrudan sesin kelime zamanlamasına kilitle.
+- Seslendirmede tek tek sayılan hiçbir ögeyi göstermeden atlama veya tek genel kareye sıkıştırma.
+
+### 17.5 Nesne fiziği (devrilme, çevirme, yürüme yolları)
+- Devrilen nesnelerin birbirinin içinden geçmesini önle; her nesneyi çarpışmayacak biçimde kendi alanına çökert veya kameraya doğru düşür.
+- Devrilme ve düşme hareketi boyunca nesne yüzeylerinde titreme veya z-çakışması oluşmasını engelle.
+- Çevrilen telefonu masanın içinden geçirmemek için önce havaya yeterince kaldır, ardından çevirerek indir.
+- Bırakılan telefon ve diğer nesneleri masa üstündeki laptop, bilgisayar veya başka eşyalarla çakışmayacak boş bir alana yerleştir.
+- Masadan kalkıp giden karakterlerin yürüme yolunu ara noktalarla (waypoint) masa, tabure ve diğer eşyaların etrafından dolaştır; eşya içinden geçişe izin verme.
+
+### 17.6 Telefon ve ekran içi arayüzler
+- Telefon POV çekimlerinde telefon çerçevesini (bezel) üst, alt, sol ve sağ dört kenardan da görünür tut ve ekranı kadraja tam sığdır.
+- Bildirim düşmesi, mesajlaşma ve ayar ekranı gibi telefon arayüzlerini hizalı, okunur ve gerçek uygulama kalitesinde çiz.
+- Telefon arayüzündeki tüm satır, simge ve bildirim kartlarını ekran sınırlarının içine tam sığdır; taşan veya kesilen öğe bırakma.
+- Ayar anahtarlarını (switch) satır yazısının üstüne asla bindirme; her anahtarı kendi satırının sağ ucuna temiz boşlukla hizala.
+
+### 17.7 Yatma/yatak/cihaza giriş
+- Yatakta telefona bakan kişiyi yatağın içinde, sırtı yastığa ve yatak başlığına yakın, yorganı beline kadar örtülü biçimde çiz.
+- Yatakta olması gereken karakteri asla yatağın önünde ayakta durur konumda bırakma.
+- MR gibi cihaza veya makineye giriş sahnelerinde karakteri önce masanın üstüne içine gömülmeden düzgünce uzat, ardından masa ile birlikte cihaz açıklığına kaydır.
+- Cihaza giriş sahnesini karakter zaten içerideymiş gibi başlatma; uzanma ve içeri kayma aşamalarını sırayla göster.
+
+### 17.8 Mekân geçişi ve titreme
+- Bitişik mekânların duvar, zemin ve tavan yüzeylerini aynı düzlemde üst üste bindirme; aralarına net derinlik ayrımı koyarak z-fighting oluşumunu önle.
+- Mekân geçişinde eski mekânın duvar, zemin veya tavan renginin yeni mekânda titreşerek görünmesini tamamen engelle.
+- Geçişte geride kalan mekânın çakışma riski taşıyan yüzeylerini temiz biçimde gizle veya yeni mekân düzleminden uzaklaştır.
+- Tüm kamera hareketleri boyunca duvar birleşimlerinde ve geçiş karelerinde titreme olup olmadığını ardışık karelerde doğrula.
+
+### 17.9 Outro (bitiş ekranı) düzeni
+- Outro ekranında yuvarlak kanal logosu, "Bakın, mesele..." kanal adı ve "ABONE OL" öğesinden oluşan kanal abone alanını ekranın tam ortasına yerleştir.
+- Kanal logosu olarak mutlaka kullanıcının verdiği resmi logo dosyasını kullan; yerine başka ikon veya çizim koyma.
+- Video alanlarını tam 16:9 oranında ve içi tamamen boş bırak; içine kapak görseli koyma ki YouTube Studio bitiş ekranı öğesi oraya yerleşsin.
+- Video alanı çerçevelerini kutu sınırlarının dışına taşırma; temiz ve orantılı kenar çizgisi kullan.
+- Outro açılışında ilk büyük 16:9 video alanını ekranın sağ tarafına konumlandır.
+- Maskot "görüşürüz" dediğinde yürüyerek kadrajdan çıkmasını sağla ve sol tarafa sağdakiyle simetrik ikinci 16:9 video alanını kaydırarak getir.
+- Bitiş ekranı öğelerinin tamamının ekranda kesintisiz en az 5 saniye kalması için video sonuna gerekli kuyruk süresini ekle.
+
+### 17.10 Müzik
+- Her video için konuya uygun yeni bir arka plan müziği bestele; önceki videoların müzik parçalarını asla tekrar kullanma.
+- Müziği videonun başından sonuna kadar hiçbir yerde kopmayan, kesintisiz bir döngü (loop) akışı halinde kur.
+- Sessizlik vuruşlarında müziği tamamen kapatma; yalnızca hafif kısma uygulayarak akışı canlı tut.
+- Anlatımın doruk anlarında katman ekleyerek müziği yükselt, sakin anlarda katman azaltarak indir ama müziği hiç durdurma.
+- Videonun sonunda müziği ani kesme yerine çözülen bir akorla doğal biçimde bitir.
+
+### 17.11 Kontrol listesi eki
+- [ ] Her oturma sahnesini kare kare kontrol et: kalça oturağın üstünde, dizler bükük, ayaklar yerde, mobilya arkada ve gömülme yok.
+- [ ] Yatakta ve cihaza giriş sahnelerini kare kare kontrol et: kişi yatağın içinde yorganlı, cihaza önce masaya uzanıp sonra kayarak giriyor.
+- [ ] Her maskot jestini ve tüm karakter ellerini uç noktalarına kadar kare kare kontrol et: tuvalden kesik el, kırpılmış eldiven ve dev 3B el yok.
+- [ ] Her konuşma/düşünce balonunu ve soru/kart yazısını kare kare kontrol et: dinamik konum doğru, kafaya binme ve taşma yok, metin ortalı ve sığmış.
+- [ ] Anlatım sırası ile görsel sırayı ve kelime-öge senkronunu kontrol et: sayılan tüm ögeler kendi kelimesinde ve eksiksiz görünüyor.
+- [ ] Devrilme, telefon çevirme, masa üstü yerleşim ve yürüme yollarını kontrol et: iç içe geçme, eşya çakışması ve düşüş titremesi yok.
+- [ ] Telefon POV çerçevesini, ekran içi arayüzleri ve mekân geçişlerini kare kare kontrol et: dört kenar bezel tam, anahtarlar sağda, z-fighting ve renk titremesi yok.
+- [ ] Outro düzenini ve müziği baştan sona kontrol et: ortada resmi logolu abone alanı, iki boş 16:9 kutu, yürüyerek çıkan maskot, en az 5 sn kuyruk ve kesilmeyip çözülen akorla biten özgün müzik hazır.
+
+### 17.12 Motor karşılıkları (uygulama notu)
+- Tuval yan payı: `engine/src/toon.js` → `Toon.mx` (maskot 300, insan 150 tasarım birimi); kol/eldiven artık tuval kenarında kesilmez.
+- Oturma: sahnede doğan koltuk, oturağın ön kenarı kartın 3 cm arkasında kalacak şekilde geri çekilir (`SEATBACK`); bank/tabure/yatak gibi sabit eşyada karakterin `z`'si eşyanın ön kenarının önüne yazılır.
+- Balon: `gfx3.js` dinamik balon (üst → yan aday konumlar, kuyruk kafanın kenarına, metin ortalı); bağlantı noktası kafa merkezi + ekrandaki kafa yarıçapı (`anchors[id].R`).
+- Mekân titremesi: uzatmalı kabuk (`extL/extR`) komşu düzlemden geri/aşağı itilir; kamera bir bölgeye yerleşince komşu bölge gizlenir.
+- Müzik: `stories/<ad>/audio/score.py` varsa `mix.py` şablon skor yerine onu kullanır (videoya özel beste, sessizlik kısması yok).
+- Outro: `endLayout()` — ortada kanal dairesi, iki 16:9 boş alan (çerçeve kutunun İÇİNDE), ses sonrası ≥4 sn kuyruk.
+- Balon bağlantısı (Aralık 2026 düzeltmesi): kafa merkezi `Toon.headC` (oturunca 115 birim aşağı iner) üzerinden alınır; yansıtmadan önce `cam.updateMatrixWorld()` çağrılır — aksi hâlde balon bir önceki karenin kamerasına göre konur ve kesme/kamera hareketinde kafadan kayar.
+- Balon zamanlaması: konuşan karakter balon süresince kadrajda olmalı; kamera başka yere kesiyorsa balon kesmeden önce bitecek şekilde kısaltılır veya kesme ertelenir. Kadrajda olmayan karaktere balon verilmez.
+- Yüzüstü çevrilen telefon: çerçeve kutusu ile gövde kutusunun arka yüzleri aynı düzlemde olmaz (çerçeve 2–4 mm içeride); arkada kamera modülü olur.
+
+### 17.13 Telefon POV tutuşu (global, tüm videolar)
+- POV telefon çekimlerinde eller telefonu ARKADAN kavrar: dört parmak telefonun arkasında kalır ve görünmez; yalnız iki başparmak soldan ve sağdan ekranın alt üçte birinde öne gelir.
+- Avuçların dış kenarı telefonun yan kenarlarından hafifçe taşar (tutuş okunur); el/eldiven hiçbir zaman ekranın üstünü kapatmaz, ekrandaki metin ve düğmeler okunur kalır.
+- Yazma animasyonunda yalnız başparmak hareket eder.
+- Motor: `stage3.js` POV dalı — eldiven merkezi telefon düzleminin 3 cm arkasında, yan kenar ±0.067, alt 0.082; başparmak öne (z 0.047), içe yatık (−0.85 rad), 0.78 boy.
+
+### 17.14 Beyin çizimi (global)
+- Beyin gösterilen her sahnede beyin, düz pembe top/blob değil; gerçekçi anatomik beyin çizimi kullanılır: iki yarıküre ve orta yarık, belirgin girus/sulkus kıvrımları, alın–şakak–arka lob silüeti, beyincik ve beyin sapı, yumuşak hacim gölgesi ve parlaklık.
+- Aktif bölge (ör. ön singulat korteks) gerçek konumunda, yumuşak ışıma ve dalga halkasıyla vurgulanır; etiket pill ile verilir.

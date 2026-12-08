@@ -12,10 +12,18 @@ function roundRect(g, x, y, w, h, r) {
 /**
  * Returns subtle camera position/look/fov offset for active pattern interrupt.
  */
-export function patternCameraMod(interrupt, tLocal) {
+export function patternCameraMod(interruptOrList, tLocal) {
+  if (!interruptOrList) return { posOffset: [0, 0, 0], lookOffset: [0, 0, 0], fovDelta: 0 };
+  const list = Array.isArray(interruptOrList) ? interruptOrList : [interruptOrList];
+  const interrupt = list.find((pi) => {
+    if (!pi) return false;
+    const t0 = Number(pi.t ?? 0);
+    const dur = Number(pi.dur ?? pi.duration_sec ?? (pi.type === 'silence_beat' ? 1.4 : 3.2));
+    return tLocal >= t0 && tLocal <= t0 + dur;
+  });
   if (!interrupt) return { posOffset: [0, 0, 0], lookOffset: [0, 0, 0], fovDelta: 0 };
   const t0 = Number(interrupt.t ?? 0);
-  const dur = Number(interrupt.dur ?? (interrupt.type === 'silence_beat' ? 1.4 : 3.2));
+  const dur = Number(interrupt.dur ?? interrupt.duration_sec ?? (interrupt.type === 'silence_beat' ? 1.4 : 3.2));
   if (tLocal < t0 || tLocal > t0 + dur) {
     return { posOffset: [0, 0, 0], lookOffset: [0, 0, 0], fovDelta: 0 };
   }
@@ -44,10 +52,10 @@ export function renderInfographicCard(g, data, progress, alpha, ctx) {
   const zone = safeZone(ctx, ctx.W, ctx.H);
   const isLong = zone.format === 'long';
   const rawW = isLong ? ctx.W * 0.34 : ctx.W * 0.72;
-  const rawH = isLong ? ctx.H * 0.24 : ctx.H * 0.18;
+  const rawH = isLong ? ctx.H * 0.21 : ctx.H * 0.125;
   const box = clampBoxToSafeZone(
     isLong ? zone.right - rawW : (ctx.W - rawW) / 2,
-    zone.top + ctx.H * (isLong ? 0.14 : 0.09),
+    zone.top + ctx.H * (isLong ? 0.085 : 0.015),
     rawW,
     rawH,
     zone
@@ -86,29 +94,94 @@ export function renderInfographicCard(g, data, progress, alpha, ctx) {
   g.restore();
 }
 
+const easeOutBack = (x) => {
+  const u = clamp(x, 0, 1);
+  const c1 = 1.9, c3 = c1 + 1;
+  return 1 + c3 * Math.pow(u - 1, 3) + c1 * Math.pow(u - 1, 2);
+};
+
+// In/out timing helper: returns { pop (0..1+ overshoot, in), out (1 -> 0 at end), tIn }
+function popTiming(data, progress) {
+  const dur = Number(data.dur ?? data.duration_sec ?? 3.2);
+  const tIn = progress * dur;
+  const inP = clamp(tIn / 0.45, 0, 1);
+  const outP = clamp((dur - tIn) / 0.3, 0, 1);
+  return { dur, tIn, pop: easeOutBack(inP), out: easeOut(outP) };
+}
+
 export function renderSideBySideCompare(g, data, progress, alpha, ctx) {
   const zone = safeZone(ctx, ctx.W, ctx.H);
-  const rawW = zone.format === 'long' ? ctx.W * 0.56 : ctx.W * 0.76;
-  const rawH = zone.format === 'long' ? ctx.H * 0.22 : ctx.H * 0.16;
-  const box = clampBoxToSafeZone((ctx.W - rawW) / 2, zone.top + ctx.H * (zone.format === 'long' ? 0.145 : 0.09), rawW, rawH, zone);
-  const halfW = (box.w - 14) / 2;
+  const isLong = zone.format === 'long';
+  // Compact split band: long = low, just above the caption band; short = 22-29% height (thin).
+  const rawW = isLong ? ctx.W * 0.58 : ctx.W * 0.80;
+  const rawH = isLong ? ctx.H * 0.088 : ctx.H * 0.062;
+  const rawY = isLong ? ctx.H * 0.685 : ctx.H * 0.165;
+  const box = clampBoxToSafeZone((ctx.W - rawW) / 2, rawY, rawW, rawH, zone);
+  const gap = 14;
+  const halfW = (box.w - gap) / 2;
+  const { tIn, pop, out } = popTiming(data, progress);
+
+  const switchAt = data.switchAt != null ? Number(data.switchAt) : null;
+  const switched = switchAt != null && tIn >= switchAt;
+  const leftText = (switched && data.leftValueAfter) || data.leftValue || data.leftTitle || 'SEÇENEK A';
+  const rightText = (switched && data.rightValueAfter) || data.rightValue || data.rightTitle || 'SEÇENEK B';
+  const sinceSwitch = switched ? tIn - switchAt : 9;
+  const switchPop = sinceSwitch < 0.4 ? 1 + 0.14 * Math.sin(Math.PI * clamp(sinceSwitch / 0.4, 0, 1)) : 1;
 
   g.save();
-  g.globalAlpha = alpha;
+  g.globalAlpha = Math.min(1, alpha * 1.4);
   const cols = [
-    { title: data.leftTitle || 'SEÇENEK A', bg: 'rgba(184, 79, 73, 0.90)', bd: '#ff9d96' },
-    { title: data.rightTitle || 'SEÇENEK B', bg: 'rgba(46, 138, 98, 0.90)', bd: '#7de2b8' },
+    { text: leftText, bg: 'rgba(184, 79, 73, 0.92)', bd: '#ff9d96', dir: -1, after: false },
+    { text: rightText, bg: 'rgba(46, 138, 98, 0.92)', bd: '#7de2b8', dir: 1, after: switched },
   ];
   cols.forEach((c, idx) => {
-    const cx = box.x + idx * (halfW + 14);
+    const slide = (1 - Math.min(pop, 1)) * ctx.W * 0.35 * c.dir + (1 - out) * ctx.W * 0.35 * c.dir;
+    const cx = box.x + idx * (halfW + gap) + slide;
+    const sc = (idx === 1 ? switchPop : 1) * (0.92 + 0.08 * Math.min(pop, 1.08));
+    g.save();
+    g.translate(cx + halfW / 2, box.y + box.h / 2);
+    g.scale(sc, sc);
     g.fillStyle = c.bg; g.strokeStyle = c.bd; g.lineWidth = 3;
-    roundRect(g, cx, box.y, halfW, box.h, 14);
+    roundRect(g, -halfW / 2, -box.h / 2, halfW, box.h, 14);
     g.fill(); g.stroke();
     g.fillStyle = '#ffffff';
-    g.font = `900 ${Math.round(box.h * 0.18)}px "Segoe UI Black", sans-serif`;
+    g.font = `900 ${Math.round(box.h * 0.36)}px "Segoe UI Black", sans-serif`;
     g.textAlign = 'center'; g.textBaseline = 'middle';
-    g.fillText(c.title, cx + halfW / 2, box.y + box.h / 2, halfW * 0.86);
+    g.fillText(c.text, 0, 0, halfW * 0.9);
+    g.restore();
   });
+  g.restore();
+}
+
+// Speech-bubble question pill, placed on the left (mascot side), clear of the upper-middle wall area.
+export function renderMascotQuestion(g, data, progress, alpha, ctx) {
+  const zone = safeZone(ctx, ctx.W, ctx.H);
+  const isLong = zone.format === 'long';
+  const text = data.label || 'SEN NE DÜŞÜNÜYORSUN?';
+  const h = isLong ? ctx.H * 0.085 : ctx.H * 0.058;
+  const w = isLong ? ctx.W * 0.34 : ctx.W * 0.74;
+  const y0 = isLong ? ctx.H * 0.66 : ctx.H * 0.575;
+  const box = clampBoxToSafeZone(zone.left, y0, w, h, zone);
+  const { tIn, pop, out } = popTiming(data, progress);
+  const sc = Math.max(0.001, pop * out);
+  const bob = Math.sin(tIn * 3.2) * h * 0.04;
+
+  g.save();
+  g.globalAlpha = Math.min(1, alpha * 1.4);
+  g.translate(box.x + h * 0.6, box.y + box.h + bob); // pivot at the tail tip side (bottom-left)
+  g.scale(sc, sc);
+  g.translate(-h * 0.6, -box.h);
+  g.fillStyle = 'rgba(22, 30, 62, 0.92)';
+  g.strokeStyle = '#ffcb66'; g.lineWidth = 3;
+  roundRect(g, 0, 0, box.w, box.h, box.h / 2);
+  g.fill(); g.stroke();
+  g.beginPath();
+  g.moveTo(h * 0.35, box.h - 2); g.lineTo(h * 0.2, box.h + h * 0.32); g.lineTo(h * 0.75, box.h - 2);
+  g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = '#ffffff';
+  g.font = `900 ${Math.round(box.h * 0.42)}px "Segoe UI Black", sans-serif`;
+  g.textAlign = 'center'; g.textBaseline = 'middle';
+  g.fillText(text, box.w / 2, box.h / 2, box.w * 0.9);
   g.restore();
 }
 
@@ -182,8 +255,8 @@ export function renderMiniDiagram(g, data, progress, alpha, ctx) {
 export function renderBadgeBanner(g, text, borderCol, alpha, ctx) {
   const zone = safeZone(ctx, ctx.W, ctx.H);
   const rawW = zone.format === 'long' ? ctx.W * 0.36 : ctx.W * 0.68;
-  const rawH = zone.format === 'long' ? ctx.H * 0.09 : ctx.H * 0.065;
-  const box = clampBoxToSafeZone((ctx.W - rawW) / 2, zone.top + ctx.H * (zone.format === 'long' ? 0.135 : 0.08), rawW, rawH, zone);
+  const rawH = zone.format === 'long' ? ctx.H * 0.085 : ctx.H * 0.058;
+  const box = clampBoxToSafeZone((ctx.W - rawW) / 2, zone.top + ctx.H * (zone.format === 'long' ? 0.085 : 0.02), rawW, rawH, zone);
 
   g.save();
   g.globalAlpha = alpha;
@@ -204,7 +277,7 @@ export function renderBadgeBanner(g, text, borderCol, alpha, ctx) {
 export function renderPatternInterrupt(g, interrupt, tLocal, ctx) {
   if (!interrupt) return;
   const t0 = Number(interrupt.t ?? 0);
-  const dur = Number(interrupt.dur ?? (interrupt.type === 'silence_beat' ? 1.4 : 3.2));
+  const dur = Number(interrupt.dur ?? interrupt.duration_sec ?? (interrupt.type === 'silence_beat' ? 1.4 : 3.2));
   const alpha = envelope(tLocal, t0, dur);
   if (alpha <= 0.01) return;
   const progress = clamp((tLocal - t0) / Math.max(0.2, dur), 0, 1);
@@ -221,7 +294,7 @@ export function renderPatternInterrupt(g, interrupt, tLocal, ctx) {
     case 'overhead_wide':
       return renderBadgeBanner(g, interrupt.label || 'GENİŞ BAKIŞ', '#5ce1e6', alpha, ctx);
     case 'mascot_direct_question':
-      return renderBadgeBanner(g, interrupt.label || 'SEN NE DÜŞÜNÜYORSUN?', '#ffcb66', alpha, ctx);
+      return renderMascotQuestion(g, interrupt, progress, alpha, ctx);
     case 'silence_beat':
       return renderBadgeBanner(g, interrupt.label || '...', '#9aa8cc', alpha * 0.75, ctx);
     default:

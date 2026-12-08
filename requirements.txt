@@ -5,3 +5,4 @@ numpy
 torch
 transformers
 librosa
+google-cloud-texttospeech   # tools/google_tts.py (Chirp 3: HD)

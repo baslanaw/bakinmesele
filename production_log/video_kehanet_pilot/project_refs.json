@@ -1,0 +1,12 @@
+{
+  "video_id": "kehanet_pilot",
+  "story_slug": "kehanet-pilot",
+  "manifest_path": "manifests/video_kehanet_pilot.json",
+  "story_file": "stories/kehanet-pilot/story.js",
+  "voice_file": "stories/kehanet-pilot/voice/voice.wav",
+  "audio_mix": "stories/kehanet-pilot/audio/mix.wav",
+  "final_video": "stories/kehanet-pilot/out/kehanet-pilot.mp4",
+  "srt_file": "stories/kehanet-pilot/out/kehanet-pilot.tr_TR.srt",
+  "updated_at": "2026-12-06T12:29:50.024Z",
+  "rendered_at": "2026-12-06T16:12:16.500Z"
+}

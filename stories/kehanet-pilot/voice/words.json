@@ -1,0 +1,2810 @@
+{
+ "words": [
+  {
+   "word": "Dünya",
+   "start": 0.0,
+   "end": 0.42
+  },
+  {
+   "word": "21",
+   "start": 0.42,
+   "end": 0.88
+  },
+  {
+   "word": "Aralık",
+   "start": 0.88,
+   "end": 1.38
+  },
+  {
+   "word": "1954'te",
+   "start": 1.38,
+   "end": 2.54
+  },
+  {
+   "word": "bitecekti.",
+   "start": 2.54,
+   "end": 3.24
+  },
+  {
+   "word": "Chicago'da",
+   "start": 3.54,
+   "end": 4.08
+  },
+  {
+   "word": "yaşayan",
+   "start": 4.08,
+   "end": 4.5
+  },
+  {
+   "word": "Dorothy",
+   "start": 4.5,
+   "end": 4.8
+  },
+  {
+   "word": "Martin,",
+   "start": 4.8,
+   "end": 5.28
+  },
+  {
+   "word": "başka",
+   "start": 5.28,
+   "end": 5.78
+  },
+  {
+   "word": "bir",
+   "start": 5.78,
+   "end": 5.96
+  },
+  {
+   "word": "gezegenden",
+   "start": 5.96,
+   "end": 6.5
+  },
+  {
+   "word": "mesajlar",
+   "start": 6.5,
+   "end": 7.08
+  },
+  {
+   "word": "aldığını",
+   "start": 7.08,
+   "end": 7.44
+  },
+  {
+   "word": "söylüyordu.",
+   "start": 7.44,
+   "end": 8.12
+  },
+  {
+   "word": "Mesajlar,",
+   "start": 8.4,
+   "end": 9.0
+  },
+  {
+   "word": "Clarion",
+   "start": 9.0,
+   "end": 9.68
+  },
+  {
+   "word": "adlı",
+   "start": 9.68,
+   "end": 9.94
+  },
+  {
+   "word": "bir",
+   "start": 9.94,
+   "end": 10.06
+  },
+  {
+   "word": "gezegenden",
+   "start": 10.06,
+   "end": 10.68
+  },
+  {
+   "word": "geliyordu.",
+   "start": 10.68,
+   "end": 11.28
+  },
+  {
+   "word": "Mesajlara",
+   "start": 11.6,
+   "end": 12.12
+  },
+  {
+   "word": "göre",
+   "start": 12.12,
+   "end": 12.32
+  },
+  {
+   "word": "o",
+   "start": 12.32,
+   "end": 12.72
+  },
+  {
+   "word": "şafaktan",
+   "start": 12.72,
+   "end": 13.3
+  },
+  {
+   "word": "önce",
+   "start": 13.3,
+   "end": 13.56
+  },
+  {
+   "word": "devasa",
+   "start": 13.56,
+   "end": 14.24
+  },
+  {
+   "word": "bir",
+   "start": 14.24,
+   "end": 14.5
+  },
+  {
+   "word": "sel,",
+   "start": 14.5,
+   "end": 14.72
+  },
+  {
+   "word": "ABD'nin",
+   "start": 14.72,
+   "end": 15.66
+  },
+  {
+   "word": "ve",
+   "start": 15.66,
+   "end": 15.92
+  },
+  {
+   "word": "dünyanın",
+   "start": 15.92,
+   "end": 16.44
+  },
+  {
+   "word": "büyük",
+   "start": 16.44,
+   "end": 16.86
+  },
+  {
+   "word": "bölümünü",
+   "start": 16.86,
+   "end": 17.34
+  },
+  {
+   "word": "yutacaktı.",
+   "start": 17.34,
+   "end": 18.06
+  },
+  {
+   "word": "Ama",
+   "start": 18.34,
+   "end": 18.52
+  },
+  {
+   "word": "bir",
+   "start": 18.52,
+   "end": 18.82
+  },
+  {
+   "word": "çıkış",
+   "start": 18.82,
+   "end": 19.2
+  },
+  {
+   "word": "vardı.",
+   "start": 19.2,
+   "end": 19.68
+  },
+  {
+   "word": "Gece",
+   "start": 19.96,
+   "end": 20.2
+  },
+  {
+   "word": "yarısı,",
+   "start": 20.2,
+   "end": 20.6
+  },
+  {
+   "word": "uçan",
+   "start": 20.6,
+   "end": 21.22
+  },
+  {
+   "word": "bir",
+   "start": 21.22,
+   "end": 21.36
+  },
+  {
+   "word": "daire",
+   "start": 21.36,
+   "end": 21.7
+  },
+  {
+   "word": "inananları",
+   "start": 21.7,
+   "end": 22.46
+  },
+  {
+   "word": "alıp",
+   "start": 22.46,
+   "end": 22.72
+  },
+  {
+   "word": "kurtaracaktı.",
+   "start": 22.72,
+   "end": 23.6
+  },
+  {
+   "word": "Martin'in",
+   "start": 23.86,
+   "end": 24.28
+  },
+  {
+   "word": "etrafında",
+   "start": 24.28,
+   "end": 24.82
+  },
+  {
+   "word": "küçük",
+   "start": 24.82,
+   "end": 25.16
+  },
+  {
+   "word": "bir",
+   "start": 25.14,
+   "end": 25.36
+  },
+  {
+   "word": "grup",
+   "start": 25.36,
+   "end": 25.58
+  },
+  {
+   "word": "toplandı",
+   "start": 25.58,
+   "end": 26.18
+  },
+  {
+   "word": "ve",
+   "start": 26.18,
+   "end": 26.42
+  },
+  {
+   "word": "bunu",
+   "start": 26.42,
+   "end": 26.72
+  },
+  {
+   "word": "ciddiye",
+   "start": 26.72,
+   "end": 27.24
+  },
+  {
+   "word": "aldı.",
+   "start": 27.24,
+   "end": 27.62
+  },
+  {
+   "word": "Hem",
+   "start": 27.86,
+   "end": 27.98
+  },
+  {
+   "word": "de",
+   "start": 27.98,
+   "end": 28.14
+  },
+  {
+   "word": "çok",
+   "start": 28.14,
+   "end": 28.56
+  },
+  {
+   "word": "ciddiye",
+   "start": 28.56,
+   "end": 29.06
+  },
+  {
+   "word": "aldı.",
+   "start": 29.06,
+   "end": 29.46
+  },
+  {
+   "word": "Onlar",
+   "start": 29.66,
+   "end": 29.94
+  },
+  {
+   "word": "için",
+   "start": 29.94,
+   "end": 30.12
+  },
+  {
+   "word": "bu",
+   "start": 30.12,
+   "end": 30.3
+  },
+  {
+   "word": "bir",
+   "start": 30.3,
+   "end": 30.44
+  },
+  {
+   "word": "hikâye",
+   "start": 30.44,
+   "end": 30.94
+  },
+  {
+   "word": "değil,",
+   "start": 30.94,
+   "end": 31.26
+  },
+  {
+   "word": "bir",
+   "start": 31.26,
+   "end": 31.56
+  },
+  {
+   "word": "takvimdi.",
+   "start": 31.56,
+   "end": 32.3
+  },
+  {
+   "word": "Şimdi",
+   "start": 32.54,
+   "end": 32.88
+  },
+  {
+   "word": "gülmek",
+   "start": 32.88,
+   "end": 33.26
+  },
+  {
+   "word": "kolay.",
+   "start": 33.26,
+   "end": 33.76
+  },
+  {
+   "word": "Ama",
+   "start": 34.04,
+   "end": 34.14
+  },
+  {
+   "word": "bir",
+   "start": 34.14,
+   "end": 34.4
+  },
+  {
+   "word": "dakika:",
+   "start": 34.4,
+   "end": 35.08
+  },
+  {
+   "word": "Bu",
+   "start": 35.08,
+   "end": 35.28
+  },
+  {
+   "word": "grup,",
+   "start": 35.28,
+   "end": 35.56
+  },
+  {
+   "word": "kendimiz",
+   "start": 35.56,
+   "end": 36.14
+  },
+  {
+   "word": "hakkında",
+   "start": 36.14,
+   "end": 36.54
+  },
+  {
+   "word": "rahatsız",
+   "start": 36.54,
+   "end": 37.04
+  },
+  {
+   "word": "edici",
+   "start": 37.04,
+   "end": 37.3
+  },
+  {
+   "word": "bir",
+   "start": 37.3,
+   "end": 37.42
+  },
+  {
+   "word": "şeyi",
+   "start": 37.42,
+   "end": 37.6
+  },
+  {
+   "word": "gösteriyor.",
+   "start": 37.6,
+   "end": 38.32
+  },
+  {
+   "word": "Çünkü",
+   "start": 38.48,
+   "end": 38.74
+  },
+  {
+   "word": "asıl",
+   "start": 38.74,
+   "end": 39.2
+  },
+  {
+   "word": "soru,",
+   "start": 39.2,
+   "end": 39.56
+  },
+  {
+   "word": "gece",
+   "start": 39.56,
+   "end": 40.06
+  },
+  {
+   "word": "yarısı",
+   "start": 40.06,
+   "end": 40.42
+  },
+  {
+   "word": "geçtiğinde",
+   "start": 40.42,
+   "end": 41.0
+  },
+  {
+   "word": "ne",
+   "start": 41.0,
+   "end": 41.24
+  },
+  {
+   "word": "olacağıydı.",
+   "start": 41.24,
+   "end": 42.02
+  },
+  {
+   "word": "Ve",
+   "start": 42.24,
+   "end": 42.34
+  },
+  {
+   "word": "cevap,",
+   "start": 42.34,
+   "end": 42.76
+  },
+  {
+   "word": "tahmin",
+   "start": 42.76,
+   "end": 43.34
+  },
+  {
+   "word": "ettiğinizden",
+   "start": 43.34,
+   "end": 43.98
+  },
+  {
+   "word": "çok",
+   "start": 43.98,
+   "end": 44.3
+  },
+  {
+   "word": "daha",
+   "start": 44.3,
+   "end": 44.56
+  },
+  {
+   "word": "tanıdık.",
+   "start": 44.56,
+   "end": 45.16
+  },
+  {
+   "word": "Üç",
+   "start": 47.11,
+   "end": 47.27
+  },
+  {
+   "word": "psikolog",
+   "start": 47.27,
+   "end": 47.75
+  },
+  {
+   "word": "bu",
+   "start": 47.75,
+   "end": 48.03
+  },
+  {
+   "word": "gruba",
+   "start": 48.03,
+   "end": 48.31
+  },
+  {
+   "word": "gizlice",
+   "start": 48.31,
+   "end": 48.83
+  },
+  {
+   "word": "katıldı.",
+   "start": 48.83,
+   "end": 49.57
+  },
+  {
+   "word": "Leon",
+   "start": 49.65,
+   "end": 49.89
+  },
+  {
+   "word": "Festinger,",
+   "start": 49.89,
+   "end": 50.75
+  },
+  {
+   "word": "Henry",
+   "start": 50.75,
+   "end": 51.05
+  },
+  {
+   "word": "Riecken",
+   "start": 51.05,
+   "end": 51.41
+  },
+  {
+   "word": "ve",
+   "start": 51.41,
+   "end": 51.71
+  },
+  {
+   "word": "Stanley",
+   "start": 51.71,
+   "end": 52.13
+  },
+  {
+   "word": "Schachter",
+   "start": 52.13,
+   "end": 52.67
+  },
+  {
+   "word": "bu",
+   "start": 52.67,
+   "end": 52.93
+  },
+  {
+   "word": "hikâyeyi",
+   "start": 52.93,
+   "end": 53.49
+  },
+  {
+   "word": "duyduğunda",
+   "start": 53.49,
+   "end": 54.01
+  },
+  {
+   "word": "aynı",
+   "start": 54.01,
+   "end": 54.43
+  },
+  {
+   "word": "şeyi",
+   "start": 54.43,
+   "end": 54.67
+  },
+  {
+   "word": "düşündü:",
+   "start": 54.67,
+   "end": 55.19
+  },
+  {
+   "word": "Bir",
+   "start": 55.41,
+   "end": 55.53
+  },
+  {
+   "word": "insanın",
+   "start": 55.53,
+   "end": 55.97
+  },
+  {
+   "word": "inandığı",
+   "start": 55.97,
+   "end": 56.47
+  },
+  {
+   "word": "şey",
+   "start": 56.47,
+   "end": 56.73
+  },
+  {
+   "word": "kesin",
+   "start": 56.73,
+   "end": 57.27
+  },
+  {
+   "word": "olarak",
+   "start": 57.27,
+   "end": 57.51
+  },
+  {
+   "word": "yanlış",
+   "start": 57.51,
+   "end": 57.93
+  },
+  {
+   "word": "çıkarsa",
+   "start": 57.93,
+   "end": 58.47
+  },
+  {
+   "word": "ne",
+   "start": 58.47,
+   "end": 58.71
+  },
+  {
+   "word": "yapar?",
+   "start": 58.71,
+   "end": 59.17
+  },
+  {
+   "word": "Bunu",
+   "start": 59.45,
+   "end": 59.59
+  },
+  {
+   "word": "görmenin",
+   "start": 59.59,
+   "end": 60.07
+  },
+  {
+   "word": "tek",
+   "start": 60.07,
+   "end": 60.25
+  },
+  {
+   "word": "yolu,",
+   "start": 60.25,
+   "end": 60.79
+  },
+  {
+   "word": "içeriden",
+   "start": 60.79,
+   "end": 61.23
+  },
+  {
+   "word": "bakmaktı.",
+   "start": 61.23,
+   "end": 62.07
+  },
+  {
+   "word": "Araştırmacılar",
+   "start": 62.17,
+   "end": 62.93
+  },
+  {
+   "word": "ve",
+   "start": 62.93,
+   "end": 63.11
+  },
+  {
+   "word": "ücretli",
+   "start": 63.11,
+   "end": 63.59
+  },
+  {
+   "word": "gözlemciler,",
+   "start": 63.59,
+   "end": 64.31
+  },
+  {
+   "word": "kendilerini",
+   "start": 64.31,
+   "end": 65.03
+  },
+  {
+   "word": "inanan",
+   "start": 65.03,
+   "end": 65.47
+  },
+  {
+   "word": "biri",
+   "start": 65.47,
+   "end": 65.67
+  },
+  {
+   "word": "gibi",
+   "start": 65.67,
+   "end": 65.87
+  },
+  {
+   "word": "tanıtarak",
+   "start": 65.87,
+   "end": 66.39
+  },
+  {
+   "word": "gruba",
+   "start": 66.39,
+   "end": 66.75
+  },
+  {
+   "word": "katıldı.",
+   "start": 66.75,
+   "end": 67.31
+  },
+  {
+   "word": "Mümkün",
+   "start": 67.49,
+   "end": 67.81
+  },
+  {
+   "word": "olduğunca",
+   "start": 67.81,
+   "end": 68.29
+  },
+  {
+   "word": "pasif",
+   "start": 68.29,
+   "end": 68.63
+  },
+  {
+   "word": "kalmaya",
+   "start": 68.63,
+   "end": 69.01
+  },
+  {
+   "word": "çalıştılar.",
+   "start": 69.01,
+   "end": 69.75
+  },
+  {
+   "word": "Notlarını",
+   "start": 69.89,
+   "end": 70.31
+  },
+  {
+   "word": "gizlice,",
+   "start": 70.31,
+   "end": 71.19
+  },
+  {
+   "word": "banyoda,",
+   "start": 71.19,
+   "end": 71.87
+  },
+  {
+   "word": "verandada",
+   "start": 71.87,
+   "end": 72.45
+  },
+  {
+   "word": "ya",
+   "start": 72.45,
+   "end": 72.77
+  },
+  {
+   "word": "da",
+   "start": 72.77,
+   "end": 72.91
+  },
+  {
+   "word": "kiraladıkları",
+   "start": 72.91,
+   "end": 73.69
+  },
+  {
+   "word": "otel",
+   "start": 73.69,
+   "end": 74.01
+  },
+  {
+   "word": "odalarında",
+   "start": 74.01,
+   "end": 74.49
+  },
+  {
+   "word": "yazdılar.",
+   "start": 74.49,
+   "end": 75.15
+  },
+  {
+   "word": "Bu",
+   "start": 75.31,
+   "end": 75.45
+  },
+  {
+   "word": "ayrıntıyı",
+   "start": 75.45,
+   "end": 75.91
+  },
+  {
+   "word": "aklınızda",
+   "start": 75.91,
+   "end": 76.47
+  },
+  {
+   "word": "tutun.",
+   "start": 76.47,
+   "end": 76.85
+  },
+  {
+   "word": "Çünkü",
+   "start": 76.85,
+   "end": 77.17
+  },
+  {
+   "word": "hikâyenin",
+   "start": 77.17,
+   "end": 77.75
+  },
+  {
+   "word": "sonunda",
+   "start": 77.75,
+   "end": 78.19
+  },
+  {
+   "word": "önem",
+   "start": 78.19,
+   "end": 78.51
+  },
+  {
+   "word": "kazanacak.",
+   "start": 78.51,
+   "end": 79.23
+  },
+  {
+   "word": "Festinger'in",
+   "start": 79.47,
+   "end": 80.05
+  },
+  {
+   "word": "merak",
+   "start": 80.05,
+   "end": 80.29
+  },
+  {
+   "word": "ettiği",
+   "start": 80.29,
+   "end": 80.71
+  },
+  {
+   "word": "şey",
+   "start": 80.71,
+   "end": 80.89
+  },
+  {
+   "word": "basitti:",
+   "start": 80.89,
+   "end": 81.55
+  },
+  {
+   "word": "İnanç",
+   "start": 81.79,
+   "end": 82.09
+  },
+  {
+   "word": "yanlış",
+   "start": 82.09,
+   "end": 82.41
+  },
+  {
+   "word": "çıkarsa",
+   "start": 82.41,
+   "end": 82.97
+  },
+  {
+   "word": "insan",
+   "start": 82.97,
+   "end": 83.51
+  },
+  {
+   "word": "neden",
+   "start": 83.51,
+   "end": 83.91
+  },
+  {
+   "word": "vazgeçmek",
+   "start": 83.91,
+   "end": 84.57
+  },
+  {
+   "word": "yerine",
+   "start": 84.57,
+   "end": 84.91
+  },
+  {
+   "word": "daha",
+   "start": 84.91,
+   "end": 85.21
+  },
+  {
+   "word": "sıkı",
+   "start": 85.21,
+   "end": 85.59
+  },
+  {
+   "word": "sarılabilir?",
+   "start": 85.59,
+   "end": 86.21
+  },
+  {
+   "word": "Cevabı,",
+   "start": 86.45,
+   "end": 86.99
+  },
+  {
+   "word": "o",
+   "start": 86.99,
+   "end": 87.33
+  },
+  {
+   "word": "gece",
+   "start": 87.33,
+   "end": 87.63
+  },
+  {
+   "word": "yarısı",
+   "start": 87.63,
+   "end": 87.95
+  },
+  {
+   "word": "verecekti.",
+   "start": 87.95,
+   "end": 88.69
+  },
+  {
+   "word": "Gece",
+   "start": 90.52,
+   "end": 90.82
+  },
+  {
+   "word": "yarısı",
+   "start": 90.82,
+   "end": 91.12
+  },
+  {
+   "word": "geldi.",
+   "start": 91.12,
+   "end": 91.82
+  },
+  {
+   "word": "Uçan",
+   "start": 91.82,
+   "end": 92.24
+  },
+  {
+   "word": "daire",
+   "start": 92.24,
+   "end": 92.54
+  },
+  {
+   "word": "gelmedi.",
+   "start": 92.54,
+   "end": 93.28
+  },
+  {
+   "word": "20",
+   "start": 93.46,
+   "end": 93.6
+  },
+  {
+   "word": "Aralık",
+   "start": 93.6,
+   "end": 94.0
+  },
+  {
+   "word": "gecesi",
+   "start": 94.0,
+   "end": 94.46
+  },
+  {
+   "word": "grup",
+   "start": 94.46,
+   "end": 94.72
+  },
+  {
+   "word": "bir",
+   "start": 94.72,
+   "end": 94.98
+  },
+  {
+   "word": "aradaydı.",
+   "start": 94.98,
+   "end": 95.64
+  },
+  {
+   "word": "Uzaylılara",
+   "start": 95.78,
+   "end": 96.34
+  },
+  {
+   "word": "engel",
+   "start": 96.34,
+   "end": 96.68
+  },
+  {
+   "word": "olmasın",
+   "start": 96.68,
+   "end": 97.12
+  },
+  {
+   "word": "diye,",
+   "start": 97.12,
+   "end": 97.32
+  },
+  {
+   "word": "üyeler",
+   "start": 97.32,
+   "end": 97.94
+  },
+  {
+   "word": "metal",
+   "start": 97.94,
+   "end": 98.22
+  },
+  {
+   "word": "eşyalarını",
+   "start": 98.22,
+   "end": 98.86
+  },
+  {
+   "word": "çıkarmıştı.",
+   "start": 98.86,
+   "end": 99.62
+  },
+  {
+   "word": "Gece",
+   "start": 99.84,
+   "end": 100.08
+  },
+  {
+   "word": "yarısını",
+   "start": 100.08,
+   "end": 100.5
+  },
+  {
+   "word": "beş",
+   "start": 100.5,
+   "end": 100.74
+  },
+  {
+   "word": "dakika",
+   "start": 100.74,
+   "end": 101.06
+  },
+  {
+   "word": "geçe,",
+   "start": 101.06,
+   "end": 101.64
+  },
+  {
+   "word": "odadaki",
+   "start": 101.64,
+   "end": 102.1
+  },
+  {
+   "word": "bir",
+   "start": 102.1,
+   "end": 102.26
+  },
+  {
+   "word": "saat",
+   "start": 102.26,
+   "end": 102.58
+  },
+  {
+   "word": "hâlâ",
+   "start": 102.58,
+   "end": 103.3
+  },
+  {
+   "word": "23.55'i",
+   "start": 103.3,
+   "end": 104.02
+  },
+  {
+   "word": "gösteriyordu.",
+   "start": 104.02,
+   "end": 104.9
+  },
+  {
+   "word": "Beş",
+   "start": 105.02,
+   "end": 105.22
+  },
+  {
+   "word": "dakika",
+   "start": 105.22,
+   "end": 105.5
+  },
+  {
+   "word": "sonra",
+   "start": 105.5,
+   "end": 105.94
+  },
+  {
+   "word": "ikinci",
+   "start": 105.94,
+   "end": 106.54
+  },
+  {
+   "word": "saat",
+   "start": 106.54,
+   "end": 106.86
+  },
+  {
+   "word": "on",
+   "start": 106.86,
+   "end": 107.14
+  },
+  {
+   "word": "ikiyi",
+   "start": 107.14,
+   "end": 107.42
+  },
+  {
+   "word": "çaldı.",
+   "start": 107.42,
+   "end": 107.96
+  },
+  {
+   "word": "Ziyaretçi",
+   "start": 108.12,
+   "end": 108.76
+  },
+  {
+   "word": "yine",
+   "start": 108.76,
+   "end": 109.02
+  },
+  {
+   "word": "gelmedi.",
+   "start": 109.02,
+   "end": 109.68
+  },
+  {
+   "word": "Dakikalar",
+   "start": 109.86,
+   "end": 110.42
+  },
+  {
+   "word": "geçti.",
+   "start": 110.42,
+   "end": 111.04
+  },
+  {
+   "word": "Saat",
+   "start": 111.28,
+   "end": 111.54
+  },
+  {
+   "word": "dörde",
+   "start": 111.54,
+   "end": 111.9
+  },
+  {
+   "word": "gelirken",
+   "start": 111.9,
+   "end": 112.4
+  },
+  {
+   "word": "Dorothy",
+   "start": 112.4,
+   "end": 112.78
+  },
+  {
+   "word": "Martin",
+   "start": 112.78,
+   "end": 113.28
+  },
+  {
+   "word": "ağlamaya",
+   "start": 113.28,
+   "end": 113.82
+  },
+  {
+   "word": "başlamıştı.",
+   "start": 113.82,
+   "end": 114.58
+  },
+  {
+   "word": "Sessizlik",
+   "start": 114.76,
+   "end": 115.4
+  },
+  {
+   "word": "odayı",
+   "start": 115.4,
+   "end": 115.9
+  },
+  {
+   "word": "ağırlaştırmıştı.",
+   "start": 115.9,
+   "end": 117.04
+  },
+  {
+   "word": "Ve",
+   "start": 117.22,
+   "end": 117.34
+  },
+  {
+   "word": "tam",
+   "start": 117.34,
+   "end": 117.62
+  },
+  {
+   "word": "o",
+   "start": 117.62,
+   "end": 117.8
+  },
+  {
+   "word": "anda,",
+   "start": 117.8,
+   "end": 118.04
+  },
+  {
+   "word": "04.45'te",
+   "start": 118.04,
+   "end": 119.52
+  },
+  {
+   "word": "yeni",
+   "start": 119.52,
+   "end": 119.84
+  },
+  {
+   "word": "bir",
+   "start": 119.84,
+   "end": 119.98
+  },
+  {
+   "word": "mesaj",
+   "start": 119.98,
+   "end": 120.38
+  },
+  {
+   "word": "geldi:",
+   "start": 120.38,
+   "end": 120.86
+  },
+  {
+   "word": "Grubun",
+   "start": 121.06,
+   "end": 121.48
+  },
+  {
+   "word": "o",
+   "start": 121.48,
+   "end": 121.7
+  },
+  {
+   "word": "gece",
+   "start": 121.7,
+   "end": 121.92
+  },
+  {
+   "word": "yaydığı",
+   "start": 121.92,
+   "end": 122.38
+  },
+  {
+   "word": "ışık,",
+   "start": 122.38,
+   "end": 122.76
+  },
+  {
+   "word": "dünyayı",
+   "start": 122.76,
+   "end": 123.38
+  },
+  {
+   "word": "kurtarmıştı.",
+   "start": 123.38,
+   "end": 124.28
+  },
+  {
+   "word": "Dünya",
+   "start": 124.44,
+   "end": 124.78
+  },
+  {
+   "word": "bitmemişti.",
+   "start": 124.78,
+   "end": 125.68
+  },
+  {
+   "word": "Ama",
+   "start": 125.88,
+   "end": 126.04
+  },
+  {
+   "word": "grup",
+   "start": 126.04,
+   "end": 126.38
+  },
+  {
+   "word": "da",
+   "start": 126.38,
+   "end": 126.54
+  },
+  {
+   "word": "vazgeçmedi.",
+   "start": 126.54,
+   "end": 127.36
+  },
+  {
+   "word": "Hem",
+   "start": 127.56,
+   "end": 127.68
+  },
+  {
+   "word": "de",
+   "start": 127.68,
+   "end": 127.8
+  },
+  {
+   "word": "tam",
+   "start": 127.8,
+   "end": 128.08
+  },
+  {
+   "word": "tersine.",
+   "start": 128.08,
+   "end": 128.8
+  },
+  {
+   "word": "Ertesi",
+   "start": 130.47,
+   "end": 130.93
+  },
+  {
+   "word": "sabah",
+   "start": 130.93,
+   "end": 131.29
+  },
+  {
+   "word": "telefonlar",
+   "start": 131.29,
+   "end": 131.95
+  },
+  {
+   "word": "çalmaya",
+   "start": 131.95,
+   "end": 132.31
+  },
+  {
+   "word": "başladı.",
+   "start": 132.31,
+   "end": 132.89
+  },
+  {
+   "word": "Ama",
+   "start": 133.17,
+   "end": 133.31
+  },
+  {
+   "word": "bu",
+   "start": 133.31,
+   "end": 133.55
+  },
+  {
+   "word": "kez",
+   "start": 133.55,
+   "end": 133.83
+  },
+  {
+   "word": "arayan",
+   "start": 133.83,
+   "end": 134.31
+  },
+  {
+   "word": "gruptu.",
+   "start": 134.31,
+   "end": 134.89
+  },
+  {
+   "word": "Kehanetten",
+   "start": 135.11,
+   "end": 135.57
+  },
+  {
+   "word": "önce",
+   "start": 135.57,
+   "end": 135.87
+  },
+  {
+   "word": "basına",
+   "start": 135.87,
+   "end": 136.29
+  },
+  {
+   "word": "pek",
+   "start": 136.29,
+   "end": 136.55
+  },
+  {
+   "word": "yüz",
+   "start": 136.55,
+   "end": 136.73
+  },
+  {
+   "word": "vermeyen",
+   "start": 136.73,
+   "end": 137.21
+  },
+  {
+   "word": "bu",
+   "start": 137.21,
+   "end": 137.37
+  },
+  {
+   "word": "insanlar,",
+   "start": 137.37,
+   "end": 137.83
+  },
+  {
+   "word": "şimdi",
+   "start": 137.83,
+   "end": 138.45
+  },
+  {
+   "word": "gazeteleri",
+   "start": 138.45,
+   "end": 139.05
+  },
+  {
+   "word": "tek",
+   "start": 139.05,
+   "end": 139.39
+  },
+  {
+   "word": "tek",
+   "start": 139.39,
+   "end": 139.57
+  },
+  {
+   "word": "arıyordu.",
+   "start": 139.57,
+   "end": 140.25
+  },
+  {
+   "word": "Dünyayı",
+   "start": 140.47,
+   "end": 140.85
+  },
+  {
+   "word": "kurtardıklarını",
+   "start": 140.85,
+   "end": 141.61
+  },
+  {
+   "word": "herkese",
+   "start": 141.61,
+   "end": 142.19
+  },
+  {
+   "word": "anlatmak",
+   "start": 142.19,
+   "end": 142.65
+  },
+  {
+   "word": "istiyorlardı.",
+   "start": 142.65,
+   "end": 143.45
+  },
+  {
+   "word": "Birkaç",
+   "start": 143.63,
+   "end": 144.03
+  },
+  {
+   "word": "gün",
+   "start": 144.03,
+   "end": 144.17
+  },
+  {
+   "word": "sonra,",
+   "start": 144.17,
+   "end": 144.57
+  },
+  {
+   "word": "Noel",
+   "start": 144.57,
+   "end": 145.09
+  },
+  {
+   "word": "arifesinde,",
+   "start": 145.09,
+   "end": 145.73
+  },
+  {
+   "word": "evin",
+   "start": 145.73,
+   "end": 146.33
+  },
+  {
+   "word": "önüne",
+   "start": 146.33,
+   "end": 146.59
+  },
+  {
+   "word": "çıkıp",
+   "start": 146.59,
+   "end": 146.95
+  },
+  {
+   "word": "ilahiler",
+   "start": 146.95,
+   "end": 147.49
+  },
+  {
+   "word": "söylediler.",
+   "start": 147.49,
+   "end": 148.23
+  },
+  {
+   "word": "Yeni",
+   "start": 148.43,
+   "end": 148.67
+  },
+  {
+   "word": "bir",
+   "start": 148.67,
+   "end": 148.81
+  },
+  {
+   "word": "ziyaret",
+   "start": 148.81,
+   "end": 149.23
+  },
+  {
+   "word": "bekliyorlardı.",
+   "start": 149.23,
+   "end": 150.09
+  },
+  {
+   "word": "Kaldırımda",
+   "start": 150.29,
+   "end": 150.83
+  },
+  {
+   "word": "kalabalık",
+   "start": 150.83,
+   "end": 151.37
+  },
+  {
+   "word": "bir",
+   "start": 151.37,
+   "end": 151.51
+  },
+  {
+   "word": "meraklı",
+   "start": 151.51,
+   "end": 151.95
+  },
+  {
+   "word": "topluluğu",
+   "start": 151.95,
+   "end": 152.41
+  },
+  {
+   "word": "birikti,",
+   "start": 152.41,
+   "end": 152.89
+  },
+  {
+   "word": "sonunda",
+   "start": 153.17,
+   "end": 153.51
+  },
+  {
+   "word": "polis",
+   "start": 153.51,
+   "end": 153.85
+  },
+  {
+   "word": "çağrıldı.",
+   "start": 153.85,
+   "end": 154.45
+  },
+  {
+   "word": "Gelen",
+   "start": 154.67,
+   "end": 154.97
+  },
+  {
+   "word": "yine",
+   "start": 154.97,
+   "end": 155.37
+  },
+  {
+   "word": "bir",
+   "start": 155.37,
+   "end": 155.55
+  },
+  {
+   "word": "uzay",
+   "start": 155.55,
+   "end": 155.87
+  },
+  {
+   "word": "gemisi",
+   "start": 155.87,
+   "end": 156.23
+  },
+  {
+   "word": "değildi.",
+   "start": 156.23,
+   "end": 156.79
+  },
+  {
+   "word": "Kısa",
+   "start": 156.97,
+   "end": 157.19
+  },
+  {
+   "word": "süre",
+   "start": 157.19,
+   "end": 157.43
+  },
+  {
+   "word": "sonra",
+   "start": 157.43,
+   "end": 157.75
+  },
+  {
+   "word": "Dorothy",
+   "start": 157.75,
+   "end": 158.19
+  },
+  {
+   "word": "Martin",
+   "start": 158.19,
+   "end": 158.59
+  },
+  {
+   "word": "hakkında",
+   "start": 158.59,
+   "end": 159.03
+  },
+  {
+   "word": "yasal",
+   "start": 159.03,
+   "end": 159.47
+  },
+  {
+   "word": "sorunlar",
+   "start": 159.47,
+   "end": 159.93
+  },
+  {
+   "word": "başladı",
+   "start": 159.93,
+   "end": 160.37
+  },
+  {
+   "word": "ve",
+   "start": 160.37,
+   "end": 160.73
+  },
+  {
+   "word": "Chicago'dan",
+   "start": 160.73,
+   "end": 161.45
+  },
+  {
+   "word": "ayrıldı.",
+   "start": 161.45,
+   "end": 161.99
+  },
+  {
+   "word": "Ama",
+   "start": 162.15,
+   "end": 162.33
+  },
+  {
+   "word": "asıl",
+   "start": 162.33,
+   "end": 162.81
+  },
+  {
+   "word": "tuhaf",
+   "start": 162.81,
+   "end": 163.17
+  },
+  {
+   "word": "olan",
+   "start": 163.17,
+   "end": 163.37
+  },
+  {
+   "word": "şu:",
+   "start": 163.37,
+   "end": 163.95
+  },
+  {
+   "word": "Kanıt",
+   "start": 163.95,
+   "end": 164.33
+  },
+  {
+   "word": "ortadaydı.",
+   "start": 164.33,
+   "end": 165.05
+  },
+  {
+   "word": "Saat",
+   "start": 165.27,
+   "end": 165.57
+  },
+  {
+   "word": "çalmış,",
+   "start": 165.57,
+   "end": 166.33
+  },
+  {
+   "word": "sel",
+   "start": 166.33,
+   "end": 166.59
+  },
+  {
+   "word": "gelmemiş,",
+   "start": 166.59,
+   "end": 167.51
+  },
+  {
+   "word": "daire",
+   "start": 167.51,
+   "end": 167.83
+  },
+  {
+   "word": "inmemişti.",
+   "start": 167.83,
+   "end": 168.65
+  },
+  {
+   "word": "Peki",
+   "start": 168.83,
+   "end": 169.05
+  },
+  {
+   "word": "neden",
+   "start": 169.05,
+   "end": 169.53
+  },
+  {
+   "word": "vazgeçmek",
+   "start": 169.53,
+   "end": 170.23
+  },
+  {
+   "word": "yerine",
+   "start": 170.23,
+   "end": 170.59
+  },
+  {
+   "word": "daha",
+   "start": 170.59,
+   "end": 170.89
+  },
+  {
+   "word": "yüksek",
+   "start": 170.89,
+   "end": 171.31
+  },
+  {
+   "word": "sesle",
+   "start": 171.31,
+   "end": 171.59
+  },
+  {
+   "word": "konuşmaya",
+   "start": 171.59,
+   "end": 172.05
+  },
+  {
+   "word": "başladılar?",
+   "start": 172.05,
+   "end": 172.79
+  },
+  {
+   "word": "Festinger'in",
+   "start": 174.66,
+   "end": 175.26
+  },
+  {
+   "word": "cevabı",
+   "start": 175.26,
+   "end": 175.76
+  },
+  {
+   "word": "bir",
+   "start": 175.76,
+   "end": 176.12
+  },
+  {
+   "word": "yıl",
+   "start": 176.12,
+   "end": 176.32
+  },
+  {
+   "word": "sonra",
+   "start": 176.32,
+   "end": 176.64
+  },
+  {
+   "word": "bir",
+   "start": 176.64,
+   "end": 176.82
+  },
+  {
+   "word": "kavrama",
+   "start": 176.82,
+   "end": 177.26
+  },
+  {
+   "word": "dönüştü:",
+   "start": 177.26,
+   "end": 177.86
+  },
+  {
+   "word": "Bilişsel",
+   "start": 178.1,
+   "end": 178.68
+  },
+  {
+   "word": "uyumsuzluk.",
+   "start": 178.68,
+   "end": 179.58
+  },
+  {
+   "word": "Kafamızda",
+   "start": 179.76,
+   "end": 180.3
+  },
+  {
+   "word": "birbiriyle",
+   "start": 180.3,
+   "end": 180.86
+  },
+  {
+   "word": "çatışan",
+   "start": 180.86,
+   "end": 181.36
+  },
+  {
+   "word": "iki",
+   "start": 181.36,
+   "end": 181.6
+  },
+  {
+   "word": "düşünce",
+   "start": 181.6,
+   "end": 182.08
+  },
+  {
+   "word": "olduğunda,",
+   "start": 182.08,
+   "end": 182.6
+  },
+  {
+   "word": "rahatsız",
+   "start": 182.6,
+   "end": 183.36
+  },
+  {
+   "word": "edici",
+   "start": 183.36,
+   "end": 183.62
+  },
+  {
+   "word": "bir",
+   "start": 183.62,
+   "end": 183.76
+  },
+  {
+   "word": "gerilim",
+   "start": 183.76,
+   "end": 184.16
+  },
+  {
+   "word": "doğar.",
+   "start": 184.16,
+   "end": 184.64
+  },
+  {
+   "word": "Mesela:",
+   "start": 184.86,
+   "end": 185.4
+  },
+  {
+   "word": "\"Her",
+   "start": 185.4,
+   "end": 185.72
+  },
+  {
+   "word": "şeyimi",
+   "start": 185.72,
+   "end": 186.08
+  },
+  {
+   "word": "bu",
+   "start": 186.08,
+   "end": 186.28
+  },
+  {
+   "word": "inanca",
+   "start": 186.28,
+   "end": 186.7
+  },
+  {
+   "word": "verdim.\"",
+   "start": 186.7,
+   "end": 187.08
+  },
+  {
+   "word": "ve",
+   "start": 187.08,
+   "end": 187.48
+  },
+  {
+   "word": "\"Bu",
+   "start": 187.48,
+   "end": 187.96
+  },
+  {
+   "word": "inanç",
+   "start": 187.96,
+   "end": 188.38
+  },
+  {
+   "word": "yanlış",
+   "start": 188.38,
+   "end": 188.76
+  },
+  {
+   "word": "çıktı.\"",
+   "start": 188.76,
+   "end": 189.3
+  },
+  {
+   "word": "Bu",
+   "start": 189.46,
+   "end": 189.6
+  },
+  {
+   "word": "gerilimden",
+   "start": 189.6,
+   "end": 190.12
+  },
+  {
+   "word": "kurtulmanın",
+   "start": 190.12,
+   "end": 190.82
+  },
+  {
+   "word": "iki",
+   "start": 190.82,
+   "end": 191.04
+  },
+  {
+   "word": "yolu",
+   "start": 191.04,
+   "end": 191.34
+  },
+  {
+   "word": "var.",
+   "start": 191.34,
+   "end": 191.64
+  },
+  {
+   "word": "Ya",
+   "start": 191.88,
+   "end": 192.0
+  },
+  {
+   "word": "inancı",
+   "start": 192.0,
+   "end": 192.44
+  },
+  {
+   "word": "bırakırsın,",
+   "start": 192.44,
+   "end": 193.02
+  },
+  {
+   "word": "ya",
+   "start": 193.02,
+   "end": 193.42
+  },
+  {
+   "word": "da",
+   "start": 193.42,
+   "end": 193.56
+  },
+  {
+   "word": "gerçeği",
+   "start": 193.56,
+   "end": 194.08
+  },
+  {
+   "word": "yeniden",
+   "start": 194.08,
+   "end": 194.5
+  },
+  {
+   "word": "yorumlarsın.",
+   "start": 194.5,
+   "end": 195.26
+  },
+  {
+   "word": "Bu",
+   "start": 195.38,
+   "end": 195.5
+  },
+  {
+   "word": "gruptaki",
+   "start": 195.5,
+   "end": 195.96
+  },
+  {
+   "word": "bazı",
+   "start": 195.96,
+   "end": 196.34
+  },
+  {
+   "word": "insanlar",
+   "start": 196.34,
+   "end": 196.8
+  },
+  {
+   "word": "işini",
+   "start": 196.8,
+   "end": 197.3
+  },
+  {
+   "word": "bırakmış,",
+   "start": 197.3,
+   "end": 197.96
+  },
+  {
+   "word": "eşyalarını",
+   "start": 198.06,
+   "end": 198.64
+  },
+  {
+   "word": "dağıtmış,",
+   "start": 198.64,
+   "end": 199.36
+  },
+  {
+   "word": "çevresiyle",
+   "start": 199.36,
+   "end": 199.96
+  },
+  {
+   "word": "bağlarını",
+   "start": 200.06,
+   "end": 200.4
+  },
+  {
+   "word": "koparmıştı.",
+   "start": 200.4,
+   "end": 201.28
+  },
+  {
+   "word": "Geri",
+   "start": 201.28,
+   "end": 201.68
+  },
+  {
+   "word": "dönmek,",
+   "start": 201.68,
+   "end": 202.04
+  },
+  {
+   "word": "\"Hepsi",
+   "start": 202.26,
+   "end": 202.68
+  },
+  {
+   "word": "boşunaydı.\"",
+   "start": 202.68,
+   "end": 203.36
+  },
+  {
+   "word": "demek",
+   "start": 203.36,
+   "end": 203.74
+  },
+  {
+   "word": "olacaktı.",
+   "start": 203.94,
+   "end": 204.48
+  },
+  {
+   "word": "Üstelik",
+   "start": 204.48,
+   "end": 205.0
+  },
+  {
+   "word": "yalnız",
+   "start": 205.0,
+   "end": 205.36
+  },
+  {
+   "word": "değillerdi.",
+   "start": 205.36,
+   "end": 206.12
+  },
+  {
+   "word": "Birbirlerine",
+   "start": 206.26,
+   "end": 206.92
+  },
+  {
+   "word": "\"Haklıydık.\"",
+   "start": 206.92,
+   "end": 207.74
+  },
+  {
+   "word": "dedikçe,",
+   "start": 207.86,
+   "end": 208.36
+  },
+  {
+   "word": "yanılmak",
+   "start": 208.36,
+   "end": 209.06
+  },
+  {
+   "word": "imkânsız",
+   "start": 209.06,
+   "end": 209.66
+  },
+  {
+   "word": "hale",
+   "start": 209.66,
+   "end": 209.94
+  },
+  {
+   "word": "geldi.",
+   "start": 210.14,
+   "end": 210.42
+  },
+  {
+   "word": "Ve",
+   "start": 210.42,
+   "end": 210.68
+  },
+  {
+   "word": "kendini",
+   "start": 210.68,
+   "end": 211.12
+  },
+  {
+   "word": "ikna",
+   "start": 211.12,
+   "end": 211.46
+  },
+  {
+   "word": "etmenin",
+   "start": 211.46,
+   "end": 211.92
+  },
+  {
+   "word": "en",
+   "start": 212.02,
+   "end": 212.2
+  },
+  {
+   "word": "kolay",
+   "start": 212.2,
+   "end": 212.5
+  },
+  {
+   "word": "yolu,",
+   "start": 212.5,
+   "end": 212.88
+  },
+  {
+   "word": "başkalarını",
+   "start": 212.88,
+   "end": 213.64
+  },
+  {
+   "word": "ikna",
+   "start": 213.64,
+   "end": 213.96
+  },
+  {
+   "word": "etmekti.",
+   "start": 214.06,
+   "end": 214.7
+  },
+  {
+   "word": "Tanıdık",
+   "start": 214.7,
+   "end": 215.1
+  },
+  {
+   "word": "geldi",
+   "start": 215.1,
+   "end": 215.3
+  },
+  {
+   "word": "mi?",
+   "start": 215.3,
+   "end": 215.62
+  },
+  {
+   "word": "Batan",
+   "start": 215.86,
+   "end": 216.14
+  },
+  {
+   "word": "bir",
+   "start": 216.14,
+   "end": 216.26
+  },
+  {
+   "word": "yatırımdan",
+   "start": 216.26,
+   "end": 216.76
+  },
+  {
+   "word": "çıkamayan",
+   "start": 216.76,
+   "end": 217.34
+  },
+  {
+   "word": "biri.",
+   "start": 217.34,
+   "end": 217.76
+  },
+  {
+   "word": "\"Bu",
+   "start": 217.76,
+   "end": 218.04
+  },
+  {
+   "word": "sefer",
+   "start": 218.04,
+   "end": 218.38
+  },
+  {
+   "word": "olacak.\"",
+   "start": 218.38,
+   "end": 218.78
+  },
+  {
+   "word": "diyen",
+   "start": 218.78,
+   "end": 219.28
+  },
+  {
+   "word": "biri.",
+   "start": 219.28,
+   "end": 219.64
+  },
+  {
+   "word": "İşte",
+   "start": 219.88,
+   "end": 220.04
+  },
+  {
+   "word": "o",
+   "start": 220.04,
+   "end": 220.32
+  },
+  {
+   "word": "tanıdık",
+   "start": 220.32,
+   "end": 220.8
+  },
+  {
+   "word": "his",
+   "start": 220.8,
+   "end": 221.02
+  },
+  {
+   "word": "bu.",
+   "start": 221.02,
+   "end": 221.46
+  },
+  {
+   "word": "Peki",
+   "start": 223.31,
+   "end": 223.55
+  },
+  {
+   "word": "ikinci",
+   "start": 223.55,
+   "end": 224.09
+  },
+  {
+   "word": "bölümde",
+   "start": 224.09,
+   "end": 224.49
+  },
+  {
+   "word": "aklınızda",
+   "start": 224.49,
+   "end": 225.09
+  },
+  {
+   "word": "tutmanızı",
+   "start": 225.09,
+   "end": 225.61
+  },
+  {
+   "word": "istediğim",
+   "start": 225.61,
+   "end": 226.11
+  },
+  {
+   "word": "o",
+   "start": 226.11,
+   "end": 226.31
+  },
+  {
+   "word": "ayrıntı?",
+   "start": 226.31,
+   "end": 227.13
+  },
+  {
+   "word": "Gizli",
+   "start": 227.13,
+   "end": 227.57
+  },
+  {
+   "word": "gözlemciler.",
+   "start": 227.57,
+   "end": 228.41
+  },
+  {
+   "word": "Eleştirmenlere",
+   "start": 228.61,
+   "end": 229.37
+  },
+  {
+   "word": "göre",
+   "start": 229.37,
+   "end": 229.59
+  },
+  {
+   "word": "bu",
+   "start": 229.59,
+   "end": 229.93
+  },
+  {
+   "word": "küçük",
+   "start": 229.93,
+   "end": 230.23
+  },
+  {
+   "word": "grubun",
+   "start": 230.23,
+   "end": 230.67
+  },
+  {
+   "word": "neredeyse",
+   "start": 230.67,
+   "end": 231.33
+  },
+  {
+   "word": "üçte",
+   "start": 231.33,
+   "end": 231.67
+  },
+  {
+   "word": "biri",
+   "start": 231.67,
+   "end": 231.89
+  },
+  {
+   "word": "aslında",
+   "start": 231.89,
+   "end": 232.47
+  },
+  {
+   "word": "gözlemciydi.",
+   "start": 232.47,
+   "end": 233.41
+  },
+  {
+   "word": "Yani",
+   "start": 233.59,
+   "end": 233.81
+  },
+  {
+   "word": "grubun",
+   "start": 233.81,
+   "end": 234.29
+  },
+  {
+   "word": "\"Yalnız",
+   "start": 234.29,
+   "end": 234.85
+  },
+  {
+   "word": "değiliz.\"",
+   "start": 234.85,
+   "end": 235.29
+  },
+  {
+   "word": "hissini",
+   "start": 235.29,
+   "end": 235.65
+  },
+  {
+   "word": "besleyenlerin",
+   "start": 235.65,
+   "end": 236.33
+  },
+  {
+   "word": "bir",
+   "start": 236.33,
+   "end": 236.55
+  },
+  {
+   "word": "kısmı,",
+   "start": 236.55,
+   "end": 236.99
+  },
+  {
+   "word": "onları",
+   "start": 236.99,
+   "end": 237.53
+  },
+  {
+   "word": "inceleyen",
+   "start": 237.53,
+   "end": 238.11
+  },
+  {
+   "word": "insanlardı.",
+   "start": 238.11,
+   "end": 238.89
+  },
+  {
+   "word": "2025'te",
+   "start": 239.07,
+   "end": 240.07
+  },
+  {
+   "word": "Festinger'in",
+   "start": 240.07,
+   "end": 240.79
+  },
+  {
+   "word": "arşivdeki",
+   "start": 240.79,
+   "end": 241.37
+  },
+  {
+   "word": "notları",
+   "start": 241.37,
+   "end": 241.75
+  },
+  {
+   "word": "açıldı.",
+   "start": 241.75,
+   "end": 242.35
+  },
+  {
+   "word": "Bazı",
+   "start": 242.45,
+   "end": 242.75
+  },
+  {
+   "word": "araştırmacılar",
+   "start": 242.75,
+   "end": 243.51
+  },
+  {
+   "word": "bu",
+   "start": 243.51,
+   "end": 243.69
+  },
+  {
+   "word": "notlara",
+   "start": 243.69,
+   "end": 244.07
+  },
+  {
+   "word": "bakarak,",
+   "start": 244.07,
+   "end": 244.53
+  },
+  {
+   "word": "ekibin",
+   "start": 244.53,
+   "end": 245.11
+  },
+  {
+   "word": "grubu",
+   "start": 245.11,
+   "end": 245.49
+  },
+  {
+   "word": "sanıldığından",
+   "start": 245.49,
+   "end": 246.23
+  },
+  {
+   "word": "çok",
+   "start": 246.23,
+   "end": 246.47
+  },
+  {
+   "word": "daha",
+   "start": 246.47,
+   "end": 246.71
+  },
+  {
+   "word": "fazla",
+   "start": 246.71,
+   "end": 247.05
+  },
+  {
+   "word": "etkilediğini",
+   "start": 247.05,
+   "end": 247.63
+  },
+  {
+   "word": "öne",
+   "start": 247.63,
+   "end": 247.85
+  },
+  {
+   "word": "sürdü.",
+   "start": 247.85,
+   "end": 248.27
+  },
+  {
+   "word": "Başkaları",
+   "start": 248.45,
+   "end": 248.95
+  },
+  {
+   "word": "bu",
+   "start": 248.95,
+   "end": 249.13
+  },
+  {
+   "word": "iddiayı",
+   "start": 249.13,
+   "end": 249.61
+  },
+  {
+   "word": "abartılı",
+   "start": 249.61,
+   "end": 250.13
+  },
+  {
+   "word": "buluyor.",
+   "start": 250.13,
+   "end": 250.87
+  },
+  {
+   "word": "Tartışma",
+   "start": 250.87,
+   "end": 251.35
+  },
+  {
+   "word": "sürüyor.",
+   "start": 251.35,
+   "end": 251.87
+  },
+  {
+   "word": "Ama",
+   "start": 252.11,
+   "end": 252.29
+  },
+  {
+   "word": "bilişsel",
+   "start": 252.29,
+   "end": 252.83
+  },
+  {
+   "word": "uyumsuzluk,",
+   "start": 252.83,
+   "end": 253.49
+  },
+  {
+   "word": "bu",
+   "start": 253.49,
+   "end": 253.81
+  },
+  {
+   "word": "tek",
+   "start": 253.81,
+   "end": 254.07
+  },
+  {
+   "word": "hikâyeden",
+   "start": 254.07,
+   "end": 254.61
+  },
+  {
+   "word": "çok",
+   "start": 254.61,
+   "end": 254.91
+  },
+  {
+   "word": "daha",
+   "start": 254.91,
+   "end": 255.17
+  },
+  {
+   "word": "fazla",
+   "start": 255.17,
+   "end": 255.53
+  },
+  {
+   "word": "deneyle",
+   "start": 255.53,
+   "end": 255.95
+  },
+  {
+   "word": "desteklendi.",
+   "start": 255.95,
+   "end": 256.73
+  },
+  {
+   "word": "Yani",
+   "start": 256.95,
+   "end": 257.17
+  },
+  {
+   "word": "cevap",
+   "start": 257.15,
+   "end": 257.57
+  },
+  {
+   "word": "şu:",
+   "start": 257.57,
+   "end": 257.95
+  },
+  {
+   "word": "İnsan",
+   "start": 257.95,
+   "end": 258.37
+  },
+  {
+   "word": "kanıtı",
+   "start": 258.37,
+   "end": 258.85
+  },
+  {
+   "word": "görünce",
+   "start": 258.85,
+   "end": 259.31
+  },
+  {
+   "word": "hemen",
+   "start": 259.31,
+   "end": 259.71
+  },
+  {
+   "word": "vazgeçmez.",
+   "start": 259.71,
+   "end": 260.63
+  },
+  {
+   "word": "Çünkü",
+   "start": 260.81,
+   "end": 261.03
+  },
+  {
+   "word": "vazgeçmek,",
+   "start": 261.03,
+   "end": 261.81
+  },
+  {
+   "word": "sadece",
+   "start": 261.81,
+   "end": 262.29
+  },
+  {
+   "word": "bir",
+   "start": 262.29,
+   "end": 262.57
+  },
+  {
+   "word": "fikri",
+   "start": 262.57,
+   "end": 262.93
+  },
+  {
+   "word": "değil,",
+   "start": 262.93,
+   "end": 263.39
+  },
+  {
+   "word": "o",
+   "start": 263.39,
+   "end": 263.63
+  },
+  {
+   "word": "fikre",
+   "start": 263.63,
+   "end": 263.97
+  },
+  {
+   "word": "verdiği",
+   "start": 263.97,
+   "end": 264.43
+  },
+  {
+   "word": "her",
+   "start": 264.43,
+   "end": 264.73
+  },
+  {
+   "word": "şeyi",
+   "start": 264.73,
+   "end": 264.97
+  },
+  {
+   "word": "kaybetmek",
+   "start": 264.97,
+   "end": 265.57
+  },
+  {
+   "word": "demektir.",
+   "start": 265.57,
+   "end": 266.17
+  },
+  {
+   "word": "Bu",
+   "start": 266.31,
+   "end": 266.45
+  },
+  {
+   "word": "yüzden",
+   "start": 266.45,
+   "end": 266.79
+  },
+  {
+   "word": "bazen",
+   "start": 266.79,
+   "end": 267.43
+  },
+  {
+   "word": "en",
+   "start": 267.43,
+   "end": 267.71
+  },
+  {
+   "word": "yüksek",
+   "start": 267.71,
+   "end": 268.07
+  },
+  {
+   "word": "sesle",
+   "start": 268.07,
+   "end": 268.39
+  },
+  {
+   "word": "konuşanlar,",
+   "start": 268.39,
+   "end": 269.05
+  },
+  {
+   "word": "en",
+   "start": 269.05,
+   "end": 269.49
+  },
+  {
+   "word": "çok",
+   "start": 269.49,
+   "end": 269.69
+  },
+  {
+   "word": "yanılanlardır.",
+   "start": 269.69,
+   "end": 270.65
+  }
+ ],
+ "duration": 270.73
+}

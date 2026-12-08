@@ -41,6 +41,7 @@ import {
   isKnownValue,
   normalizeTr,
   loadTopicRegistry,
+  loadPools,
 } from './config.mjs';
 import { loadManifestHistory, loadCoveredTopicsFromMasterRules, isStrictlyAfter } from './history.mjs';
 
@@ -142,7 +143,11 @@ export function validateManifest(manifestInput, options = {}) {
     return { ok: false, mode: explicitMode || 'strict', errors, warnings, manifest: null };
   }
 
-  const effectiveMode = explicitMode || (manifest.validation_mode === 'legacy' || manifest.legacy ? 'legacy' : 'strict');
+  const effectiveMode = explicitMode || (
+    manifest.validation_mode === 'legacy' || manifest.legacy
+      ? 'legacy'
+      : (manifest.validation_mode === 'pilot' || manifest.pilot ? 'pilot' : 'strict')
+  );
 
   // Kural 1: Zorunlu temel alanlar
   const requiredTop = ['id', 'konu', 'tarih', 'duration_sec', 'seed', 'music', 'sfx_set', 'location', 'characters', 'palette', 'narrative_structure', 'hook_text', 'outro_text', 'sources'];
@@ -179,6 +184,8 @@ export function validateManifest(manifestInput, options = {}) {
   const dur = Number(manifest.duration_sec);
   if (!limits) {
     addError('Kural 13', 'format', `Geçersiz format: ${format}`, 'format değerini "short" veya "long" yapın.');
+  } else if (effectiveMode === 'pilot' && format === 'long' && !Number.isNaN(dur) && dur >= 90 && dur < limits.min) {
+    addWarning('Kural 13', 'duration_sec', `[PILOT] 3 bölümlük pilot süresi (${dur} sn) ${limits.min} sn alt sınırından kısadır; tam videoda 240–480 sn zorunludur.`);
   } else if (Number.isNaN(dur) || dur < limits.min || dur > limits.max) {
     addError(
       'Kural 2',
@@ -193,12 +200,17 @@ export function validateManifest(manifestInput, options = {}) {
       .filter((n) => !Number.isNaN(n));
     const prevDur = sameFormatHistory.length > 0 ? sameFormatHistory[sameFormatHistory.length - 1] : null;
     if (prevDur !== null && Math.abs(dur - prevDur) < CONSECUTIVE_DURATION_MIN_DIFF) {
-      addError(
-        'Kural 2',
-        'duration_sec',
-        `Ardışık iki videonun süresi arasında en az ${CONSECUTIVE_DURATION_MIN_DIFF} sn fark olmalı (önceki: ${prevDur} sn, yeni: ${dur} sn).`,
-        `Süreyi ${prevDur} sn değerinden en az ${CONSECUTIVE_DURATION_MIN_DIFF} sn farklı olacak şekilde değiştirin.`
-      );
+      const consecMsg = `Ardışık iki videonun süresi arasında en az ${CONSECUTIVE_DURATION_MIN_DIFF} sn fark olmalı (önceki: ${prevDur} sn, yeni: ${dur} sn).`;
+      if (effectiveMode === 'pilot') {
+        addWarning('Kural 2', 'duration_sec', `[PILOT] ${consecMsg} Ses kaydı sabit olduğu için pilot modda kabul edildi.`);
+      } else {
+        addError(
+          'Kural 2',
+          'duration_sec',
+          consecMsg,
+          `Süreyi ${prevDur} sn değerinden en az ${CONSECUTIVE_DURATION_MIN_DIFF} sn farklı olacak şekilde değiştirin.`
+        );
+      }
     }
     const last10Durs = sameFormatHistory.slice(-DURATION_RECENT_WINDOW);
     const similarMatches = last10Durs.filter(
@@ -436,6 +448,22 @@ export function validateManifest(manifestInput, options = {}) {
     addError('Kural B', 'hook_type', `Ardışık iki videoda aynı hook türü (${manifest.hook_type}) kullanılamaz.`, 'Önceki videodan farklı bir hook_type seçin.');
   }
 
+  // Bölüm 14.1: anlatı türü rotasyonu
+  const validNarrativeTypes = (loadPools().narrativeData.narrative_types || []).map((t) => t.id);
+  if (!isKnownValue(manifest.narrative_type)) {
+    if (effectiveMode === 'strict') addError('Kural 14', 'narrative_type', 'narrative_type alanı zorunludur.', `pools/narrative_structures.json içinden bir anlatı türü seçin (${validNarrativeTypes.join(', ')}).`);
+  } else if (validNarrativeTypes.length > 0 && !validNarrativeTypes.includes(manifest.narrative_type)) {
+    addError('Kural 14', 'narrative_type', `Bilinmeyen narrative_type (${manifest.narrative_type}).`, `Geçerli türler: ${validNarrativeTypes.join(', ')}.`);
+  } else {
+    if (prevVideo && isKnownValue(prevVideo.narrative_type) && prevVideo.narrative_type === manifest.narrative_type) {
+      addError('Kural 14', 'narrative_type', `Ardışık iki videoda aynı anlatı türü (${manifest.narrative_type}) kullanılamaz.`, 'Önceki videodan farklı bir narrative_type seçin.');
+    }
+    const lastTypes = priorHistory.slice(-5).map((m) => m.narrative_type).filter(isKnownValue);
+    if (lastTypes.length >= 5 && new Set([...lastTypes, manifest.narrative_type]).size < 3) {
+      addError('Kural 14', 'narrative_type', 'Son 6 videoda en az 3 farklı anlatı türü bulunmalıdır.', 'Son videolarda kullanılmamış bir narrative_type seçin.');
+    }
+  }
+
   const normHook = normalizeTr(manifest.hook_text);
   const normOutro = normalizeTr(manifest.outro_text);
   if (normHook && normHook !== 'unknown' && allHistory.some((m) => normalizeTr(m.hook_text) === normHook)) {
@@ -464,9 +492,13 @@ export function validateManifest(manifestInput, options = {}) {
   // Kural C & Bölüm 13 (v2): Uzun video kuralları, desen kırıcılar, türetilmiş kısa videolar, compilation yasağı, topic_registry
   if (format === 'long') {
     const chaps = manifest.chapters;
-    if (!Array.isArray(chaps) || chaps.length < LONG_CHAPTERS_MIN || chaps.length > LONG_CHAPTERS_MAX) {
-      addError('Kural C', 'chapters', `Uzun videoda bölüm sayısı ${LONG_CHAPTERS_MIN}–${LONG_CHAPTERS_MAX} aralığında olmalıdır (mevcut: ${Array.isArray(chaps) ? chaps.length : 0}).`, '6-8 arası bölüm tanımlayın.');
+    const minChaps = effectiveMode === 'pilot' ? 3 : LONG_CHAPTERS_MIN;
+    if (!Array.isArray(chaps) || chaps.length < minChaps || chaps.length > LONG_CHAPTERS_MAX) {
+      addError('Kural C', 'chapters', `Uzun videoda bölüm sayısı ${minChaps}–${LONG_CHAPTERS_MAX} aralığında olmalıdır (mevcut: ${Array.isArray(chaps) ? chaps.length : 0}).`, '6-8 arası bölüm tanımlayın.');
     } else {
+      if (effectiveMode === 'pilot' && chaps.length < LONG_CHAPTERS_MIN) {
+        addWarning('Kural C', 'chapters', `[PILOT] Bölüm sayısı (${chaps.length}) pilot modda kabul edildi; tam videoda ${LONG_CHAPTERS_MIN}–${LONG_CHAPTERS_MAX} bölüm zorunludur.`);
+      }
       let prevStart = -1;
       let prevSet = null;
       let prevPal = null;
@@ -494,8 +526,10 @@ export function validateManifest(manifestInput, options = {}) {
         prevPal = isKnownValue(c.palette_id) ? c.palette_id : null;
       }
       const lastEnd = Number(chaps[chaps.length - 1]?.end ?? dur);
-      if (!Number.isNaN(dur) && Math.abs(lastEnd - dur) > 2) {
-        addError('Kural C', 'chapters', `Bölümlerin toplam bitişi (${lastEnd} sn) video süresiyle (${dur} sn) uyuşmuyor.`, 'Son bölüm bitişini duration_sec ile hizalayın.');
+      // Outro (engine/src/outro_scene.js) bölüm sayılmaz: manifest.outro_sec kadar süre toplam süreden düşülür.
+      const outroSec = Number(manifest.outro_sec) > 0 ? Number(manifest.outro_sec) : 0;
+      if (!Number.isNaN(dur) && Math.abs(lastEnd - (dur - outroSec)) > 2) {
+        addError('Kural C', 'chapters', `Bölümlerin toplam bitişi (${lastEnd} sn) video süresiyle (${dur} sn${outroSec ? ` - outro ${outroSec} sn` : ''}) uyuşmuyor.`, 'Son bölüm bitişini duration_sec (varsa outro_sec düşülmüş) ile hizalayın.');
       }
     }
     if (!/\b00:00\b/.test(String(manifest.metadata?.description || ''))) {
@@ -530,7 +564,7 @@ export function validateManifest(manifestInput, options = {}) {
           break;
         }
       }
-      const tailGap = !Number.isNaN(dur) ? dur - Number(sortedPi[sortedPi.length - 1].t) : 0;
+      const tailGap = !Number.isNaN(dur) ? dur - (Number(manifest.outro_sec) > 0 ? Number(manifest.outro_sec) : 0) - Number(sortedPi[sortedPi.length - 1].t) : 0; // outro kendi animasyonuyla ritmi taşır
       if (tailGap > PATTERN_INTERRUPT_MAX_GAP_SEC) {
         addError('Kural C', 'pattern_interrupts', `Son desen kırıcı ile bitiş arasında ${tailGap} sn boşluk var (<= ${PATTERN_INTERRUPT_MAX_GAP_SEC} sn olmalı).`, 'Video sonuna yakın bir desen kırıcı daha ekleyin.');
       }
@@ -614,6 +648,7 @@ export function validateManifest(manifestInput, options = {}) {
   if (!Array.isArray(sources) || sources.length === 0) {
     addError('Kural 7', 'sources', 'En az 1 doğrulanmış kaynak girilmeden video üretilemez.', 'Araştırmacı, çalışma/olay adı, yıl ve dogrulama_durumu="dogrulandi" içeren kaynak ekleyin.');
   } else {
+    const verifiedCount = sources.filter((src) => ['dogrulandi', 'doğrulandı', 'verified'].includes(normalizeTr(getField(src, 'dogrulama_durumu', 'doğrulama_durumu')))).length;
     sources.forEach((src, idx) => {
       const titleField = getField(src, 'calisma_olay_adi', 'çalışma/olay adı', 'ad');
       const researcher = getField(src, 'arastirmaci', 'araştırmacı');
@@ -623,7 +658,11 @@ export function validateManifest(manifestInput, options = {}) {
         addError('Kural 7', `sources[${idx}]`, `Kaynak #${idx + 1} eksik bilgi içeriyor (çalışma/olay adı, araştırmacı, yıl zorunlu).`, 'Eksik kaynak bilgilerini tamamlayın.');
       }
       if (!['dogrulandi', 'doğrulandı', 'verified'].includes(status)) {
-        addError('Kural 7', `sources[${idx}].dogrulama_durumu`, `Kaynak #${idx + 1} doğrulanmamış (durum: "${getField(src, 'dogrulama_durumu', 'doğrulama_durumu') || 'yok'}").`, 'Kaynağı doğrulayıp dogrulama_durumu alanını "dogrulandi" yapın veya videodan çıkarın.');
+        if (effectiveMode === 'pilot' && verifiedCount >= 1 && ['kismi', 'kısmi'].includes(status)) {
+          addWarning('Kural 7', `sources[${idx}].dogrulama_durumu`, `[PILOT] Kaynak #${idx + 1} durumu "${getField(src, 'dogrulama_durumu', 'doğrulama_durumu')}"; tam yayın öncesi doğrulanmalıdır.`);
+        } else {
+          addError('Kural 7', `sources[${idx}].dogrulama_durumu`, `Kaynak #${idx + 1} doğrulanmamış (durum: "${getField(src, 'dogrulama_durumu', 'doğrulama_durumu') || 'yok'}").`, 'Kaynağı doğrulayıp dogrulama_durumu alanını "dogrulandi" yapın veya videodan çıkarın.');
+        }
       }
     });
   }
@@ -671,11 +710,8 @@ export function validateManifest(manifestInput, options = {}) {
       } else if (voiceSource === 'mixed' && (ratio <= 0 || ratio >= 1)) {
         addError('Kural F', 'human_voice_ratio', 'mixed seslendirmede human_voice_ratio 0 ile 1 arasında (hariç) olmalıdır.', 'Karma ses oranını 0.1–0.9 arasında ayarlayın.');
       }
-    } else if (effectiveMode === 'strict') {
+    } else if (effectiveMode === 'strict' || effectiveMode === 'pilot') {
       addError('Kural F', 'human_voice_ratio', 'human_voice_ratio alanı zorunludur.', 'TTS için 0, human için 1, mixed için 0..1 arası değer girin.');
-    }
-    if (format === 'long' && voiceSource === 'tts') {
-      addWarning('Kural F', 'voiceover_source', 'Uzun videoda en az bir bölümün insan sesi (human veya mixed) olması önerilir.');
     }
   }
 
@@ -762,7 +798,7 @@ export function validateManifest(manifestInput, options = {}) {
 
   return {
     ok: errors.length === 0,
-    mode: 'strict',
+    mode: effectiveMode,
     errors,
     warnings,
     manifest,
@@ -777,7 +813,11 @@ export function formatValidationReport(result) {
   const id = result.manifest?.id || '?';
   const lines = [];
   if (result.ok) {
-    const modeTag = result.mode === 'legacy' ? ' [LEGACY MOD - UYARI VERİR, BLOKLAMAZ]' : '';
+    const modeTag = result.mode === 'legacy'
+      ? ' [LEGACY MOD - UYARI VERİR, BLOKLAMAZ]'
+      : result.mode === 'pilot'
+        ? ' [PILOT MOD]'
+        : '';
     lines.push(`[GEÇTİ${modeTag}] video_${id} — Doğrulama tamamlandı (karşılaştırılan geçmiş: ${result.historyCount} video).`);
   } else {
     lines.push(`[DURDURULDU] video_${id} — ${result.errors.length} kural ihlali nedeniyle render/yayın engellendi:`);

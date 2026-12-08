@@ -227,14 +227,23 @@ def build_manifest_score(m):
     # Desen kırıcı "silence_beat" anlarında müziği yumuşakça kıs (ducking)
     pis = list(m.get('pattern_interrupts') or [])
     for ch in chapters:
-        pi = ch.get('pattern_interrupt')
-        if isinstance(pi, dict):
-            s_t = float(ch.get('start', ch.get('start_sec', 0)))
+        s_t = float(ch.get('start', ch.get('start_sec', 0)))
+        ch_pis = []
+        if isinstance(ch.get('pattern_interrupt'), dict):
+            ch_pis.append(ch.get('pattern_interrupt'))
+        if isinstance(ch.get('pattern_interrupts'), list):
+            ch_pis.extend([x for x in ch.get('pattern_interrupts') if isinstance(x, dict)])
+        for pi in ch_pis:
             pis.append({**pi, 't': s_t + float(pi.get('t', 0))})
+    seen_silence = set()
     for pi in pis:
         if pi.get('type') == 'silence_beat':
             t0 = float(pi.get('t', 0))
-            d_pi = float(pi.get('dur', 1.3))
+            key_t = round(t0, 2)
+            if key_t in seen_silence:
+                continue
+            seen_silence.add(key_t)
+            d_pi = float(pi.get('dur', pi.get('duration_sec', 1.3)))
             i0 = max(0, int(t0 * SR))
             i1 = min(N, int((t0 + d_pi) * SR))
             if i1 > i0:
@@ -245,11 +254,15 @@ def build_manifest_score(m):
                     env[-ramp:] = np.linspace(0.05, 1.0, ramp)
                 music[i0:i1] *= env
 
-    if is_long and m.get('voiceover_source', m.get('voice', {}).get('source')) == 'tts' and not (m.get('voice', {}).get('human_segments')):
-        print('UYARI: Uzun videoda (format=long) tamamen TTS seçili; en az bir bölümde insan sesi kaydı önerilir.', file=sys.stderr)
     return music
 
-if manifest:
+score_py = story / 'audio' / 'score.py'
+if score_py.exists():
+    # hikâyeye özel, yeni bestelenmiş skor (MASTER §17.10): şablon skoru ve sessizlik kısmalarını devre dışı bırakır
+    _ns = {}; exec(compile(open(score_py, encoding='utf-8').read(), str(score_py), 'exec'), _ns)
+    music = np.asarray(_ns['build'](DUR, SR, {'band': band, 'env_ad': env_ad, 'put': put, 'pad': pad}), dtype=np.float64)[:N]
+    music = np.pad(music, (0, max(0, N - len(music))))
+elif manifest:
     music = build_manifest_score(manifest)
 else:
     # ------------------------------------------------------------------ legacy score (Hicaz on D, 100 bpm)
@@ -346,6 +359,51 @@ for c in cues['cues']:
             j = int(rng.uniform(0, max(0.01, d - .05)) * SR); x[j:j + 200] += rng.standard_normal(min(200, max(0, len(x) - j))) * .6 * np.exp(-np.arange(min(200, max(0, len(x) - j))) / 40)
         put(sfx, t0, x * np.minimum(1, np.arange(len(x)) / SR / .5), .06)
 
+    # --- Görüldü v3 konuya özel sesler (prosedürel) ---
+    elif ty == 'alarm':      # duman alarmı: 3.1 kHz kesik bip (0.12 açık / 0.1 kapalı)
+        tt = np.arange(n) / SR; gate = ((tt % .22) < .12).astype(float)
+        x = np.sign(np.sin(2 * np.pi * 3100 * tt)) * .5 + np.sin(2 * np.pi * 3100 * tt) * .5
+        put(sfx, t0, band(x * gate, 1500, 6000) * np.minimum(1, (d - tt) / .1), c.get('g', .16))
+    elif ty == 'buzz':       # telefon titreşimi: 160 Hz uğultu, iki darbe
+        tt = np.arange(n) / SR; gate = ((tt % .45) < .3).astype(float)
+        x = np.sin(2 * np.pi * 160 * tt) * (.6 + .4 * np.sign(np.sin(2 * np.pi * 32 * tt))) * gate
+        put(sfx, t0, band(x, 90, 900), .5)
+    elif ty == 'pop':        # mesaj gönder / gelen: kısa yukarı kayan ton
+        nb = int(.16 * SR); tt = np.arange(nb) / SR
+        x = np.sin(2 * np.pi * np.cumsum(np.linspace(700, 1500, nb)) / SR) * env_ad(nb, .002, .05)
+        put(sfx, t0, x, c.get('g', .45))
+    elif ty == 'tick':       # mavi tik: iki küçük tık
+        for i, f in enumerate([2200, 2700]):
+            nb = int(.05 * SR); tt = np.arange(nb) / SR
+            put(sfx, t0 + i * .09, np.sin(2 * np.pi * f * tt) * env_ad(nb, .001, .012), .4)
+    elif ty == 'rain':       # otobüs camında yağmur
+        x = band(noise(d), 800, 7000) * .5; tt = np.arange(len(x)) / SR
+        for _ in range(int(d * 22)):
+            j = int(rng.uniform(0, max(0.01, d - .03)) * SR); nb = min(int(.02 * SR), len(x) - j)
+            x[j:j + nb] += band(noise(.02), 2000, 6000)[:nb] * np.exp(-np.arange(nb) / 120) * 1.5
+        put(sfx, t0, x * np.minimum(1, np.minimum(tt / 1.0, (d - tt) / 1.2)), .1)
+    elif ty == 'thud':       # tahta kule / telefon masaya
+        nb = int(.4 * SR); tt = np.arange(nb) / SR
+        x = np.sin(2 * np.pi * (110 + 80 * np.exp(-tt * 30)) * tt) * env_ad(nb, .002, .07) + band(noise(.4), 200, 1500)[:nb] * env_ad(nb, .001, .03) * .6
+        put(sfx, t0, x, c.get('g', .5))
+    elif ty == 'keys':       # klavye / ekran tıklamaları
+        x = np.zeros(n)
+        for _ in range(int(d * 9)):
+            j = int(rng.uniform(0, max(0.01, d - .03)) * SR); nb = min(int(.025 * SR), n - j)
+            x[j:j + nb] += band(noise(.025), 1500, 6000)[:nb] * env_ad(nb, .0005, .004)
+        put(sfx, t0, x, .3)
+    elif ty == 'coin':       # bozuk para
+        nb = int(.5 * SR); tt = np.arange(nb) / SR
+        x = sum(np.sin(2 * np.pi * f * tt) * env_ad(nb, .001, .12) * a for f, a in [(2637, .6), (3951, .4), (5274, .2)])
+        put(sfx, t0, x, .25)
+    elif ty == 'clock':      # saat tiktakı (c.rate tık/sn)
+        rate = c.get('rate', 2)
+        for i in range(int(d * rate)):
+            nb = int(.03 * SR); tt = np.arange(nb) / SR
+            put(sfx, t0 + i / rate, band(noise(.03), 2500, 7000)[:nb] * env_ad(nb, .0005, .006) + np.sin(2 * np.pi * (1300 if i % 2 else 1000) * tt) * env_ad(nb, .0005, .008) * .5, .4)
+    elif ty == 'hum':        # fMRI tarayıcı uğultusu + vuruntu
+        tt = np.arange(n) / SR; x = band(noise(d), 60, 300) * .6 + np.sign(np.sin(2 * np.pi * 4 * tt)) * np.sin(2 * np.pi * 420 * tt) * .15
+        put(sfx, t0, x * np.minimum(1, np.minimum(tt / .8, (d - tt) / .8)), .12)
 # ------------------------------------------------------------------ mix: voice on top, music ducked under it
 voice_path = story / 'voice' / 'voice.wav'
 if voice_path.exists():

@@ -1,0 +1,100 @@
+{
+ "DUR": 270.73,
+ "cues": [
+  {
+   "t": 21.36,
+   "type": "shimmer",
+   "dur": 3.6
+  },
+  {
+   "t": 46.71,
+   "type": "whoosh",
+   "dur": 0.48
+  },
+  {
+   "t": 55.08,
+   "type": "shimmer",
+   "dur": 3.9
+  },
+  {
+   "t": 71.19,
+   "type": "shimmer",
+   "dur": 3.5
+  },
+  {
+   "t": 90.18,
+   "type": "whoosh",
+   "dur": 0.48
+  },
+  {
+   "t": 103.3,
+   "type": "shimmer",
+   "dur": 4.6
+  },
+  {
+   "t": 110.74,
+   "type": "cut",
+   "dur": 1.25
+  },
+  {
+   "t": 130.22,
+   "type": "whoosh",
+   "dur": 0.48
+  },
+  {
+   "t": 135.65,
+   "type": "shimmer",
+   "dur": 3.9
+  },
+  {
+   "t": 146.67,
+   "type": "shimmer",
+   "dur": 3.5
+  },
+  {
+   "t": 163.73,
+   "type": "shimmer",
+   "dur": 3.8
+  },
+  {
+   "t": 174.3,
+   "type": "whoosh",
+   "dur": 0.48
+  },
+  {
+   "t": 181.19,
+   "type": "shimmer",
+   "dur": 4.2
+  },
+  {
+   "t": 206.73,
+   "type": "shimmer",
+   "dur": 3.5
+  },
+  {
+   "t": 214.63,
+   "type": "shimmer",
+   "dur": 3.6
+  },
+  {
+   "t": 222.96,
+   "type": "whoosh",
+   "dur": 0.48
+  },
+  {
+   "t": 227.42,
+   "type": "shimmer",
+   "dur": 3.4
+  },
+  {
+   "t": 238.97,
+   "type": "shimmer",
+   "dur": 4
+  },
+  {
+   "t": 266.1,
+   "type": "cut",
+   "dur": 1
+  }
+ ]
+}

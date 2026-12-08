@@ -1,0 +1,30 @@
+{
+ "DUR": 14.2,
+ "cues": [
+  {
+   "t": 2.55,
+   "type": "whoosh",
+   "dur": 0.48
+  },
+  {
+   "t": 5.35,
+   "type": "whoosh",
+   "dur": 0.48
+  },
+  {
+   "t": 8.55,
+   "type": "whoosh",
+   "dur": 0.48
+  },
+  {
+   "t": 11.35,
+   "type": "whoosh",
+   "dur": 0.48
+  },
+  {
+   "t": 0.9,
+   "type": "shimmer",
+   "dur": 1
+  }
+ ]
+}

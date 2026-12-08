@@ -1,0 +1,6 @@
+{
+  "title": "Outro Önizleme",
+  "chapters": [
+    { "id": "outro", "title": "Sıradaki Mesele", "start": 0, "end": 20, "set_id": "loc_ev_salonu", "palette_id": "pal_kafe_krem", "reel_ready": false, "outro": {} }
+  ]
+}

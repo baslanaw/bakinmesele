@@ -12,8 +12,8 @@ let inst = null;
 export function setup(ctx) {
   inst = buildChapterScene(ctx, {
     wall: '#e6edf5', sideWall: '#cfdae8', floor: '#c9a67c', ceil: '#f2f5f9',
-    accent: '#d49a3a', trim: '#4a6482', board: '#3b6458',
-    mascotX: 1.15, sideX: -1.15, seed: 202, sideExpr: 'focused', sideLook: LOOK.sideCh02,
+    accent: '#d49a3a', trim: '#4a6482', boardTop: '#354586', boardBot: '#4c3e82',
+    mascotX: 0.98, sideX: -0.98, seed: 202, sideExpr: 'focused', sideLook: LOOK.sideCh02,
   });
 }
 export function frame(tLocal, ctx) { return inst.frame(tLocal, ctx); }

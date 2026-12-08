@@ -140,7 +140,8 @@ export class Post {
   constructor(renderer, W, H) {
     this.r = renderer; this.W = W; this.H = H;
     const mk = (depth) => {
-      const rt = new THREE.WebGLRenderTarget(W, H, { samples: depth ? 0 : 0, type: THREE.HalfFloatType });
+      const rt = new THREE.WebGLRenderTarget(W, H, { samples: depth ? 4 : 0, type: THREE.HalfFloatType }   // MSAA on the world/normal passes: stops edges and thin lines crawling between frames
+      );
       if (depth) { rt.depthTexture = new THREE.DepthTexture(W, H); rt.depthTexture.type = THREE.UnsignedIntType; }
       return rt;
     };
@@ -152,7 +153,12 @@ export class Post {
     this.bl = [4, 8, 16, 32, 64].map(d => { const w = Math.max(2, Math.round(W / d)), h = Math.max(2, Math.round(H / d));
       const t = () => new THREE.WebGLRenderTarget(w, h, { type: THREE.HalfFloatType, depthBuffer: false }); return { w, h, a: t(), b: t() }; });
     this.normalMat = new THREE.MeshNormalMaterial();
+    // world depth for the character pass, pushed 8 cm away from the camera: a character that touches or slightly sinks into
+    // furniture (a seat, a table edge, the floor) always wins the depth tie instead of z-fighting with it from frame to frame
     this.depthOnly = new THREE.MeshBasicMaterial({ colorWrite: false });
+    this.depthOnly.onBeforeCompile = (sh) => {
+      sh.vertexShader = sh.vertexShader.replace('#include <project_vertex>', '#include <project_vertex>\n  mvPosition.z -= 0.08; gl_Position = projectionMatrix * mvPosition;');
+    };
     this.fsCam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
     const quad = (frag, uniforms) => {
       const m = new THREE.ShaderMaterial({ vertexShader: FS_VERT, fragmentShader: frag, uniforms, depthTest: false, depthWrite: false });

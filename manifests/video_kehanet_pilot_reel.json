@@ -1,0 +1,241 @@
+{
+  "schema_version": "2.0.0",
+  "validation_mode": "pilot",
+  "id": "kehanet_pilot_reel",
+  "story_slug": "kehanet-reel",
+  "konu": "Festinger — When Prophecy Fails (bilişsel uyumsuzluk) — Reel",
+  "tarih": "2026-12-06",
+  "created_at": "2026-12-06T15:08:19.892Z",
+  "sequence_index": 17,
+  "format": "short",
+  "duration_sec": 36.852,
+  "seed": 253043929,
+  "brand_fixed": {
+    "channel_name": "Bakın, mesele...",
+    "handle": "@bakinmesele",
+    "font_family": "Segoe UI Black",
+    "animation_style": "yumurta-kafa 2D karakter kartı + 3D dünya",
+    "cover_style": "sabit @bakinmesele kapak mantığı",
+    "tone": "sade Türkçe"
+  },
+  "music": {
+    "track_id": "trk_ambient_03",
+    "ad": "Derin Su",
+    "tempo_bpm": 106,
+    "tonalite": "F major",
+    "enstruman_ailesi": "ambient_pad",
+    "mood": "hipnotik",
+    "source_type": "procedural",
+    "license": {
+      "status": "original_procedural",
+      "commercial_use": true,
+      "attribution_required": false,
+      "source": "internal_numpy_synth (engine/audio/mix.py)"
+    },
+    "synth_params": {
+      "scale_root_hz": 174.61,
+      "scale_type": "major",
+      "pattern": "pulse_pad",
+      "brightness": 0.44,
+      "percussion": "none"
+    }
+  },
+  "sfx_set": [
+    {
+      "id": "sfx_tr_shutter_snap",
+      "tur": "gecis",
+      "ad": "Kısa Deklanşör / Kepenk",
+      "synth_type": "shutters",
+      "license": {
+        "status": "original_procedural",
+        "commercial_use": true,
+        "attribution_required": false
+      }
+    },
+    {
+      "id": "sfx_ac_stamp_thud",
+      "tur": "vurgu",
+      "ad": "Mühür Darbesi",
+      "synth_type": "boom",
+      "license": {
+        "status": "original_procedural",
+        "commercial_use": true,
+        "attribution_required": false
+      }
+    },
+    {
+      "id": "sfx_ac_brush_swipe",
+      "tur": "vurgu",
+      "ad": "Fırça Çekişi",
+      "synth_type": "whoosh",
+      "license": {
+        "status": "original_procedural",
+        "commercial_use": true,
+        "attribution_required": false
+      }
+    },
+    {
+      "id": "sfx_am_paper_desk",
+      "tur": "ortam",
+      "ad": "Çalışma Masası Hışırtısı",
+      "synth_type": "pen",
+      "license": {
+        "status": "original_procedural",
+        "commercial_use": true,
+        "attribution_required": false
+      }
+    }
+  ],
+  "location": {
+    "id": "loc_sinema_salonu",
+    "ad": "Sinema Salonu",
+    "kategori": "kultur_eglence",
+    "tanim": "Kademeli bordo kadife koltuklar, duvar aplikleri ve geniş perdeden yansıyan yumuşak ışıkla sinema salonu.",
+    "ic_mekan": true,
+    "isik_tipi": "perde_yansimasi_ve_duvar_apligi"
+  },
+  "characters": [
+    {
+      "id": "char_kaan_33",
+      "ad": "Kaan",
+      "rol": "ana_karakter",
+      "yas": 33,
+      "cinsiyet": "erkek",
+      "kiyafet": "Turuncu-tarçın kadife ceket ve siyah boğazlı kazak",
+      "sac_yuz_ozelligi": "Dalgalı kısa kumral saç, sakalsız",
+      "aksesuar": "Çerçevesiz ince gözlük",
+      "ten_tonu": "buğday",
+      "renk": "#bf6b38",
+      "toon_hint": {
+        "body": "coat",
+        "cloth": "#bf6b38",
+        "clothDark": "#8a4a23",
+        "hairStyle": "short",
+        "hairColor": "#6e4c34",
+        "glasses": "#38303c"
+      }
+    },
+    {
+      "id": "char_ayse_64",
+      "ad": "Ayşe Teyze",
+      "rol": "yan_karakter",
+      "yas": 64,
+      "cinsiyet": "kadın",
+      "kiyafet": "Turkuaz hırkalı uzun elbise",
+      "sac_yuz_ozelligi": "Gümüş-ak topuz saç, güleç göz kenarı çizgileri, hafif pembe yanaklar",
+      "aksesuar": "Yuvarlak okuma gözlüğü ve çiçekli omuz şalı",
+      "ten_tonu": "açık buğday",
+      "renk": "#3b8a94",
+      "toon_hint": {
+        "body": "dress",
+        "cloth": "#3b8a94",
+        "clothDark": "#265f66",
+        "hairStyle": "bun",
+        "hairColor": "#cfd6de",
+        "glasses": "#4a382c",
+        "lashes": true,
+        "blush": true,
+        "acc": [
+          "shawl"
+        ]
+      }
+    }
+  ],
+  "palette_id": "pal_gece_kehribar",
+  "palette": [
+    "#233868",
+    "#f2b866",
+    "#d96b64",
+    "#edf2f7",
+    "#3f4c7a"
+  ],
+  "layout_preset_id": "lay_sadece_ses_sub_ust_orta_kalin_lavanta",
+  "mascot_position": "sadece_ses",
+  "shot_profile": "karisik_dinamik",
+  "subtitle_preset": {
+    "id": "sub_ust_orta_kalin_lavanta",
+    "ad": "Üst-Orta Kalın Lavanta Vurgu",
+    "pozisyon": "ust_orta",
+    "kalinlik": "black",
+    "vurgu_rengi": "#c7b8ff",
+    "mod": "cumle_cumle"
+  },
+  "label_preset": {
+    "id": "lbl_kavram_aninda_minimal",
+    "ad": "Sadece Kavram Anında Sade Satır",
+    "stil": "sade_baslik_satiri",
+    "gosterim_sikligi": "sadece_kavram_aninda"
+  },
+  "cta_id": "cta_deney_tahmini",
+  "cta_text": "Deneye katılanların yerinde olsan sence sen nasıl davranırdın?",
+  "editing_rhythm": {
+    "id": "rhythm_whip_tempo",
+    "ad": "Hızlı Whip-Pan Akışı",
+    "kesme_sikligi_sn": 3.2,
+    "zoom_stili": "yavas_yaklasma_ve_hizli_whip",
+    "gecis_turu": "whip_pan",
+    "tempo_egrisi": "hizli_baslangic_sik_gecis"
+  },
+  "narrative_structure": "mit_vs_gercek",
+  "narrative_structure_label": "Mit vs Gerçek",
+  "skeleton_type": "soru_iki_yol_sentez",
+  "term_reveal_point": "acilis",
+  "hook_type": "sayi_zaman_vurgusu",
+  "uses_signature_phrase": false,
+  "signature_phrase_allowed": true,
+  "hook_text": "Dünyanın sonu gelmedi ve bunu zafer saydılar.",
+  "outro_text": "Tıpkı o gece olduğu gibi: dünyanın sonu gelmedi ve bunu zafer saydılar.",
+  "sources": [
+    {
+      "calisma_olay_adi": "When Prophecy Fails (Wikipedia özeti)",
+      "arastirmaci": "Leon Festinger, Henry Riecken, Stanley Schachter",
+      "yil": 1956,
+      "kaynak_turu": "ikincil",
+      "dogrulama_durumu": "dogrulandi"
+    },
+    {
+      "calisma_olay_adi": "Leon Festinger & Cognitive Dissonance (Britannica)",
+      "arastirmaci": "Leon Festinger",
+      "yil": 1956,
+      "kaynak_turu": "ikincil",
+      "dogrulama_durumu": "dogrulandi"
+    },
+    {
+      "calisma_olay_adi": "When Prophecy Fails (Birincil kitap taraması)",
+      "arastirmaci": "Leon Festinger, Henry Riecken, Stanley Schachter",
+      "yil": 1956,
+      "kaynak_turu": "birincil",
+      "dogrulama_durumu": "kismi"
+    }
+  ],
+  "voiceover_source": "tts",
+  "human_voice_ratio": 0,
+  "voice": {
+    "source": "tts",
+    "prosody_markup": "elevenlabs_tags",
+    "human_segments": [],
+    "notes": "Duraklama, vurgu ve tempo değişimleri için etiket kullanılmalı."
+  },
+  "real_person_images": [],
+  "ai_likeness_of_real_person": false,
+  "metadata": {
+    "title": "Dünyanın Sonu Gelmedi ve Bunu Zafer Saydılar",
+    "description": "1954, Chicago: kehanet çöktü ama grup vazgeçmedi. Bilişsel uyumsuzluk 35 saniyede. Bu içerik bilgilendirme amaçlıdır, profesyonel destek yerine geçmez.",
+    "tags": [
+      "Festinger — When Prophecy Fails (bilişsel uyumsuzluk) — Reel",
+      "psikoloji",
+      "insan davranışı"
+    ],
+    "altered_or_synthetic_content": true,
+    "disclaimer_text": "Bu içerik bilgilendirme amaçlıdır, profesyonel destek yerine geçmez."
+  },
+  "sensitive_topic": true,
+  "publishing": {
+    "suggested_day": "Cumartesi",
+    "suggested_hour": "21:45",
+    "long_form_monthly_target": "1-2"
+  },
+  "parent_id": "kehanet_pilot",
+  "derived_from_section": "Uyumsuzluk",
+  "pilot": true
+}
