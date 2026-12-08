@@ -8,11 +8,54 @@ Bu dosya `kodlaciz/yumurta-stili` reposundaki kuralların ÜZERİNDEDİR.
 - Videolar şimdilik **sadece Türkçe**dir (anlatım, altyazı, ekran yazıları).
 
 ### 0.1 REFERANS STİL — EN ÖNCELİKLİ KURAL (Aralık 2026, kullanıcı onayı)
-- **Uzun video referansı: `stories/goruldu-v2/` ("Görüldü Bırakmak Neden Bu Kadar Acıtır?", final: `stories/goruldu-v2/out/goruldu-v2_final.mp4`).** Bundan sonraki TÜM videolar (uzun ve reel) bu videonun stiliyle ve formatıyla kurulur.
+> **Kapsam (08.12.2026 güncellemesi):** Bu bölüm **Tür 2 (uzun video), Tür 3 (promo story) ve Tür 4 (özet reel)** için geçerlidir. **Tür 1 (bağımsız reel)** goruldu-v2 stilini KULLANMAZ; referansı `stories/batik-maliyet/`'tir. Hangi türün yapıldığını önce §0.2'den belirle.
+- **Uzun video referansı: `stories/goruldu-v2/` ("Görüldü Bırakmak Neden Bu Kadar Acıtır?", final: `stories/goruldu-v2/out/goruldu-v2_final.mp4`).** Uzun videolar ve uzun videodan türeyen içerikler (story, özet reel) bu videonun stiliyle ve formatıyla kurulur.
 - Değişen: konu, sahneler, mekânlar, karakterler (her videoda yeni). Değişmeyen: stil ve format — elle kurulmuş detaylı 3B oda zonları + toon billboard karakterler, yakın ve hareketli kamera, anlatılan her şeyin oynanması (§15), maskot sunucu + lip-sync, kelimeye kilitli pill rozet/liste/insert grafikleri, dinamik balonlar, telefon POV + gerçek uygulama kalitesinde ekranlar, prosedürel konuya özel müzik (`audio/score.py`), §17.9 outro.
-- **Reel'ler:** aynı stil ve dünya; tek fark ekranda daha fazla yazı (anahtar kelime/vurgu yazıları) olmasıdır. Dikey kadraja uyarla, stilden sapma.
+- **Uzun videodan türeyen reel'ler (Tür 4):** aynı stil ve dünya; tek fark ekranda daha fazla yazı (anahtar kelime/vurgu yazıları) olmasıdır. Dikey kadraja uyarla, stilden sapma.
 - Yeni video başlarken kod iskeleti olarak `stories/goruldu-v2/chapters/` (stage3.js, props3.js, gfx3.js, lib.js) ve `story.js` kopyalanıp uyarlanır; jenerik `stage.js` şablonları kullanılmaz.
 - Bu kural §13–17 dahil tüm bölümlerin üstündedir; çelişkide bu geçerlidir.
+
+### 0.2 DÖRT İÇERİK TÜRÜ — KARIŞTIRMA YASAK (08.12.2026, kullanıcı kararı; §0.1 ile birlikte en öncelikli kural)
+Kanalda birbirinden tamamen ayrı **4 üretim türü** var. Her işe başlamadan önce **hangi tür olduğunu belirle ve cevabın ilk satırında yaz** ("Tür 1 — Bağımsız reel" gibi). Bir türün stili, süresi, sesi, kapanışı veya metin kuralı başka türe taşınmaz. Görsel referans kolajları: `referans/turler/` (README orada).
+
+**Türü tanıma:**
+| Kullanıcı ne diyor | Tür |
+|---|---|
+| Yeni bir konu verip "reel / short / video yap", "her platform için reel", "bağımsız reel"; ortada bu konunun uzun videosu yok | **Tür 1 — Bağımsız reel** |
+| "uzun video", "YouTube videosu", 4–8+ dk yatay | **Tür 2 — Uzun video** |
+| "story", "15 sn", "bağlantılı story", "uzun videoyu tanıtan story", "promo" | **Tür 3 — Promo story** |
+| "uzun videonun reel'i", "özet reel", "YouTube'a yönlendiren reel", "bu videodan reel çıkar" (bitmiş/üretilen bir uzun video var) | **Tür 4 — Özet reel** |
+- Sadece "reel" denip konu, mevcut bir uzun videonun konusuysa → Tür 4; yeni konuysa → Tür 1. Hâlâ belirsizse tek soru sor ("Bağımsız reel mi, uzun videonun özet reel'i mi?").
+
+#### Tür 1 — Bağımsız reel (her platform için, kendi içinde bütün)
+- **Referans:** `stories/batik-maliyet/` (final: `stories/batik-maliyet/out/batik-maliyet.mp4`, 47,5 sn; kopyası `Contents/Short + Post/Continues/27 Batık Maliyet Etkisi/`). Kolaj: `referans/turler/1-bagimsiz-reel_batik-maliyet.jpg`, kapak: `1-bagimsiz-reel_kapak.jpg`.
+- **Stil:** dikey 1080×1920; aydınlık, 360° kapalı, görünür ışık kaynaklı 3B odalar (sarkıt lambalar, pencere); **takım elbiseli sabit maskot sunucu ön planda (alt-sağ), lip-sync + vokal efekt haritasına göre mimik/jest**; arkada konuya özel yan karakterler olayı oynar; konu kartları/fiyat etiketleri/damgalar sahnede 3B veya overlay kart olarak çıkar.
+- **Ekran yazısı:** üstte (~%8–9) her vuruşta değişen **renk aksanlı hap etiket** (konu, yıl/isim, kilit rakam, soru); ortada **kelime kelime yanan kalın beyaz altyazı** (yakılmış). Bu türde yakılmış altyazı ve bilgi kartı SERBESTTİR (§15'in "TV/pano yazısı yok" ve §16'nın "yakılmış altyazı yok" maddeleri Tür 1'e uygulanmaz).
+- **Geçiş:** zonlar arası **whip pan** (siyah boşluk yok, odalar 360° kapalı).
+- **Kurgu:** §1–§3 aynen: araştırma → 3 hook → ElevenLabs etiketli metin → sahne tablosu → onay; 30–55 sn (§2 süre çeşitliliği + manifest doğrulaması), hook 6–9 kelime, **loop kapanışı** (son kare = ilk kare, son cümle hook'a bağlanır), "Bakın, mesele..." cooldown (§3.6).
+- **Ses:** ElevenLabs etiketli metin (§5, 4–6 etiket); kullanıcı okutup gönderir veya ben üretirim (hafızadaki ElevenLabs tercihi).
+- **Motor:** batik-maliyet'teki klasik motor (`/engine/src/toon.js`, `camera.js` CamPath, `fx.js`, zon başına elle kurulmuş oda) — goruldu-v2 `stage3` iskeleti kullanılmaz.
+- **Ek çıktılar:** dikey kapak (§10), 5 platform metni (§11), TR .srt.
+
+#### Tür 2 — Uzun video (YouTube, yatay)
+- **Referans:** `stories/goruldu-v2/` (final: `out/goruldu-v2_final.mp4`, 8:09). Kolaj: `referans/turler/2-uzun-video_goruldu-v2.jpg`, kapak: `2-uzun-video_kapak.jpg`.
+- **Kurallar:** §0.1 + §13 + §15–§17 aynen (stage3 iskeleti, oynanan anlatım, pill rozet, POV telefon, anatomik beyin, kod müziği, kanal logolu outro + 2 boş 16:9 slot, yakılmış altyazı yok).
+- **Ses:** Google Chirp 3 HD (etiketsiz, fonetik isimler) — kullanıcı aksi demedikçe.
+- **Ek çıktılar:** YouTube SEO paketi (3 başlık TR/EN, uzun açıklama + bölümler, ≤500 karakter etiket, Studio önerileri — örnek `stories/goruldu-v2/out/youtube_seo.md`), 16:9 AI kapaklar (video karesi YOK; AI görsel + `tools/thumb_text.mjs`, örnek `stories/goruldu-v2/out/kapaklar/`), TR .srt, istenirse İngilizce dublaj (`voice/en_dub.json` → kullanıcı okutur → `tools/dub_align.py` → MP3 + EN .srt).
+
+#### Tür 3 — Promo story (uzun videoyu tanıtan 15 sn bağlantılı story)
+- **Referans:** `stories/goruldu-story/` (final: `out/goruldu-story.mp4`; önceki deneme `stories/kehanet-story/` referans DEĞİL). Kolaj: `referans/turler/3-promo-story_goruldu-story.jpg`.
+- **Format:** 1080×1920, **15 sn = 5 vuruş × 3 sn**; her vuruş uzun videonun bir anının **aynı dünyada dikey kamerayla yeniden çekimi** (stage3 + uzun videonun SCENES'i, zaman haritası; video karesi kırpılmaz). POV vuruşlarında telefon ortalanır.
+- **Ekran:** üstte iki satırlık pop yazı (1. satır beyaz, 2. satır altın; son vuruş "ASIL SEBEP NE? / CEVABI VİDEODA" gibi merak kapanışı); altta "TAM VİDEOYU İZLE" hap + zıplayan ok + **kesikli bağlantı çıkartması alanı (~%69–81)** + alt bilgi ("8 dk • Deneyler ve çözüm"). Üst 250 px ve alt 1700+ px story arayüzü için boş.
+- **Ses:** anlatım yok; uzun videonun kendi müziği (`audio/music.wav`'dan güçlü bir bölüm) + geçiş whoosh'ları.
+- **Ek çıktı yok** (kapak/platform metni gerekmez).
+
+#### Tür 4 — Özet reel (uzun videonun özeti + YouTube yönlendirmesi)
+- **Referans:** `stories/goruldu-reel/` (final: `out/goruldu-reel.mp4`, 54,8 sn; önceki `stories/kehanet-reel/` referans DEĞİL). Kolaj: `referans/turler/4-ozet-reel_goruldu-reel.jpg`, kapak: `4-ozet-reel_kapak.jpg`.
+- **Format:** 30–55 sn dikey; uzun videonun akışını özetler ama **sahneler dikeye özel yeniden kurulur** (aynı odalar/karakterler, yeni dikey kamera ve yeni kompozisyon — uzun videodan birebir plan kopyalanmaz). goruldu-v2 stili + daha fazla ekran yazısı (üst pop yazılar, pill'ler, balonlar, insert, alıntı kartı).
+- **Kapanış (son ~5 sn):** loop YOK; YouTube yönlendirmesi — "TAM VİDEO YOUTUBE'DA", uzun videonun kapağıyla kart, jenerik kırmızı oynat ikonu (gerçek logo yok, §4.5), süre, kanal avatarı ve adı, arama kutusuna **"Bakın, mesele..."** yazılması. "Link/bio" kelimesi YOK (Shorts'ta da mantıklı olsun).
+- **Ses:** kullanıcının okuttuğu TTS (ben metni yazarım: etiketli + etiketsiz + fonetik). Tempo sıkışırsa story.js'deki STRETCH/PAUSE zaman haritası ile yavaşlat.
+- **Ek çıktılar:** dikey kapak (§10, `tools/kapak_yazi_fix.mjs` ile Türkçe başlık düzeltmesi), 5 platform metni (§11; yönlendirme satırı "Tam video YouTube'da: Bakın, mesele..."), gerçek yazımlı TR .srt.
 
 ---
 
