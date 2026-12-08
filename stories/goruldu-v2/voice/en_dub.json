@@ -1,0 +1,590 @@
+[
+ {
+  "id": 1,
+  "start": 0.0,
+  "window": 5.23,
+  "en": "One rainy morning, by the window, you type a long message and hit send."
+ },
+ {
+  "id": 2,
+  "start": 5.52,
+  "window": 3.86,
+  "en": "Two minutes later, two tiny blue ticks appear on screen."
+ },
+ {
+  "id": 3,
+  "start": 9.62,
+  "window": 3.17,
+  "en": "Your thumb hovers over the keyboard, no reply."
+ },
+ {
+  "id": 4,
+  "start": 13.06,
+  "window": 2.05,
+  "en": "You check every five minutes."
+ },
+ {
+  "id": 5,
+  "start": 15.38,
+  "window": 5.08,
+  "en": "As the bus nears the stop, hand on chest, a quiet tightness settles."
+ },
+ {
+  "id": 6,
+  "start": 20.7,
+  "window": 5.92,
+  "en": "Down the aisle, the student and the standing worker stare at the same glow."
+ },
+ {
+  "id": 7,
+  "start": 26.62,
+  "window": 6.81,
+  "en": "2026 data from Turkey's national statistics office shows 90 percent of Turkish internet users are on WhatsApp."
+ },
+ {
+  "id": 8,
+  "start": 33.66,
+  "window": 4.59,
+  "en": "That same morning, millions are staring at those same two blue ticks."
+ },
+ {
+  "id": 9,
+  "start": 38.76,
+  "window": 5.9,
+  "en": "Those tiny blue lines trigger an ancient reflex psychologists caught years ago on another screen."
+ },
+ {
+  "id": 10,
+  "start": 44.66,
+  "window": 8.36,
+  "en": "In 2000, Kipling Williams, Cheung, and Choi sat 1,486 people from 62 countries in front of a computer."
+ },
+ {
+  "id": 11,
+  "start": 53.24,
+  "window": 2.58,
+  "en": "Three figures tossed a virtual ball."
+ },
+ {
+  "id": 12,
+  "start": 55.96,
+  "window": 1.63,
+  "en": "They called it Cyberball."
+ },
+ {
+  "id": 13,
+  "start": 57.84,
+  "window": 3.64,
+  "en": "Players clicked to throw, smiling when it came back."
+ },
+ {
+  "id": 14,
+  "start": 61.74,
+  "window": 2.46,
+  "en": "They thought both players were human."
+ },
+ {
+  "id": 15,
+  "start": 64.46,
+  "window": 2.0,
+  "en": "Actually, both were just software."
+ },
+ {
+  "id": 16,
+  "start": 66.84,
+  "window": 3.64,
+  "en": "Soon, those two figures passed only to each other."
+ },
+ {
+  "id": 17,
+  "start": 70.66,
+  "window": 3.02,
+  "en": "The player's avatar stood in the middle, empty-handed."
+ },
+ {
+  "id": 18,
+  "start": 73.9,
+  "window": 5.7,
+  "en": "Their shoulders dropped, finger froze on the mouse, eyes darting across the screen's two corners."
+ },
+ {
+  "id": 19,
+  "start": 79.86,
+  "window": 2.94,
+  "en": "As passes stopped, four core needs shook."
+ },
+ {
+  "id": 20,
+  "start": 83.02,
+  "window": 7.47,
+  "en": "Picture four wooden towers standing side by side on a table: belonging, control, self-esteem, and meaningful existence."
+ },
+ {
+  "id": 21,
+  "start": 90.74,
+  "window": 3.32,
+  "en": "Every skipped pass, all four towers toppled over."
+ },
+ {
+  "id": 22,
+  "start": 94.36,
+  "window": 3.65,
+  "en": "You'd think, \"Knowing it's a computer, I wouldn't care.\""
+ },
+ {
+  "id": 23,
+  "start": 98.28,
+  "window": 3.28,
+  "en": "In 2004, Zadro and colleagues seated new participants."
+ },
+ {
+  "id": 24,
+  "start": 101.72,
+  "window": 4.03,
+  "en": "The researcher pointed at the figures: \"These are just bots.\""
+ },
+ {
+  "id": 25,
+  "start": 105.98,
+  "window": 1.62,
+  "en": "The bots never passed."
+ },
+ {
+  "id": 26,
+  "start": 107.76,
+  "window": 2.76,
+  "en": "Knowing this, participants tensed in their chairs."
+ },
+ {
+  "id": 27,
+  "start": 110.66,
+  "window": 4.68,
+  "en": "On the survey afterward, scores for all four needs still plummeted."
+ },
+ {
+  "id": 28,
+  "start": 115.78,
+  "window": 2.81,
+  "en": "In 2006, van Beest and Williams escalated."
+ },
+ {
+  "id": 29,
+  "start": 118.78,
+  "window": 4.63,
+  "en": "Now, catching the ball cost you money, while getting skipped paid you."
+ },
+ {
+  "id": 30,
+  "start": 123.58,
+  "window": 2.12,
+  "en": "Being left out was profitable."
+ },
+ {
+  "id": 31,
+  "start": 125.92,
+  "window": 3.43,
+  "en": "Even so, the excluded participants still felt terrible."
+ },
+ {
+  "id": 32,
+  "start": 129.62,
+  "window": 3.18,
+  "en": "Their pockets filled, yet their chests still ached."
+ },
+ {
+  "id": 33,
+  "start": 133.06,
+  "window": 3.84,
+  "en": "Logic said \"just a game,\" yet an ancient mechanism fired."
+ },
+ {
+  "id": 34,
+  "start": 136.9,
+  "window": 7.27,
+  "en": "In 2003, Eisenberger, Lieberman, and Williams had 13 students lie down inside a massive f-M-R-I scanner."
+ },
+ {
+  "id": 35,
+  "start": 144.38,
+  "window": 4.83,
+  "en": "Inside the white tunnel, they played the same game through an overhead mirror."
+ },
+ {
+  "id": 36,
+  "start": 149.48,
+  "window": 6.48,
+  "en": "Once passes stopped, a region lit up on the monitor behind the glass: the anterior cingulate cortex."
+ },
+ {
+  "id": 37,
+  "start": 156.28,
+  "window": 4.32,
+  "en": "The distress students reported strongly correlated with this activity."
+ },
+ {
+  "id": 38,
+  "start": 160.78,
+  "window": 3.47,
+  "en": "It's also part of the shared physical pain circuit."
+ },
+ {
+  "id": 39,
+  "start": 164.46,
+  "window": 7.01,
+  "en": "That viral claim, \"left on read hits your brain like a broken bone,\" came from that monitor."
+ },
+ {
+  "id": 40,
+  "start": 171.68,
+  "window": 5.04,
+  "en": "But stopping there is like misreading a morning scene in your kitchen."
+ },
+ {
+  "id": 41,
+  "start": 176.94,
+  "window": 3.32,
+  "en": "Forgotten toast sends up a wisp of smoke."
+ },
+ {
+  "id": 42,
+  "start": 180.32,
+  "window": 2.8,
+  "en": "The red ceiling smoke alarm blares instantly."
+ },
+ {
+  "id": 43,
+  "start": 183.26,
+  "window": 2.99,
+  "en": "Someone waves a towel, it still won't stop."
+ },
+ {
+  "id": 44,
+  "start": 186.4,
+  "window": 3.72,
+  "en": "It doesn't wait for flames, just a hint of smoke."
+ },
+ {
+  "id": 45,
+  "start": 190.44,
+  "window": 3.12,
+  "en": "And this brain region isn't just for pain."
+ },
+ {
+  "id": 46,
+  "start": 193.78,
+  "window": 8.91,
+  "en": "Researchers like Legrain, Iannetti, and Mouraux argue this network works like an alert system, catching any big change that matters to your body."
+ },
+ {
+  "id": 47,
+  "start": 202.92,
+  "window": 4.39,
+  "en": "In 2013, Cacioppo and colleagues pooled together Cyberball brain scans."
+ },
+ {
+  "id": 48,
+  "start": 207.52,
+  "window": 4.56,
+  "en": "They found social rejection didn't consistently trigger the physical pain network."
+ },
+ {
+  "id": 49,
+  "start": 212.26,
+  "window": 3.67,
+  "en": "In 2014, Woo's team separated the two signal maps."
+ },
+ {
+  "id": 50,
+  "start": 216.06,
+  "window": 5.17,
+  "en": "Physical pain and social rejection showed distinct fine patterns in the brain."
+ },
+ {
+  "id": 51,
+  "start": 221.76,
+  "window": 4.15,
+  "en": "So your brain fires an alarm network, not a broken-bone circuit."
+ },
+ {
+  "id": 52,
+  "start": 226.14,
+  "window": 2.82,
+  "en": "And maybe nobody is even punishing you."
+ },
+ {
+  "id": 53,
+  "start": 229.18,
+  "window": 2.36,
+  "en": "Picture a woman at her desk."
+ },
+ {
+  "id": 54,
+  "start": 231.72,
+  "window": 2.49,
+  "en": "Her phone buzzes. She reads it."
+ },
+ {
+  "id": 55,
+  "start": 234.38,
+  "window": 2.82,
+  "en": "Mid-reply, her boss walks in with files."
+ },
+ {
+  "id": 56,
+  "start": 237.38,
+  "window": 3.21,
+  "en": "She locks the phone, sets it face down."
+ },
+ {
+  "id": 57,
+  "start": 240.86,
+  "window": 7.23,
+  "en": "That exact second, her friend at home on the couch stares at two blue ticks, turning the phone over."
+ },
+ {
+  "id": 58,
+  "start": 248.48,
+  "window": 9.65,
+  "en": "A 2017 study by Hoyle and colleagues showed that people whose Facebook Messenger texts were read without a reply felt more negative emotions."
+ },
+ {
+  "id": 59,
+  "start": 258.52,
+  "window": 7.35,
+  "en": "While the recipient waits to finish work or pick the right words, the sender reads that silence as rejection."
+ },
+ {
+  "id": 60,
+  "start": 266.18,
+  "window": 5.02,
+  "en": "One opens office files; the other scripts an argument on the couch."
+ },
+ {
+  "id": 61,
+  "start": 271.74,
+  "window": 3.98,
+  "en": "What fuels that tension isn't just the minutes ticking by."
+ },
+ {
+  "id": 62,
+  "start": 276.02,
+  "window": 8.94,
+  "en": "As the clock ticks, if someone who usually replies in two minutes goes quiet for twenty, your fingers start tapping the table."
+ },
+ {
+  "id": 63,
+  "start": 285.3,
+  "window": 4.67,
+  "en": "If an evening texter goes quiet for three hours, nobody thinks twice."
+ },
+ {
+  "id": 64,
+  "start": 290.22,
+  "window": 5.37,
+  "en": "So silence seems to be measured against the pace you're used to."
+ },
+ {
+  "id": 65,
+  "start": 296.18,
+  "window": 5.7,
+  "en": "When that familiar rhythm breaks, your mind fills the blanks, especially in busy group chats."
+ },
+ {
+  "id": 66,
+  "start": 302.22,
+  "window": 4.42,
+  "en": "Sunday night, in the family chat: \"Are we meeting this week?\""
+ },
+ {
+  "id": 67,
+  "start": 306.64,
+  "window": 0.77,
+  "en": "Someone texts."
+ },
+ {
+  "id": 68,
+  "start": 307.7,
+  "window": 3.33,
+  "en": "Seen by five people on screen, no reply."
+ },
+ {
+  "id": 69,
+  "start": 311.3,
+  "window": 4.15,
+  "en": "Minutes later, only a dry \"okay\" pops up below."
+ },
+ {
+  "id": 70,
+  "start": 315.9,
+  "window": 5.84,
+  "en": "Spoken at a cafe table over glasses of tea, that word would carry zero tension."
+ },
+ {
+  "id": 71,
+  "start": 321.92,
+  "window": 6.3,
+  "en": "A raised eyebrow, a soft voice, or a half smile would erase that ambiguity in a second."
+ },
+ {
+  "id": 72,
+  "start": 328.58,
+  "window": 2.29,
+  "en": "Phone screens strip all that away."
+ },
+ {
+  "id": 73,
+  "start": 331.06,
+  "window": 4.96,
+  "en": "Only a cold timestamp and two blue lines remain on the table."
+ },
+ {
+  "id": 74,
+  "start": 336.42,
+  "window": 4.66,
+  "en": "In bed at night, watching your phone glow, that silence only grows."
+ },
+ {
+  "id": 75,
+  "start": 341.42,
+  "window": 8.2,
+  "en": "A 2015 study by Mai and colleagues framed seeing your text marked read with no reply as digital ostracism."
+ },
+ {
+  "id": 76,
+  "start": 349.84,
+  "window": 7.17,
+  "en": "That's why some people pull notifications halfway down to peek secretly, or turn off read receipts altogether."
+ },
+ {
+  "id": 77,
+  "start": 357.3,
+  "window": 2.68,
+  "en": "Others, instead of hiding, do the opposite."
+ },
+ {
+  "id": 78,
+  "start": 360.36,
+  "window": 7.77,
+  "en": "In a second experiment in 2000, Williams saw excluded people act overly compliant just to rejoin the group."
+ },
+ {
+  "id": 79,
+  "start": 368.34,
+  "window": 6.87,
+  "en": "Like when a group chat ignores you, so you add extra smileys and say \"sure\" to every idea."
+ },
+ {
+  "id": 80,
+  "start": 375.52,
+  "window": 5.69,
+  "en": "You don't need to diagnose anyone to break this cycle. Small habit shifts are enough."
+ },
+ {
+  "id": 81,
+  "start": 381.48,
+  "window": 5.54,
+  "en": "Texting and chasing someone's \"last seen\" just cranks up the volume on your alarm."
+ },
+ {
+  "id": 82,
+  "start": 387.32,
+  "window": 4.74,
+  "en": "Treating every slow reply as deliberate disrespect will drain your whole day."
+ },
+ {
+  "id": 83,
+  "start": 392.3,
+  "window": 4.53,
+  "en": "And opening texts you're too busy to answer only feeds that uncertainty."
+ },
+ {
+  "id": 84,
+  "start": 397.16,
+  "window": 3.74,
+  "en": "Instead, pause a moment with your coffee on the balcony."
+ },
+ {
+  "id": 85,
+  "start": 401.16,
+  "window": 7.96,
+  "en": "As the sender, when tightness hits, ask yourself: is this truly urgent, or is a broken habit making my mind spiral?"
+ },
+ {
+  "id": 86,
+  "start": 409.42,
+  "window": 5.69,
+  "en": "As the recipient, a quick \"Saw this, I'll reply tonight\" shuts down the whole spiral."
+ },
+ {
+  "id": 87,
+  "start": 415.4,
+  "window": 6.86,
+  "en": "At sunset, at the bus stop, you check your phone one last time: two blue ticks again."
+ },
+ {
+  "id": 88,
+  "start": 422.54,
+  "window": 3.62,
+  "en": "No slumped shoulders. You pocket it, watching the street."
+ },
+ {
+  "id": 89,
+  "start": 426.42,
+  "window": 6.12,
+  "en": "That sting is real: when belonging and control shake, your brain still fires that ancient alarm."
+ },
+ {
+  "id": 90,
+  "start": 432.54,
+  "window": 6.92,
+  "en": "But reading two blue ticks as \"I'm rejected\" or \"I'm hurt\" is a false alarm at notification speed."
+ },
+ {
+  "id": 91,
+  "start": 439.66,
+  "window": 4.71,
+  "en": "Your feeling is real, but its disaster story is mostly fiction."
+ },
+ {
+  "id": 92,
+  "start": 444.7,
+  "window": 7.79,
+  "en": "Next time, before refreshing the screen, remember this: an alarm may be ringing inside, yet there might not be a fire."
+ },
+ {
+  "id": 93,
+  "start": 452.8,
+  "window": 3.13,
+  "en": "So which one triggers your alarm the loudest?"
+ },
+ {
+  "id": 94,
+  "start": 456.18,
+  "window": 7.76,
+  "en": "Do you tense up more sitting unanswered on two blue ticks, or when someone turns read receipts off completely?"
+ },
+ {
+  "id": 95,
+  "start": 464.16,
+  "window": 3.88,
+  "en": "Pick your side in the comments, let's see what wins."
+ },
+ {
+  "id": 96,
+  "start": 468.14,
+  "window": 6.1,
+  "en": "To unpack everyday life's invisible psychological traps together, don't forget to subscribe to Bakın Mesele."
+ },
+ {
+  "id": 97,
+  "start": 474.42,
+  "window": 5.05,
+  "en": "Check out the video on screen too: more hidden psychological traps await you."
+ },
+ {
+  "id": 98,
+  "start": 479.66,
+  "window": 1.56,
+  "en": "See you there."
+ }
+]

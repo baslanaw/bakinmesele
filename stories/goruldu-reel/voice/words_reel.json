@@ -1,0 +1,465 @@
+{
+"words": [
+{
+"word": "İki",
+"start": 0.0,
+"end": 0.2
+},
+{
+"word": "mavi",
+"start": 0.2,
+"end": 0.673
+},
+{
+"word": "tik,",
+"start": 0.673,
+"end": 1.147
+},
+{
+"word": "göğsünü",
+"start": 1.147,
+"end": 1.62
+},
+{
+"word": "neden",
+"start": 1.62,
+"end": 1.86
+},
+{
+"word": "anında",
+"start": 1.86,
+"end": 2.38
+},
+{
+"word": "sıkıştırıyor?",
+"start": 2.38,
+"end": 3.06
+},
+{
+"word": "Parmağın",
+"start": 3.74,
+"end": 4.22
+},
+{
+"word": "klavyede,",
+"start": 4.22,
+"end": 4.78
+},
+{
+"word": "ama",
+"start": 4.78,
+"end": 5.0
+},
+{
+"word": "tek",
+"start": 5.0,
+"end": 5.4
+},
+{
+"word": "harf",
+"start": 5.4,
+"end": 5.7
+},
+{
+"word": "gelmiyor.",
+"start": 5.7,
+"end": 6.1
+},
+{
+"word": "Kipling",
+"start": 7.0,
+"end": 7.4
+},
+{
+"word": "Vilyıms,",
+"start": 7.4,
+"end": 7.74
+},
+{
+"word": "altmış",
+"start": 7.74,
+"end": 8.08
+},
+{
+"word": "iki",
+"start": 8.08,
+"end": 8.42
+},
+{
+"word": "ülkeden",
+"start": 8.42,
+"end": 9.06
+},
+{
+"word": "bin",
+"start": 9.06,
+"end": 9.304
+},
+{
+"word": "dört",
+"start": 9.304,
+"end": 9.548
+},
+{
+"word": "yüz",
+"start": 9.548,
+"end": 9.792
+},
+{
+"word": "seksen",
+"start": 9.792,
+"end": 10.036
+},
+{
+"word": "altı",
+"start": 10.036,
+"end": 10.28
+},
+{
+"word": "kişiye",
+"start": 10.28,
+"end": 11.06
+},
+{
+"word": "Saybırbol",
+"start": 11.06,
+"end": 11.68
+},
+{
+"word": "oynattı.",
+"start": 11.68,
+"end": 12.22
+},
+{
+"word": "Sanal",
+"start": 13.0,
+"end": 13.44
+},
+{
+"word": "top",
+"start": 13.44,
+"end": 13.62
+},
+{
+"word": "pas",
+"start": 13.62,
+"end": 13.92
+},
+{
+"word": "geçildikçe",
+"start": 13.92,
+"end": 14.6
+},
+{
+"word": "aidiyet,",
+"start": 14.9,
+"end": 15.5
+},
+{
+"word": "kontrol,",
+"start": 15.82,
+"end": 16.28
+},
+{
+"word": "öz",
+"start": 16.56,
+"end": 16.66
+},
+{
+"word": "saygı",
+"start": 16.66,
+"end": 17.08
+},
+{
+"word": "ve",
+"start": 17.08,
+"end": 17.2
+},
+{
+"word": "anlam",
+"start": 17.2,
+"end": 17.66
+},
+{
+"word": "sarsıldı.",
+"start": 17.66,
+"end": 18.26
+},
+{
+"word": "Karşındakiler",
+"start": 19.98,
+"end": 20.62
+},
+{
+"word": "bot",
+"start": 20.62,
+"end": 20.9
+},
+{
+"word": "olsa,",
+"start": 20.9,
+"end": 21.32
+},
+{
+"word": "dışlanmak",
+"start": 22.36,
+"end": 22.82
+},
+{
+"word": "para",
+"start": 22.82,
+"end": 23.08
+},
+{
+"word": "kazandırsa",
+"start": 23.08,
+"end": 23.74
+},
+{
+"word": "bile",
+"start": 23.74,
+"end": 23.94
+},
+{
+"word": "sızı",
+"start": 23.94,
+"end": 24.42
+},
+{
+"word": "dinmedi.",
+"start": 24.42,
+"end": 24.82
+},
+{
+"word": "Ef-em-ar-ay",
+"start": 25.98,
+"end": 26.66
+},
+{
+"word": "taramalarından",
+"start": 26.66,
+"end": 27.34
+},
+{
+"word": "\"kırılan",
+"start": 27.34,
+"end": 28.06
+},
+{
+"word": "kemikle",
+"start": 28.06,
+"end": 28.62
+},
+{
+"word": "aynı",
+"start": 28.62,
+"end": 29.02
+},
+{
+"word": "yer",
+"start": 29.02,
+"end": 29.3
+},
+{
+"word": "yanar\"",
+"start": 29.3,
+"end": 29.72
+},
+{
+"word": "sözü",
+"start": 29.94,
+"end": 30.14
+},
+{
+"word": "doğdu.",
+"start": 30.14,
+"end": 30.4
+},
+{
+"word": "Oysa",
+"start": 31.33,
+"end": 31.78
+},
+{
+"word": "beyin",
+"start": 31.78,
+"end": 32.04
+},
+{
+"word": "alarm",
+"start": 32.04,
+"end": 32.44
+},
+{
+"word": "ağını",
+"start": 32.44,
+"end": 32.84
+},
+{
+"word": "yakıyor;",
+"start": 32.84,
+"end": 33.22
+},
+{
+"word": "tost",
+"start": 33.62,
+"end": 33.98
+},
+{
+"word": "dumanına",
+"start": 33.98,
+"end": 34.34
+},
+{
+"word": "öten",
+"start": 34.34,
+"end": 34.68
+},
+{
+"word": "duman",
+"start": 34.68,
+"end": 35.12
+},
+{
+"word": "alarmı",
+"start": 35.12,
+"end": 35.58
+},
+{
+"word": "gibi.",
+"start": 35.58,
+"end": 35.7
+},
+{
+"word": "Karşı",
+"start": 37.2,
+"end": 37.64
+},
+{
+"word": "taraf",
+"start": 37.64,
+"end": 37.84
+},
+{
+"word": "\"işteyim\"",
+"start": 38.12,
+"end": 38.58
+},
+{
+"word": "diye",
+"start": 38.58,
+"end": 38.78
+},
+{
+"word": "susuyor,",
+"start": 38.78,
+"end": 39.28
+},
+{
+"word": "sen",
+"start": 40.3,
+"end": 40.5
+},
+{
+"word": "\"reddedildim\"",
+"start": 40.5,
+"end": 41.44
+},
+{
+"word": "diye",
+"start": 41.44,
+"end": 41.56
+},
+{
+"word": "okuyorsun.",
+"start": 41.56,
+"end": 42.04
+},
+{
+"word": "Sızı",
+"start": 43.34,
+"end": 43.72
+},
+{
+"word": "gerçek,",
+"start": 43.72,
+"end": 44.02
+},
+{
+"word": "ama",
+"start": 44.02,
+"end": 44.68
+},
+{
+"word": "çoğu",
+"start": 44.68,
+"end": 45.08
+},
+{
+"word": "zaman",
+"start": 45.08,
+"end": 45.3
+},
+{
+"word": "sadece",
+"start": 45.3,
+"end": 45.86
+},
+{
+"word": "yanlış",
+"start": 45.86,
+"end": 46.34
+},
+{
+"word": "alarm.",
+"start": 46.34,
+"end": 46.64
+},
+{
+"word": "Deneylerin",
+"start": 47.8,
+"end": 48.48
+},
+{
+"word": "tamamı",
+"start": 48.48,
+"end": 49.3
+},
+{
+"word": "ve",
+"start": 49.3,
+"end": 49.42
+},
+{
+"word": "alarmı",
+"start": 49.42,
+"end": 50.0
+},
+{
+"word": "susturmanın",
+"start": 50.0,
+"end": 50.66
+},
+{
+"word": "yolu,",
+"start": 50.66,
+"end": 51.18
+},
+{
+"word": "kanaldaki",
+"start": 51.18,
+"end": 51.92
+},
+{
+"word": "uzun",
+"start": 51.92,
+"end": 52.42
+},
+{
+"word": "videoda.",
+"start": 52.42,
+"end": 52.84
+}
+],
+"duration": 53.2
+}

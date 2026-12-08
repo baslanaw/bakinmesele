@@ -1,0 +1,200 @@
+{
+ "DUR": 54.8,
+ "cues": [
+  {
+   "t": 0,
+   "type": "rain",
+   "dur": 6.6
+  },
+  {
+   "t": 0.62,
+   "type": "tick",
+   "dur": 1
+  },
+  {
+   "t": 1.2,
+   "type": "thud",
+   "dur": 1
+  },
+  {
+   "t": 3.7,
+   "type": "keys",
+   "dur": 2.6
+  },
+  {
+   "t": 6.55,
+   "type": "whoosh",
+   "dur": 1
+  },
+  {
+   "t": 7.7,
+   "type": "shimmer",
+   "dur": 1
+  },
+  {
+   "t": 12.8,
+   "type": "whoosh",
+   "dur": 1
+  },
+  {
+   "t": 13.6,
+   "type": "cut",
+   "dur": 1
+  },
+  {
+   "t": 14.5,
+   "type": "whoosh",
+   "dur": 1
+  },
+  {
+   "t": 14.85,
+   "type": "pop",
+   "dur": 1
+  },
+  {
+   "t": 15.75,
+   "type": "pop",
+   "dur": 1
+  },
+  {
+   "t": 16.5,
+   "type": "pop",
+   "dur": 1
+  },
+  {
+   "t": 17.15,
+   "type": "pop",
+   "dur": 1.591
+  },
+  {
+   "t": 17.977,
+   "type": "thud",
+   "dur": 1.573
+  },
+  {
+   "t": 19.027,
+   "type": "thud",
+   "dur": 1.073
+  },
+  {
+   "t": 19.55,
+   "type": "whoosh",
+   "dur": 1.224
+  },
+  {
+   "t": 19.95,
+   "type": "lock",
+   "dur": 1.583
+  },
+  {
+   "t": 22.15,
+   "type": "whoosh",
+   "dur": 1
+  },
+  {
+   "t": 22.5,
+   "type": "coin",
+   "dur": 1
+  },
+  {
+   "t": 23,
+   "type": "coin",
+   "dur": 1.114
+  },
+  {
+   "t": 23.5,
+   "type": "coin",
+   "dur": 1.398
+  },
+  {
+   "t": 25.55,
+   "type": "whoosh",
+   "dur": 1
+  },
+  {
+   "t": 25.9,
+   "type": "hum",
+   "dur": 7.3
+  },
+  {
+   "t": 28.2,
+   "type": "thud",
+   "dur": 1
+  },
+  {
+   "t": 32,
+   "type": "shimmer",
+   "dur": 1
+  },
+  {
+   "t": 33.55,
+   "type": "whoosh",
+   "dur": 1
+  },
+  {
+   "t": 33.5,
+   "type": "simmer",
+   "dur": 3.4
+  },
+  {
+   "t": 34.35,
+   "type": "alarm",
+   "dur": 2.7
+  },
+  {
+   "t": 36.95,
+   "type": "whoosh",
+   "dur": 1
+  },
+  {
+   "t": 38,
+   "type": "thud",
+   "dur": 1.6
+  },
+  {
+   "t": 39.9,
+   "type": "whoosh",
+   "dur": 1
+  },
+  {
+   "t": 40,
+   "type": "tick",
+   "dur": 1
+  },
+  {
+   "t": 43.15,
+   "type": "whoosh",
+   "dur": 1
+  },
+  {
+   "t": 43.3,
+   "type": "alarm",
+   "dur": 2.645
+  },
+  {
+   "t": 45.945,
+   "type": "shimmer",
+   "dur": 1.355
+  },
+  {
+   "t": 47.45,
+   "type": "whoosh",
+   "dur": 1
+  },
+  {
+   "t": 47.9,
+   "type": "pop",
+   "dur": 1
+  },
+  {
+   "t": 51.2,
+   "type": "pop",
+   "dur": 1
+  },
+  {
+   "t": 51.6,
+   "type": "keys",
+   "dur": 1.1
+  }
+ ]
+}
