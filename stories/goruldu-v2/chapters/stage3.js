@@ -102,7 +102,7 @@ export function createStage3(ctx, SCENES, LOOKS, opts = {}) {
   });
   keys.sort((p, q) => p.t - q.t);
   const camPath = new CamPath(keys, { fps: ctx.fps || 30, creep: 0.0, drift: 0.018 });
-  const scale = charScaleForFormat(1.0, ctx);
+  const scale = opts.charScale ?? charScaleForFormat(1.0, ctx);   // dikey hikâyede dünya ölçeği korunur (opts.charScale = 1)
 
   // ---- karakter durumu (zaman T'de) ----
   function stateOf(s, c, T) {
@@ -244,11 +244,11 @@ export function createStage3(ctx, SCENES, LOOKS, opts = {}) {
         const camPos0 = cam.position.clone(), q0 = cam.quaternion.clone(), fov0 = cam.fov;
         const tmp = new THREE.PerspectiveCamera(); tmp.position.copy(eye); tmp.lookAt(eye.clone().add(f));
         const w = sm(povW.w);
-        cam.position.lerpVectors(camPos0, eye, w); cam.quaternion.copy(q0).slerp(tmp.quaternion, w); cam.fov = lerp(fov0, 40, w); cam.updateProjectionMatrix(); cam.updateMatrixWorld(true);
+        cam.position.lerpVectors(camPos0, eye, w); cam.quaternion.copy(q0).slerp(tmp.quaternion, w); cam.fov = lerp(fov0, opts.povFov ?? 40, w); cam.updateProjectionMatrix(); cam.updateMatrixWorld(true);
         if (w > 0.6) {
           Tn.hide(); arms[id].hide(); armsR[id].hide();
           const right = V(1, 0, 0).applyQuaternion(tmp.quaternion), dn = V(0, -1, 0).applyQuaternion(tmp.quaternion), fw = f.clone();
-          const pc = eye.clone().addScaledVector(fw, 0.5).addScaledVector(dn, 0.004);
+          const pc = eye.clone().addScaledVector(fw, 0.5).addScaledVector(dn, 0.004 - (opts.povLift ?? 0));
           phone.visible = true; phone.position.copy(pc); phone.quaternion.copy(tmp.quaternion); phone.scale.setScalar(0.6); paintPhone(phone, ps, T);
           const tap = ps.typing ? Math.max(0, Math.sin(T * 14)) * 0.012 : 0;
           // POV tutuş (MASTER §17.13): avuçlar telefonun yan kenarlarını ARKADAN kavrar → dört parmak telefonun arkasında (görünmez),
